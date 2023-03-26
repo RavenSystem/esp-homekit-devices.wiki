@@ -46,7 +46,7 @@ receiver hooked up to an HAA accessory.
 A `Protocol` format defines the infra-red sequence exactly how the manufacturer
 intended the codes to be sent.
 
-[**HAA IR/RF Capture Tool**](Setup-Mode#IRRF-Capture-GPIO)
+[**HAA IR/RF Capture Tool**](Setup-Mode#IRRF-Capture-GPIO), available into HAA Setup Mode.
 
 ## RAW Mode
 
