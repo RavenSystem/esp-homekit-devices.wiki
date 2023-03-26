@@ -45,11 +45,12 @@ HAA Setup mode is provided for enabling the capture of remote control codes usin
 receiver hooked up to an HAA accessory.
 A `Protocol` format defines the infra-red sequence exactly how the manufacturer
 intended the codes to be sent.
-<!-- TODO: Add details of the IR Capture Tool -->
+
+[**HAA IR/RF Capture Tool**](Setup-Mode#IRRF-Capture-GPIO)
 
 ## RAW Mode
 
-In `RAW` mode the IR codes are sent exactly as captured using the IR Capture Tool.
+In `RAW` mode the IR codes are sent exactly as captured using the [HAA IR/RF Capture Tool](Setup-Mode#IRRF-Capture-GPIO).
 Transmitting the raw captured data is not recommended because you are using a
 copy of the signal and the quality of the captured signal may be degraded. Use
 it only if you are unable to decipher the protocol being used by the equipment.
@@ -93,7 +94,7 @@ Almost all IR receivers for devices support defined protocols.
 Unfortunately different manufacturers have different protocols.
 There is no single IR protocol that is able to control all IR enabled devices.
 
-Using the HAA IR Capture Tool, accessible from Setup Mode,
+Using the [HAA IR/RF Capture Tool](Setup-Mode#IRRF-Capture-GPIO), accessible from Setup Mode,
 it is possible to capture an IR sequence and decode that sequence into an IR protocol.
 Once the protocol has been defined it is then possible to encode IR commands in
 much shorter data strings than trying to re-transmit a `RAW` code sequence.
