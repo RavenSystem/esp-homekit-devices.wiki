@@ -4,15 +4,24 @@
 
 Requisite: [ESPTool](https://github.com/espressif/esptool) must be installed in your system. [Installation on macOS](https://github.com/RavenSystem/esp-homekit-devices/wiki/Install-ESPTool-on-macOS)
 
-1. Download [fullhaaboot.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot.bin)
+1. Download fullhaaboot file from [Official HAA repo](https://github.com/RavenSystem/haa/releases/latest)
 2. Connect your device to your FTDI adapter in flash-mode, connecting GPIO-0 to GND or holding down device button while connecting if it uses GPIO-0.
 3. Use ESPTool to flash it in your device:
 
+- For esp8266 chips (ESP8266EX and ESP8285):
     Flash the new firmware with SPI DOUT mode (most compatible):
 
     ```shell
     python3 -m esptool erase_flash
-    python3 -m esptool -b 115200 write_flash -fs 1MB -fm dout -ff 40m 0x0 fullhaaboot.bin
+    python3 -m esptool -b 115200 --before=default_reset --after=hard_reset write_flash -fs 1MB -fm dout -ff 40m 0x0 fullhaaboot.bin
+    ```
+
+- For esp32 chips:
+    User right chip variant file.
+
+    ```shell
+    python3 -m esptool erase_flash
+    python3 -m esptool -b 460800 --before=default_reset --after=hard_reset write_flash -fs 2MB -fm dio -ff 40m 0x0 fullhaaboot_esp32....bin
     ```
 
 4. You must configure WiFi network, and you can configure your MEPLHAA Script.
