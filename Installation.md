@@ -4,7 +4,19 @@
 
 Requisite: [ESPTool](https://github.com/espressif/esptool) must be installed in your system. [Installation on macOS](https://github.com/RavenSystem/esp-homekit-devices/wiki/Install-ESPTool-on-macOS)
 
-1. Download fullhaaboot file from [Official HAA repo](https://github.com/RavenSystem/haa/releases/latest)
+1. Download **FullHAABoot** file from [Official HAA Repo](https://github.com/RavenSystem/haa/releases/latest). See table to know which file is needed:
+
+| ESP Chip | File
+|:---------|:----------
+| ESP8266EX | fullhaaboot.bin
+| ESP8285   | fullhaaboot.bin
+| ESP32 dual core | fullhaaboot_esp32.bin
+| ESP32 single core | fullhaaboot_esp32_1.bin
+| ESP32 C2 | fullhaaboot_esp32_c2.bin
+| ESP32 C3 | fullhaaboot_esp32_c3.bin
+| ESP32 S2 | fullhaaboot_esp32_s2.bin
+| ESP32 S3 | fullhaaboot_esp32_s3.bin
+
 2. Connect your device to your FTDI adapter in flash-mode, connecting GPIO-0 to GND or holding down device button while connecting if it uses GPIO-0.
 3. Use ESPTool to flash it in your device:
 
