@@ -190,6 +190,8 @@ or try to update if auto OTA updates is enabled.
 
 # Flash
 
+Only ESP8266 chips.
+
 This option shows the flash chip ID and the current flash mode used by ESP8266 chip to communicate with flash chip.
 
 You can read about different modes here: [Espressif SPI Flash Modes](https://docs.espressif.com/projects/esptool/en/latest/esp8266/advanced-topics/spi-flash-modes.html)
