@@ -13,6 +13,7 @@
 **Configuration**<br>
 [About](Configuration)<br>
 [General](General-Configuration)<br>
+| [GPIOs Configuration](GPIOs-Configuration)<br>
 [Accessory](Accessory-Configuration)<br>
 | [Actions](Accessory-Configuration#Actions)<br>
 
