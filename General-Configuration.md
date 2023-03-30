@@ -12,6 +12,7 @@ This section is optional, and default values will be used if you don't use it.
 | [Invert Status LED](#Invert-status-LED-signal) | `"i"` | `3` | integer | Invert status LED GPIO and open-drain options
 | [I2C Bus](#I2C-Bus) | `"ic"` | none | array | I2C bus declaration
 | [MCP23017 Interface](#MCP23017-Interface) | `"mc"` | none | array | MCP23017 GPIO Expansion interface
+| [GPIOs Configuration Array](#GPIOs-Configuration-Array) | `"io"` | none | array | Array to declare all GPIO behaviors
 | [NTP Server](#NTP-Server) | `"ntp"` | Gateway IP Address | string | NTP Server to get current date and time
 | [Timezone](#Timezone) | `"tz"` | `"UTC0"` | string | Timezone to set internal clock
 | [Timetable Actions](#Timetable-Actions) | `"tt"` | none | array | Actions that occur when configured time and date
@@ -323,6 +324,12 @@ For example, to set to HIGH GPIO 4 of third declared MCP interface:
 ```json
 "r" : [ { "g" : 304, "v" : 1 } ]
 ```
+
+## GPIOs Configuration Array
+
+Since HAA V12 Merlin, used GPIOs must be declared into an array with needed options, initial values, and behaviors.
+
+TO-DO.
 
 ## NTP Server
 
