@@ -138,6 +138,7 @@ When you do a fresh install of HAA using OTA, remember to do a complete power cy
 
 If you are using a [Third-Party Installation Tool](#third-party-installation-tools), it is important that you use these parameters in order to flash device right:
 
+- ESP8266 chips:
 | Parameter    | Value
 |:-------------|:----------
 | Baudrate     | 115200
@@ -146,6 +147,16 @@ If you are using a [Third-Party Installation Tool](#third-party-installation-too
 | SPI Speed    | 40MHz
 | Crystal Freq.| 26M
 | File         | fullhaaboot.bin at `0x0`
+
+- ESP32 chips:
+| Parameter    | Value
+|:-------------|:----------
+| Baudrate     | 460800
+| Flash Size   | 2MB (16Mbit)
+| Flash Mode   | DIO is the most common
+| SPI Speed    | 40MHz or 80MHz
+| Crystal Freq.| 
+| File         | fullhaaboot_esp32... variant at `0x0`
 
 # HomeKit setup
 
