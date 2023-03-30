@@ -329,7 +329,7 @@ For example, to set to HIGH GPIO 4 of third declared MCP interface:
 
 Since HAA V12 Merlin, used GPIOs must be declared into an array with needed options, initial values, and behaviors.
 
-TO-DO.
+See [GPIOs Configuration](GPIOs-Configuration) page to know details.
 
 ## NTP Server
 
