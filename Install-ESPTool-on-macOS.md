@@ -20,3 +20,10 @@ Alternatively, you can add Python binaries directory to `PATH`:
 ```shell
 ~/Library/Python/3.9/bin
 ```
+
+## Updating esptool
+
+To upgrade a current installation of esptool to last version:
+```shell
+python3 -m pip install --upgrade esptool
+```
