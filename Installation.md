@@ -6,7 +6,7 @@ Requisite: [ESPTool](https://github.com/espressif/esptool) must be installed in 
 
 1. Download **FullHAABoot** file from [Official HAA Repo](https://github.com/RavenSystem/haa/releases/latest). See table to know which file is needed:
 
-| Chip Family | File
+| Chip Type | File
 |:---------|:----------
 | ESP8266  | fullhaaboot.bin
 | ESP32    | fullhaaboot_esp32.bin
