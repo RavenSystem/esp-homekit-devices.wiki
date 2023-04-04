@@ -157,7 +157,7 @@ If you are using a [Third-Party Installation Tool](#third-party-installation-too
 | Flash Mode   | DIO is the most common
 | SPI Speed    | 40MHz or 80MHz
 | Crystal Freq.| 
-| File         | fullhaaboot_esp32... variant at `0x0`
+| File         | fullhaaboot_esp32... type at `0x0`
 
 # HomeKit setup
 
