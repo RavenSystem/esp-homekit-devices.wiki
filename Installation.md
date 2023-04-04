@@ -28,7 +28,7 @@ Requisite: [ESPTool](https://github.com/espressif/esptool) must be installed in 
     ```
 
 - For esp32 chips:
-    User right chip variant file.
+    User right chip type file.
 
     ```shell
     python3 -m esptool erase_flash
