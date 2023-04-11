@@ -43,7 +43,7 @@ Depending of selected mode, different options are available.
 |   `3`  | * Enable internal pull-up resistor
 
 
-### Output (`2`, `3`, `4` and `5`) options:
+### `2`, `3`, `4` and `5`. Output options:
 
 `[ gpio, mode, pull-up/down, initial value ]`
 
@@ -51,3 +51,21 @@ Depending of selected mode, different options are available.
 |:---------------:|:----------------
 |       `0`       | Set GPIO output to LOW value __(default)__
 |       `1`       | Set GPIO output to HIGH value
+
+
+### `6`. Input only with binary input (button/switch) support options:
+
+`[ gpio, mode, pull-up/down, button mode, button filter ]`
+
+|  Button mode  | Description
+|:-------------:|:----------------
+|       `0`     | Normal input __(default)__
+|       `1`     | Inverted input
+|       `2`     | Normal input with pulse detection
+|       `3`     | Inverted with pulse detection
+
+|  Button filter  | Description
+|:---------------:|:----------------
+|        `5`      | Default GPIO filter value __(default)__
+|   `1` to `255`  | Set filter value to avoid bounces and interferences. `1` is the softer value.
+
