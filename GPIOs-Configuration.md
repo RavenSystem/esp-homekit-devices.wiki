@@ -6,7 +6,14 @@ By default, GPIOs are disabled, but they must be configured as INPUT, OUTPUT, OP
 
 Structure of `"io":[...]` array is:
 
-`"io" : [ [ gpio, mode, options... ], [ gpio, mode, options... ], [ gpio, mode, options... ], ...]`
+```json
+"io" : [ 
+  [ gpio, mode, pull-up/down, options... ], 
+  [ gpio, mode, pull-up/down, options... ], 
+  [ gpio, mode, pull-up/down, options... ], 
+  ...
+]
+```
 
 - `gpio` is the GPIO number, according to hardware.
 - `mode` is the main operation mode for that `gpio`.
