@@ -137,6 +137,7 @@ to be entered e.g.
 ```json
 {
   "c": {
+    "io": [ [ 13, 2, 1 ], [ 0, 6, 1 ] ],
     "l": 13,
     "b": [{ "g": 0, "t": 5 }]
   }
@@ -189,6 +190,7 @@ list etc. then put it in this option.
 ```json
 {
   "c": {
+    "io": [ [ 13, 2, 1 ], [ 0, 6, 1 ] ],
     "l": 13,
     "b": [{ "g": 0, "t": 5 }],
     "n": "sonoff-laptop"
@@ -231,9 +233,11 @@ Enables PWM to be used by Zero-Cross detection. [PWM Frequency](#Custom-PWM-Freq
 
 | Key | Value | Description |
 |:----:|:-----:|:---|
-| `"zc"` | array | `[ GPIO, Interruption type, Internal pullup resistor ]`
+| `"zc"` | array | `[ GPIO, Interruption type ]`
 
 - GPIO: Number of GPIO where Zero-Cross pin is connected.
+
+Remember to declare used GPIO as Input into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
 
 - Interrupt type:
 Depending of how Zero-Cross hardware works, it is necessary to select correct interrupt. Normally, `HIGH to LOW` is the recommended value.
@@ -243,13 +247,6 @@ Depending of how Zero-Cross hardware works, it is necessary to select correct in
 | `1` | LOW to HIGH
 | `2` | HIGH to LOW
 | `3` | Both
-
-- Internal pullup resistor:
-
-| Type | Description |
-|:-----:|:------------|
-| `0` | Disable
-| `1` | Enable
 
 ## HAA Setup Service
 
@@ -272,12 +269,16 @@ key in configuration section. It contains an array of I2C buses.
 
 Each bus must have these settings:
 ```
-[ SCL, SDA, Frequency ]
+[ SCL, SDA, Frequency, SCL pull-up,  SDA pull-up ]
 ```
 
   - `SCL`: SCL GPIO.
-  - `SDA` SDA GPIO.
-  - `Frequency` Bus frequency in KiloHertz.
+  - `SDA`: SDA GPIO.
+  - `Frequency`: Bus frequency in KiloHertz.
+  - `SCL pull-up`: Internal SCL GPIO pull-up resistor. `0` disable, `1` enable.
+  - `SDA pull-up`: Internal SDA GPIO pull-up resistor. `0` disable, `1` enable.
+
+`SCL pull-up` and `SDA pull-up` are optional. Default value is `0` for both.
 
 First declared bus will be bus 0, and second will be bus 1.
 
