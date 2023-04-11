@@ -71,3 +71,23 @@ If MCP23017 interfaces are used, remember to use hundreds to select MCP23017 of 
 |        `5`      | Default GPIO filter value __(default)__
 |   `1` to `255`  | Set filter value to avoid bounces and interferences. `1` is the softer value.
 
+### Mode `7` and `8`. PWM Software options:
+
+`[ gpio, mode, pull-up/down, initial value, PWM mode, PWM dithering ]`
+
+|  Initial value  | Description
+|:---------------:|:----------------
+|       `0`       | Set PWM output value to `0` __(default)__
+|  `0` to `65535` | PWM output value
+
+|  PWM Mode  | Description
+|:----------:|:----------------
+|     `0`    | Normal Trailing __(default)__
+|     `1`    | Inverted Trailing
+|     `2`    | Normal Leading
+|     `3`    | Inverted Leading
+
+| PWM Dithering | Description
+|:-------------:|:----------------
+|     `0`       | No PWM Dithering __(default)__
+|`0` to `32768 `| Deformation of PWM to avoid noises and armonic interferences.
