@@ -284,7 +284,7 @@ First declared bus will be bus 0, and second will be bus 1.
 
 Example:
 ```json
-"ic" : [ [ 3, 2, 50000, 1, 1 ], [ 13, 14, 80000] ]
+"ic" : [ [ 3, 2, 80000, 1, 1 ], [ 13, 14, 500000 ] ]
 ```
 
 ## MCP23017 Interface
