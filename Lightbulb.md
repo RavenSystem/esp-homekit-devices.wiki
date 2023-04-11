@@ -38,8 +38,6 @@ The following configuration is available for lightbulbs:
 | [White point](#White-point) | `"wp"` | Make colors warmer or cooler
 | [Max power](#Max-power) | `"mp"` | Limit the maximum LED usage
 | [Curve factor](#Curve-factor) | `"cf"` | 
-| [Dithering](#Dithering) | `"di"` | PWM dithering to avoid harmonics and noise
-| [Trailing Leading](#Trailing-Leading) | `"ld"` | Trailing or leading type for each channel
 | [Initial values](#Initial-values) | `"it"` | Brightness, hue and saturation values used at boot
 | [Colour Transition Step](#Colour-Transition-Step) | `"st"` | Colour step value
 | [Automatic Dimmer Step Delay](#Automatic-Dimmer-Step-Delay) | `"d"` | Dimmer step delay
@@ -91,6 +89,8 @@ A lightbulb has two actions. The [Digital Outputs](Accessory-Configuration#Digit
 
 Depending on the lightbulb type connected to the device you will need to define
 the GPIO channels to control it. Available channels must be in a array.
+
+Remember to declare used GPIOs as PWM Output into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
 
 The rules for setting these channels with a PWM Lightbulb type are as follows:
 
