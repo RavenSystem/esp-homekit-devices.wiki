@@ -55,14 +55,16 @@ Depending of selected mode, different options are available.
 
 ### Mode `6`. Input only with binary input (button/switch) support options:
 
+If MCP23017 interfaces are used, remember to use hundreds to select MCP23017 of GPIO. For example, GPIO 6 of first MCP23017 will be `106`.
+
 `[ gpio, mode, pull-up/down, button mode, button filter ]`
 
 |  Button mode  | Description
 |:-------------:|:----------------
 |       `0`     | Normal input __(default)__
 |       `1`     | Inverted input
-|       `2`     | Normal input with pulse detection
-|       `3`     | Inverted with pulse detection
+|       `2`     | Normal input with pulse detection. Not available with MCP23017
+|       `3`     | Inverted with pulse detection. Not available with MCP23017
 
 |  Button filter  | Description
 |:---------------:|:----------------
