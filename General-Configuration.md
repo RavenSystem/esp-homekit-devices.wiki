@@ -8,6 +8,7 @@ This section is optional, and default values will be used if you don't use it.
 | [HomeKit Device Category](#HomeKit-Device-Category) | `"ct"` | none | integer | Customized device category
 | [Gratuitous ARP Period](#Gratuitous-ARP-Period) | `"e"` | `60` | float | Set a custom Gratuitous ARP packet period
 | [Binary Input Filter](#Binary-Input-Filter) | `"f"` | `10` | integer | Binary input debounce filter
+| [Binary Input Continuous Mode](#Binary-Input-Continuous-Mode) | `"c"` | `0` | integer | Binary input continuous mode setting
 | [HomeKit Clients](#HomeKit-Clients) | `"h"` | `20` | integer | Maximum number of simultaneous HomeKit Clients
 | [Invert Status LED](#Invert-status-LED-signal) | `"i"` | `3` | integer | Invert status LED GPIO and open-drain options
 | [I2C Bus](#I2C-Bus) | `"ic"` | none | array | I2C bus declaration
@@ -162,6 +163,15 @@ and 2550 (hard) to avoid interference such as debounce from the input when a but
 pressed.
 
 **NOTE: The binary input filter value is used for all binary inputs defined in the MEPLHAA script.**
+
+## Binary Input Continuous Mode
+
+| Key | Value | Description |
+|:----:|:-----:|:---|
+| `"c"` | `0` | **Disable (_default_)**
+|  | `1` | Enable
+
+By default, Binary Input Continuous Mode is not used because HAA uses hardware interruptions to detect changes in input GPIOs. But there are some GPIOs that don't allow hardware interruptions, like GPIO 16 from ESP8266. Use MCP23017 interfaces as input are incompatible with interruptions too, and GPIOs using pulse mode. In these cases, it is needed to enable Continuous Mode to avoid use of hardware interruptions.
 
 ## Custom Hostname
 
