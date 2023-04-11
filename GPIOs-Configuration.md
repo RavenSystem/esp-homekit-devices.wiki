@@ -6,5 +6,20 @@ By default, GPIOs are disabled, but they must be configured as INPUT, OUTPUT, OP
 
 Structure of `"io":[...]` array is:
 
-`"io" : [ [ gpio, mode, options... ], [ gpio, mode, options... ], [ gpio, mode, options...], ...]`
+`"io" : [ [ gpio, mode, options... ], [ gpio, mode, options... ], [ gpio, mode, options... ], ...]`
+
+- `gpio` is the GPIO number, according to hardware.
+- `mode` is the main operation mode for that `gpio`.
+
+Depending of selected mode, different options are available.
+
+| GPIO Mode | Description
+|:---------:|:----------------
+|     0     | Disable input and output __(default at boot)__
+|     1     | Input only
+|     2     | Output only
+|     3     | Output only with open-drain
+|     4     | Output and input with open-drain
+|     5     | Output and input
+|     6     | Input only with binary input (button/switch) support
 
