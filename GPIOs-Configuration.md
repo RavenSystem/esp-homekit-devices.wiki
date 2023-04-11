@@ -42,3 +42,12 @@ Depending of selected mode, different options are available.
 |   `2`  | * Enable internal pull-up and pull-down resistors
 |   `3`  | * Enable internal pull-up resistor
 
+
+## Output (`2`, `3`, `4` and `5`) options:
+
+`[ gpio, mode, pull-up/down, initial value ]`
+
+|  Initial value  | Description
+|:---------------:|:----------------
+|       `0`       | Set GPIO output to LOW value __(default)__
+|       `1`       | Set GPIO output to HIGH value
