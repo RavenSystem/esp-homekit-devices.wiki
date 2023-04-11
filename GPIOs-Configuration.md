@@ -15,15 +15,15 @@ Depending of selected mode, different options are available.
 
 **- Options with \* are available only for ESP32 models.**
 
-| Mode | Description
-|:----:|:----------------
-|   0  | Disable input and output __(default at boot)__
-|   1  | Input only
-|   2  | Output only
-|   3  | Output only with open-drain
-|   4 *| Output and input with open-drain
-|   5 *| Output and input
-|   6  | Input only with binary input (button/switch) support
-|   7  | PWM Software only output
-|   8  | PWM Software only output with open-drain
+|  Mode  | Description
+|:------:|:----------------
+|   `0`  | Disable input and output __(default at boot)__
+|   `1`  | Input only
+|   `2`  | Output only
+|   `3`  | Output only with open-drain
+|   `4` *| Output and input with open-drain
+|   `5` *| Output and input
+|   `6`  | Input only with binary input (button/switch) support
+|   `7`  | PWM Software only output
+|   `8`  | PWM Software only output with open-drain
 
