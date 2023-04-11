@@ -82,7 +82,7 @@ pressed.
 |        `5`      | Default GPIO filter value __(default)__
 |   `1` to `255`  | Set filter value to avoid bounces and interferences. `1` is the softer value.
 
-### Mode `7` and `8`. PWM Software options:
+### Modes `7` and `8`. PWM Software options:
 
 `[ gpio, mode, pull-up/down, initial value, PWM mode, PWM dithering ]`
 
