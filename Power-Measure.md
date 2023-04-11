@@ -140,8 +140,7 @@ This array is used to define configuration of desired chip.
 | ADE7953 | `"dt" : [ I2C Bus, Chip Address (decimal) ]` | I2C Bus declaration is needed
 <!-- markdownlint-enable MD013 -->
 
-Adding a value of 100 to `CF` or `CF1` GPIO number will enable its internal pull-up resistor.
-Adding a value of 100 to `Sel` GPIO number will declare GPIO as open-drain.
+Remember to declare used `CF` and `CF1` GPIOs as Input into `"io":[...]` array, and `Sel` GPIO as Output. See [GPIOs Configuration](GPIOs-Configuration)
 
 # Reading Period
 
