@@ -43,7 +43,7 @@ Depending of selected mode, different options are available.
 |   `3`  | * Enable internal pull-up resistor
 
 
-## Output (`2`, `3`, `4` and `5`) options:
+### Output (`2`, `3`, `4` and `5`) options:
 
 `[ gpio, mode, pull-up/down, initial value ]`
 
