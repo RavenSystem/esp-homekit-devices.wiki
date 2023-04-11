@@ -34,6 +34,9 @@ Depending of selected mode, different options are available.
 |   `7`  | PWM Software only output
 |   `8`  | PWM Software only output with open-drain
 
+Depending on the hardware attached to a GPIO there may be a need for
+enabling an internal pull-up or pull-down resistor.
+
 |  Pull-up/down  | Description
 |:--------------:|:----------------
 |  `-1`  | Don't apply any pull-up/down setting to GPIO and leave it as hardware init
@@ -59,12 +62,20 @@ If MCP23017 interfaces are used, remember to use hundreds to select MCP23017 of 
 
 `[ gpio, mode, pull-up/down, button mode, button filter ]`
 
+With some peripherals and hardware the actual GPIO signal may need to be inverted
+to ensure the correct action is performed when the GPIO changes state. This is
+normal for binary inputs that are active _low_.
+
 |  Button mode  | Description
 |:-------------:|:----------------
 |       `0`     | Normal input __(default)__
 |       `1`     | Inverted input
 |       `2`     | Normal input with pulse detection. Not available with MCP23017
 |       `3`     | Inverted with pulse detection. Not available with MCP23017
+
+The binary input filter `"f"` can be set to any integer value between `1` (soft)
+and `255` (hard) to avoid interference such as debounce from the input when a button
+pressed.
 
 |  Button filter  | Description
 |:---------------:|:----------------
