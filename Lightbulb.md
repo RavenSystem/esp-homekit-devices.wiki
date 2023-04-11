@@ -134,6 +134,8 @@ Adding a value of `100` to NRZ GPIO number will declare GPIO as open-drain.
 When NRZ Lightbulb type is selected, a NRZ Protocol must be defined. This protocol uses different times of pulses to 
 manage an array of LEDs. By default, NRZ Protocol uses WS2812b at 800MHz times, but any other protocol times can be used.
 
+Remember to declare used GPIOs as Output into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
+
 Times are available in datasheet of each LED type. Needed vales are `T0H`, `T1H` and `T0L`, and must be in us (microseconds).
 
 If several lightbulbs with NRZ Protocol and same GPIO are declared, `"nrz"` array must be declare only once, in one of them.
