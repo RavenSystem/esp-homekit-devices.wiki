@@ -274,7 +274,7 @@ Each bus must have these settings:
 
   - `SCL`: SCL GPIO.
   - `SDA`: SDA GPIO.
-  - `Frequency`: Bus frequency in Hertz.
+  - `Frequency`: Bus frequency in KiloHertz.
   - `SCL pull-up`: Internal SCL GPIO pull-up resistor. `0` disable, `1` enable.
   - `SDA pull-up`: Internal SDA GPIO pull-up resistor. `0` disable, `1` enable.
 
@@ -284,7 +284,7 @@ First declared bus will be bus 0, and second will be bus 1.
 
 Example:
 ```json
-"ic" : [ [ 3, 2, 80000, 1, 1 ], [ 13, 14, 500000 ] ]
+"ic" : [ [ 3, 2, 80, 1, 1 ], [ 13, 14, 500 ] ]
 ```
 
 ## MCP23017 Interface
