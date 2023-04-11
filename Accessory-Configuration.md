@@ -117,6 +117,8 @@ This is an array of objects defining the GPIOs the inputs use,
 configuration of the GPIO e.g. whether or not it needs a pull up resistor, and
 the state of the input e.g. normal or inverted signal.
 
+Remember to declare used GPIOs as Input only with binary input (button/switch) support into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
+
 A binary input is a GPIO pin (or pins) that causes service action `"0"` then
 service action `"1"` to be triggered
 each time the defined state in key `"b"` is met
@@ -130,20 +132,18 @@ to cause service actions `"0"` & `"1"` to be triggered.
 | Key | Default | Type | Description
 |:----:|:------:|------| -----------
 | `"g"` | none | integer | [Binary Input GPIO](#Binary-Input-GPIO)
-| `"p"` |   `1`  | integer | [Internal Pull-Up Resistor](#Internal-Pull-Up-Resistor)
-| `"i"` |   `0`  | integer | [Inverted Binary Input](#Inverted-Binary-Input)
-| `"f"` |   `5`  | integer | [Binary Input Filter](#Binary-Input-Filter)
 | `"t"` |   `1`  | integer | [Press Type](#Press-Type)
-| `"m"` |   `0`  | integer | [Mode](#Mode)
 
 ```json
 {
-  "c": {},
+  "c": {
+    "io": [ [ 0, 6, 1 ], [ 12, 2 ] ]
+  },
   "a": [{
     "t": 1,
     "0": { "r": [{ "g": 12, "v": 0 }] },
     "1": { "r": [{ "g": 12, "v": 1 }] },
-    "b": [{ "g": 0, "p": 1, "i": 0,  "t": 1 }]
+    "b": [{ "g": 0, "t": 1 }]
   }]
 }
 ```
@@ -166,42 +166,6 @@ These options are explained in more detail below.
 This option is mandatory for each binary input definition and must contain the GPIO
 number the input is connected to. If you want to use ESP8266 ADC as binary input, declare it as GPIO 17.
 
-## Internal Pull-Up Resistor
-
-| Key | Value | Description
-|:----:|:-----:|:---
-| `"p"` | `0` | No internal pull-up resistor used
-| | `1` | Enable internal pull-up resistor on GPIO input **(_default_)**
-
-Depending on the hardware attached to a GPIO there may be a need for
-enabling an internal pull-up resistor. The `"p"` option can be used to enable /
-disable the pull-up.
-
-## Inverted Binary Input
-
-| Key | Value | Description
-|:----:|:-----:|:---
-| `"i"` | `0` | **Normal input (_default_)**
-| | `1` | Inverted input
-
-With some peripherals and hardware the actual GPIO signal may need to be inverted
-to ensure the correct action is performed when the GPIO changes state. This is
-normal for binary inputs that are active _low_.
-The `"i"` option can be used to invert / leave the input signal.
-
-## Binary Input Filter
-
-| Key | Value | Description |
-|:----:|:-----:|:---|
-| `"f"` | `4` | **Soft debounce (_default_)**
-
-The binary input filter `"f"` can be set to any integer value between `1` (soft)
-and `255` (hard) to avoid interference such as debounce from the input when a button
-pressed.
-
-**NOTE: The binary input filter value overrides the general option `"f"` when
-defined for a service.**
-
 ## Press Type
 
 | Key | Value | Description
@@ -222,12 +186,15 @@ attached to different services or functions.
 
 ```json
 {
-  "c": { "l": 13 },
+  "c": {
+    "l": 13,
+    "io": [ [ 14, 6, 1 ], [ 12, 2 ] ]
+  },
   "a": [{
     "t": 1,
     "0": { "r": [{ "g": 12, "v": 0 }] },
     "1": { "r": [{ "g": 12, "v": 1 }] },
-    "b": [ { "g": 14, "p": 1, "t": 1 }, { "g": 14, "t": 0 }]
+    "b": [ { "g": 14, "t": 1 }, { "g": 14, "t": 0 }]
   }]
 }
 ```
@@ -237,14 +204,6 @@ types with the same GPIO `"g": 14` one of press type `1` and one of press type `
 When you press the button _down_ type `"t": 0` is triggered and on button _up_
 type `"t": 1` is triggered (**_the default type_**)
 
-## Mode
-
-| Key | Value | Description
-|:----:|:-----:|:---
-| `"m"` | `0` | **Continuous (_default_)**
-|     | `1` | Pulses
-
-This option defines the type of input signal.
 
 # ICMP Ping Inputs
 
