@@ -43,7 +43,7 @@ Depending of selected mode, different options are available.
 |   `3`  | * Enable internal pull-up resistor
 
 
-### `2`, `3`, `4` and `5`. Output options:
+### Modes `2`, `3`, `4` and `5`. Output options:
 
 `[ gpio, mode, pull-up/down, initial value ]`
 
@@ -53,7 +53,7 @@ Depending of selected mode, different options are available.
 |       `1`       | Set GPIO output to HIGH value
 
 
-### `6`. Input only with binary input (button/switch) support options:
+### Mode `6`. Input only with binary input (button/switch) support options:
 
 `[ gpio, mode, pull-up/down, button mode, button filter ]`
 
