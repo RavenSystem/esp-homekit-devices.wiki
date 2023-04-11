@@ -6,7 +6,7 @@ By default, GPIOs are disabled, but they must be configured as INPUT, OUTPUT, OP
 
 Structure of `"io":[...]` array is:
 
-```json
+```
 "io" : [ 
   [ gpio, mode, pull-up/down, options... ], 
   [ gpio, mode, pull-up/down, options... ], 
