@@ -88,8 +88,8 @@ pressed.
 
 |  Initial value  | Description
 |:---------------:|:----------------
-|       `0`       | Set PWM output value to `0` __(default)__
-|  `0` to `65535` | PWM output value
+|       `0`       | Set initial PWM output value to `0` __(default)__
+|  `0` to `65535` | Initial PWM output value
 
 |  PWM Mode  | Description
 |:----------:|:----------------
