@@ -115,9 +115,7 @@ Remember to declare used GPIO as Output into `"io":[...]` array. See [GPIOs Conf
 | Key | Value | Description |
 |:----:|:-----:|:---|
 | `"i"` | `0` | Do not invert
-| | `1` | Invert
-| | `2` | Do not invert and set as open-drain
-| | `3` | Invert and set as open-drain **(_default_)**
+| | `1` | Invert **(_default_)**
 
 Set the activation level for the LED GPIO output. On a Sonoff device the LED
 GPIO is usually active low, so you will need to invert the output of the GPIO
