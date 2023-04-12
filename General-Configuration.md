@@ -616,6 +616,8 @@ When using your device to transmit infra-red commands to control other devices
 you need to, **as a minimum**, set the `"t"` option to define the GPIO
 pin that the infra-red transmitter is connected to.
 
+Remember to declare used GPIO as Output into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
+
 The `"j"` option is used to invert the state of the IR Tx LED GPIO pin and configure open-drain HIGH output.
 
 | Key | Value | Description |
