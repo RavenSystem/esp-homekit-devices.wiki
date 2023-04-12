@@ -40,7 +40,7 @@ enabling an internal pull-up or pull-down resistor.
 |  Pull-up/down  | Description
 |:--------------:|:----------------
 |  `-1`  | Don't apply any pull-up/down setting to GPIO and leave it as hardware init. Needed for some GPIOs.
-|   `0`  | Floating. Disable internal pull-up and pull-down resistors. __(default at boot)__
+|   `0`  | Floating. Disable internal pull-up and pull-down resistors. __(default)__
 |   `1`  | Enable internal pull-up resistor
 |   `2`  | * Enable internal pull-down resistor
 |   `3`  | * Enable internal pull-up and pull-down resistors
