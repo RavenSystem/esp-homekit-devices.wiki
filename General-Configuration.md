@@ -99,6 +99,8 @@ and port. A FQDN hostname can be used.
 Set the GPIO pin used for LED status information. If you are using Sonoff
 devices, the LED is usually connected to GPIO 13 e.g. `{"l": 13}`
 
+Remember to declare used GPIO as Output into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
+
 | Blinks | Description |
 |:------:|:------------|
 | `1` | Accessory changes status
