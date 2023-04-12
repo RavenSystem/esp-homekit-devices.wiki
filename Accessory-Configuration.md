@@ -681,7 +681,7 @@ Available Action Types are:
 | [IR Action](#Send-IR-Code-Actions) | `"i"` | Send IR codes
 | [UART Actions](#UART-Actions) | `"u"` | Send commands via serial port
 | [Set Characteristic Actions](#Set-Characteristic-Actions) | `"c"` | Read value from a service characteristic and write it in other
-| [PWM Actions](#PWM-Actions) | `"c"` | Set a PWM value to a GPIO
+| [PWM Actions](#PWM-Actions) | `"q"` | Set a PWM value to a GPIO
 <!-- markdownlint-enable MD013 -->
 
 **NOTE: Within an action the copy action type `"a"` is mutually exclusive to
