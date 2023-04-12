@@ -20,7 +20,7 @@ Structure of `"io":[...]` array is:
 
 Depending of selected mode, different options are available.
 
-**- Options with \* are available only for ESP32 models.**
+**- Options with \* are available only for ESP32 models. They are incompatible with ESP8266 models.**
 
 |  Mode  | Description
 |:------:|:----------------
