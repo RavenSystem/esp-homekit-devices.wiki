@@ -670,8 +670,8 @@ in each service page.
 Available Action Types are:
 
 <!-- markdownlint-disable MD013 -->
-| Action Type | Key | Description |
-|:----|:-----------:|:------------|
+| Action Type | Key | Description
+|:----|:-----------:|:------------
 | [Service Action](#Service-Actions) | `"[n]"` | Actions specific to a service type
 | [Copy Action](#Copy-Actions) | `"a"` |  Shorthand format for copying an action
 | [Binary Output Action](#Binary-Outputs) | `"r"` | Change state of a GPIO
@@ -681,6 +681,7 @@ Available Action Types are:
 | [IR Action](#Send-IR-Code-Actions) | `"i"` | Send IR codes
 | [UART Actions](#UART-Actions) | `"u"` | Send commands via serial port
 | [Set Characteristic Actions](#Set-Characteristic-Actions) | `"c"` | Read value from a service characteristic and write it in other
+| [PWM Actions](#PWM-Actions) | `"c"` | Set a PWM value to a GPIO
 <!-- markdownlint-enable MD013 -->
 
 **NOTE: Within an action the copy action type `"a"` is mutually exclusive to
@@ -1338,6 +1339,26 @@ Read value from a source service characteristic and write it in a target service
 | [Target Service](#Target-Service-number) | `Ts` |  integer | Target Service index
 | Target Characteristic | `Tc`  | integer | Target Characteristic index
 <!-- markdownlint-enable MD013 -->
+
+## PWM Actions
+
+Set a PWM duty, frequency or dithering value to a GPIO declared as PWM.
+
+Remember to declare used GPIOs as PWM Output into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
+
+| Option | Values | Description
+|--------|------|:-----------
+| `[ GPIO, Duty, Frequency, Dithering ]` | array | Each action is an array of 4 elements.
+| `GPIO` | integer | GPIO declared as PWM
+| `Duty` | `0` to `65535` | Duty cycle of PWM. Default value is `0`
+| `Frequency` | integer | Frequency of PWM, in Hz. Default value is `0`
+| `Dithering ` | `0` to `32768` | Dithering value of PWM. Default value is `0`
+
+`GPIO` is mandatory.
+
+If you only want to change PWM frequency, set `GPIO` to `-1`.
+
+If you want to change `Dithering` without changing `Frequency`, set `Frequency` to `0`.
 
 # HomeKit Visibility
 
