@@ -701,6 +701,23 @@ In **ESP32** models, there are 3 UARTs with receive and transmit support.
 | | 1 | UART1
 | | 2 | UART2
 
+### UART GPIOs (Only ESP32 models)
+
+ESP32 can use any combination of GPIOs with UARTs. There is not default GPIOs, then it is mandatory to declare used GPIOs into 
+an array `"g":` for each UART port.
+
+`"g" : [ TX, RX, RTS, CTS ]`
+
+Pins that are not used must be declared with `-1`, or don't declare them, using a shorter array.
+
+For example, if you only want to use UART TX pin with GPIO 1, because it will be only used for output, you can declare array as:
+
+`"g" : [1]`
+
+Or if only RX pin will be used at GPIO 3:
+
+`"g" : [ -1, 3]`
+
 ### Mode (Only ESP32 models)
 
 UART supports different modes.
