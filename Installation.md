@@ -24,7 +24,7 @@ Requisite: [ESPTool](https://github.com/espressif/esptool) must be installed in 
 
     ```shell
     python3 -m esptool erase_flash
-    python3 -m esptool -b 115200 --before=default_reset --after=hard_reset write_flash -fs 1MB -fm dout -ff 40m 0x0 fullhaaboot.bin
+    python3 -m esptool -b 115200 --before=default_reset --after=hard_reset write_flash -fs 1MB -fm dout 0x0 fullhaaboot.bin
     ```
 
 - For esp32 chips:
@@ -32,7 +32,7 @@ Requisite: [ESPTool](https://github.com/espressif/esptool) must be installed in 
 
     ```shell
     python3 -m esptool erase_flash
-    python3 -m esptool -b 460800 --before=default_reset --after=hard_reset write_flash -fs 2MB -fm dio -ff 40m 0x0 fullhaaboot_esp32....bin
+    python3 -m esptool -b 460800 --before=default_reset --after=hard_reset write_flash -fs 2MB -fm dio 0x0 fullhaaboot_esp32....bin
     ```
 
 4. You must configure WiFi network, and you can configure your MEPLHAA Script.
