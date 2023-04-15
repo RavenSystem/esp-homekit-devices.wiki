@@ -658,8 +658,6 @@ To use UART ports you must configure them within the General Configuration and
 then use [UART Actions](Accessory-Configuration#UART-Actions) to send commands,
 but can not get status from your attached accessory.
 
-When UART0 is used, logs will be redirect to UART1 unless that is use also.
-
 ### Example
 
 ``` json
@@ -678,7 +676,7 @@ When UART0 is used, logs will be redirect to UART1 unless that is use also.
 In this example UART0 has been set up to communicate at 9600 baud, no parity
 and 0 stop bits.
 
-The UART will use GPIO lines 1 & 3 for communication.
+In esp8266, the UART will use GPIO lines 1 & 3 for communication.
 
 ### UART Number
 
@@ -687,13 +685,31 @@ This option was implemented in firmware version `2.1.0`
 
 The `"n"` key is used to define up to two UARTs can be configured and used to
 control accessories.
-UART0 supports both receive and transmit, UART1 supports only transmit.
+In **ESP8266**, there are 2 UARTs. UART0 supports both receive and transmit, UART1 supports only transmit.
 
 | Key | Value | Description |
 |:----:|:-----:|:---|
 | "n" | 0 | UART0, using GPIO 1 (_Tx_) & 3 (_Rx_)
 | | 1 | UART1, using GPIO 2 (_Tx_)
 | | 2 | UART0, using GPIO 15 (_Tx_) & 13 (_Rx_)
+
+In **ESP32** models, there are 3 UARTs with receive and transmit support.
+
+| Key | Value | Description |
+|:----:|:-----:|:---|
+| "n" | 0 | UART0
+| | 1 | UART1
+| | 2 | UART2
+
+### Mode (Only ESP32 models)
+
+UART supports different modes.
+
+| Key | Value | Description |
+|:----:|:-----:|:---|
+| "m" | 0 | UART **_default_**
+| | 1 | RS485 Half duplex
+| | 2 | IrDA
 
 ### Speed (Baudrate)
 
@@ -702,6 +718,8 @@ The following baudrates are supported:
 
 | Key | Value | Description |
 |:----:|:-----:|:---|
+| | 460800 | Only ESP32 models
+| | 230400 | Only ESP32 models
 | "s" | 115200 | **_default_**
 | | 57600 |
 | | 38400 |
