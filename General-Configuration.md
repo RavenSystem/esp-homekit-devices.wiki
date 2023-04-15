@@ -72,6 +72,8 @@ Enabling log output is only useful if you need to see what the firmware is doing
 When enabling serial port logging ensure that you have a terminal attached to
 the UART output. In order to view the output.
 
+Remember to [configure used UART](#UART-Configuration) when enabling serial port logging.
+
 If network logging is enabled then the log output can be captured and viewed
 using the following command on macOS or GNU/Linux:
 
