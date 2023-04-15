@@ -740,9 +740,9 @@ The following baudrates are supported:
 
 | Key | Value | Description |
 |:----:|:-----:|:---|
-| | 460800 | Only ESP32 models
+| `"s"` | 460800 | Only ESP32 models
 | | 230400 | Only ESP32 models
-| "s" | 115200 | **_default_**
+| | 115200 | **_default_**
 | | 57600 |
 | | 38400 |
 | | 19200 |
