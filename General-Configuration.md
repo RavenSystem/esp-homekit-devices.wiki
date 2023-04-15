@@ -49,12 +49,15 @@ can be configured to be taken when specific device events occur.
 | `"o"` | `0` | **Disable log output (_default_)**
 | | `1` | Enable UART0 log output
 | | `2` | Enable UART1 log output
-| | `3` | Enable Network log output. View with `nc -kulnw0 45678`
-| | `4` | Enable UART0 & Network log output
-| | `5` | Enable UART1 & Network log output
-| | `6` | Enable Network log output with buffer
-| | `7` | Enable UART0 & Network log output with buffer
-| | `8` | Enable UART1 & Network log output with buffer
+| | `3` | Enable UART2 log output (Only ESP32 models)
+| | `4` | Enable Network log output. View with `nc -kulnw0 45678`
+| | `5` | Enable UART0 & Network log output
+| | `6` | Enable UART1 & Network log output
+| | `7` | Enable UART2 & Network log output (Only ESP32 models)
+| | `8` | Enable Network log output with buffer
+| | `9` | Enable UART0 & Network log output with buffer
+| | `10` | Enable UART1 & Network log output with buffer
+| | `11` | Enable UART2 & Network log output with buffer (Only ESP32 models)
 
 The new _Advanced Logger Library_ was implemented in HAA v2.4.0.
 This library provides additional options for outputting log information and
