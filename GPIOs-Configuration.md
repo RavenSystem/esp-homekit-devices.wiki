@@ -10,14 +10,14 @@ Structure of `"io":[...]` array is:
 
 ```
 "io" : [ 
-  [ [ gpio 1, gpio 2, gpio 3, ...], mode, pull-up/down, options... ], 
-  [ [ gpio 1, gpio 2, gpio 3, ...], mode, pull-up/down, options... ], 
-  [ [ gpio 1, gpio 2, gpio 3, ...], mode, pull-up/down, options... ], 
+  [ [ gpio 1, gpio 2, gpio N, ...], mode, pull-up/down, options... ], 
+  [ [ gpio 1, gpio 2, gpio N, ...], mode, pull-up/down, options... ], 
+  [ [ gpio 1, gpio 2, gpio N, ...], mode, pull-up/down, options... ], 
   ...
 ]
 ```
 
-- `[ gpio 1, gpio 2, gpio 3, ...]` is a GPIO array, according to hardware.
+- `[ gpio 1, gpio 2, gpio N, ...]` is a GPIO array, according to hardware. All GPIO numbers into this array will have same configuration as follow.
 - `mode` is the main operation mode for these `[ gpios ]`.
 
 Depending of selected mode, different options are available.
