@@ -2,23 +2,23 @@
 
 Since HAA V12 Merlin, GPIOs behavior must be configured in an array to determine how hardware will work.
 
-This array is declared by the key `"io":[...]` and contains other arrays. Each other array is a GPIO declaration.
+This array is declared by the key `"io":[...]` and contains other arrays. Each other array is a group of GPIOs declaration.
 
 By default, GPIOs are disabled, but they must be configured as INPUT, OUTPUT, OPEN-DRAIN... with different options, like pull-up resistors, modes, PWM...
 
-Structure of `"io":[...]` array is:
+Structure of `"io":[ [...], ...]` array is:
 
 ```
 "io" : [ 
-  [ gpio, mode, pull-up/down, options... ], 
-  [ gpio, mode, pull-up/down, options... ], 
-  [ gpio, mode, pull-up/down, options... ], 
+  [ [ gpio 1, gpio 2, gpio 3, ...], mode, pull-up/down, options... ], 
+  [ [ gpio 1, gpio 2, gpio 3, ...], mode, pull-up/down, options... ], 
+  [ [ gpio 1, gpio 2, gpio 3, ...], mode, pull-up/down, options... ], 
   ...
 ]
 ```
 
-- `gpio` is the GPIO number, according to hardware.
-- `mode` is the main operation mode for that `gpio`.
+- `[ gpio 1, gpio 2, gpio 3, ...]` is a GPIO array, according to hardware.
+- `mode` is the main operation mode for these `[ gpios ]`.
 
 Depending of selected mode, different options are available.
 
@@ -52,7 +52,7 @@ enabling an internal pull-up or pull-down resistor.
 
 ### Modes `2`, `3`, `4` and `5`. Output options:
 
-`[ gpio, mode, pull-up/down, initial value ]`
+`[ [ gpios ], mode, pull-up/down, initial value ]`
 
 |  Initial value  | Description
 |:---------------:|:----------------
@@ -64,7 +64,7 @@ enabling an internal pull-up or pull-down resistor.
 
 If MCP23017 interfaces are used, remember to use hundreds to select MCP23017 of GPIO. For example, GPIO 6 of first MCP23017 will be `106`.
 
-`[ gpio, mode, pull-up/down, button mode, button filter ]`
+`[ [ gpios ], mode, pull-up/down, button mode, button filter ]`
 
 With some peripherals and hardware the actual GPIO signal may need to be inverted
 to ensure the correct action is performed when the GPIO changes state. This is
@@ -88,7 +88,7 @@ pressed.
 
 ### Modes `7` and `8`. PWM Software options:
 
-`[ gpio, mode, pull-up/down, initial value, PWM mode, PWM dithering ]`
+`[ [ gpios ], mode, pull-up/down, initial value, PWM mode, PWM dithering ]`
 
 |  Initial value  | Description
 |:---------------:|:----------------
