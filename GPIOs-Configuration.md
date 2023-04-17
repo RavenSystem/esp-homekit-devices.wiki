@@ -28,7 +28,7 @@ ADC pin of ESP8266 doesn't need any declaration here.
 
 |  Mode  | Description
 |:------:|:----------------
-|   `0`  | Disable input and output __(default at boot)__
+|   `0`  | Disable input and output __(default)__
 |   `1`  | Input only
 |   `2`  | Output only
 |   `3`  | Output only with open-drain
