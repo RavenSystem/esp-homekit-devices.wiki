@@ -6,7 +6,7 @@ This array is declared by the key `"io":[...]` and contains other arrays. Each o
 
 By default, GPIOs are disabled, but they must be configured as INPUT, OUTPUT, OPEN-DRAIN... with different options, like pull-up resistors, modes, PWM...
 
-Structure of `"io":[ [...], ...]` array is:
+Structure of `"io":[...]` array is:
 
 ```
 "io" : [ 
