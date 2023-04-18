@@ -28,7 +28,6 @@ This section is optional, and default values will be used if you don't use it.
 | [Zero Cross GPIO](#Zero-Cross-GPIO) | `"zc"` | none | array | Configure Zero-Cross GPIO
 | [HAA Setup Service](#HAA-Setup-Service) | `"s"` | `1` | integer | Set accessory number where HAA Setup Service will be
 | [UART Configuration](#UART-Configuration) | `"r"` | none | array | UART configuration settings
-| [UART Receiver Lengths](#UART-Receiver-Lengths) | `"ul"` | `[1,128]` | array | UART Receiver minimum and maximum length
 | [IR Configuration](#Infra-red-Configuration) | `"t"`<br>`"j"`<br>`"x"`<br>`"p"` | none | integer<br>integer<br>integer<br>string | Infra-red configuration settings
 | [Serial Number Prefix](#Serial-Number-Prefix) | `"sn"` | `XXXXXX-<Acc#>` | string | Customise serial number provided to HomeKit on pairing
 | [WiFi Sleep Mode](#WiFi-Sleep-Mode) | `"d"` | `1` | integer | Select WiFi Sleep mode for power save
@@ -705,9 +704,11 @@ In **ESP8266**, there are 2 UARTs. UART0 supports both receive and transmit, UAR
 
 | Key | Value | Description |
 |:----:|:-----:|:---|
-| "n" | 0 | UART0, using GPIO 1 (_Tx_) & 3 (_Rx_)
-| | 1 | UART1, using GPIO 2 (_Tx_)
-| | 2 | UART0, using GPIO 15 (_Tx_) & 13 (_Rx_)
+| `"n"` | `0` | UART0, using GPIO 1 (_Tx_) & 3 (_Rx_)
+| | `1` | UART1, using GPIO 2 (_Tx_)
+| | `2` | UART0, using GPIO 15 (_Tx_) & 13 (_Rx_)
+| | `10` | Same as `0`, but enabling receiver
+| | `12` | Same as `2`, but enabling receiver
 
 In **ESP32** models, there are 3 UARTs with receive and transmit support.
 
@@ -716,6 +717,9 @@ In **ESP32** models, there are 3 UARTs with receive and transmit support.
 | "n" | 0 | UART0
 | | 1 | UART1
 | | 2 | UART2
+| | 10 | Same as `0`, but enabling receiver
+| | 11 | Same as `1`, but enabling receiver
+| | 12 | Same as `2`, but enabling receiver
 
 ### UART GPIOs (Only ESP32 models)
 
@@ -786,11 +790,11 @@ The following options are supported:
 | | 2 | 1.5 bits
 | | 3 | 2 bits
 
-## UART Receiver Lengths
+### UART Receiver Lengths
 
 Option to configure minimum and maximum length of received UART commands when UART Receiver is used.
 ```
-"ul" : [ min , Max ]
+"l" : [ min , Max ]
 ```
 
 ## Device Actions
