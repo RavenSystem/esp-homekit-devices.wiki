@@ -24,7 +24,7 @@ This section is optional, and default values will be used if you don't use it.
 | [Log server](#Log-server) | `"ot"` | `"255.255.255.255:45678"` | string | Host and port to send UDP network logs
 | [Ping Action Period](#Ping-Action-Period) | `"pt"` | `5` | float | Time between ping actions
 | [Ping Gateway Watchdog](#Ping-Gateway-Watchdog) | `"w"` | disabled | integer | Network watchdog action
-| [PWM Frequency](#Custom-PWM-Frequency) | `"q"` | `305` | integer | Set a custom PWM frequency
+| [Software PWM Frequency](#Software-PWM-Frequency) | `"q"` | `305` | integer | Set a custom software PWM frequency
 | [Zero Cross GPIO](#Zero-Cross-GPIO) | `"zc"` | none | array | Configure Zero-Cross GPIO
 | [HAA Setup Service](#HAA-Setup-Service) | `"s"` | `1` | integer | Set accessory number where HAA Setup Service will be
 | [UART Configuration](#UART-Configuration) | `"r"` | none | array | UART configuration settings
@@ -220,13 +220,13 @@ boot, the name will be `HAA-XXXXXX`.**
 
 HAA sends a Gratuitous ARP packet (GARP) each 60 seconds, by default, to prevent ARP spoofing attacks and keep WiFi connectivity. Using a very low value, like `"e":3`, could help to keep WiFi connectivity and avoid disconnections in noise environments.
 
-## Custom PWM Frequency
+## Software PWM Frequency
 
 | Key | Value | Description |
 |:----:|:-----:|:---|
 | `"q"` | `1` to `2000` | **305 Hz (_default_)**
 
-This option enables the setting of a custom PWM frequency in Hz. The value can
+This option enables the setting of a custom software PWM frequency in Hz. The value can
 be set from 1 to 2000. The default is 305 Hz.
 
 A custom PWM frequency is predominantly used when controlling lighting. Setting `"q"` 
