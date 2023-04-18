@@ -218,7 +218,11 @@ This mode will send the specified I2C command to device, and will wait specified
 
 ## 23, 24 and 25: UART Receiver
 
-Read raw values from `UART0` (`UART1` has not RX). Raw value is defined by [Data Format](#Data-Format) array.
+Read data from selected UART. Data is defined by [Data Format](#Data-Format) array.
+
+In ESP8266 chips, only `UART0` is available (`UART1` has not RX).
+
+In ESP32 chips, used UART must be selected with `"u":` key. Default is `"u":0`.
 
 In order to work with these types, [UART Configuration](https://github.com/RavenSystem/esp-homekit-devices/wiki/General-Configuration#UART-Configuration) is required; and [UART Receiver Lengths](https://github.com/RavenSystem/esp-homekit-devices/wiki/General-Configuration#UART-Receiver-Lengths) is available.
 
