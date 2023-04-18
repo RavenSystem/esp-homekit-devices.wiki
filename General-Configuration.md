@@ -31,6 +31,7 @@ This section is optional, and default values will be used if you don't use it.
 | [UART Receiver Lengths](#UART-Receiver-Lengths) | `"ul"` | `[1,128]` | array | UART Receiver minimum and maximum length
 | [IR Configuration](#Infra-red-Configuration) | `"t"`<br>`"j"`<br>`"x"`<br>`"p"` | none | integer<br>integer<br>integer<br>string | Infra-red configuration settings
 | [Serial Number Prefix](#Serial-Number-Prefix) | `"sn"` | `XXXXXX-<Acc#>` | string | Customise serial number provided to HomeKit on pairing
+| [WiFi Sleep Mode](#WiFi-Sleep-Mode) | `"d"` | `1` | integer | Select WiFi Sleep mode for power save
 | [mDNS TTL](#HomeKit-mDNS-TTL) | `"ttl"` | `[4500,2250]` | array | mDNS configuration
 | [Unsecure Rest API](#Enable-Unsecure-HomeKit-rest-API) | `"u"` | `0` | integer | Enable / Disable HomeKit unencrypted Rest API
 | [Setup Mode Toggle Count](#Setup-Mode-Toggle-Count) | `"z"` | `8` | integer | Count of times I/O must be toggled to enter setup mode
@@ -517,6 +518,16 @@ You can download HomeKit specifications to know how to build its JSON from
 here: <https://developer.apple.com/homekit/specification/>
 
 <!-- TODO:: Add a new section on controlling your device via the REST API -->
+
+## WiFi Sleep Mode
+
+Option to enable or disable WiFi Modem sleep. By default, WiFi driver will use router DTIM beacon to transmit and receive data; but some networks can be incompatible with this, and disable WiFi sleep modem is needed.
+
+| Key | Value | Description |
+|:----:|:-----:|:---|
+| `"d"` | `1` | **Enable WiFi Modem Sleep (_default_)**
+| | 0 | Disable WiFi Sleep
+
 
 ## HomeKit mDNS TTL
 
