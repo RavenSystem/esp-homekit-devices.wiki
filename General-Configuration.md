@@ -794,8 +794,10 @@ The following options are supported:
 
 Option to configure minimum and maximum length of received UART commands when UART Receiver is used.
 ```
-"l" : [ min , Max ]
+"l" : [ min , max ]
 ```
+
+Values must be between `1` and `255`. And `min` value can not be greater than `max` value.
 
 ## Device Actions
 
