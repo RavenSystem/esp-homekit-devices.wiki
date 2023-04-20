@@ -37,6 +37,7 @@ ADC pin of ESP8266 doesn't need any declaration here.
 |   `6`  | Input only with binary input (button/switch) support
 |   `7`  | PWM Software only output
 |   `8`  | PWM Software only output with open-drain
+|  `10`  | * ADC Input
 
 Depending on the hardware attached to a GPIO there may be a need for
 enabling an internal pull-up or pull-down resistor.
