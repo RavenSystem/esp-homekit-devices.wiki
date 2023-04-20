@@ -95,6 +95,8 @@ pressed.
 |       `0`       | Set initial PWM output value to `0` __(default)__
 |  `0` to `65535` | Initial PWM output value
 
+By default, trailing mode is used. But some hardware may require to use leading, like TRIACs. This array will specify which channels must be leading:
+
 |  PWM Mode  | Description
 |:----------:|:----------------
 |     `0`    | Normal Trailing __(default)__
