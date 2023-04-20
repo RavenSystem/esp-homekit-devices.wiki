@@ -131,6 +131,8 @@ Adding a value of `100` to NRZ GPIO number will declare GPIO as open-drain.
 
 # NRZ Protocol
 
+Note: NRZ is NOT supported by ESP32-C2 chips.
+
 When NRZ Lightbulb type is selected, a NRZ Protocol must be defined. This protocol uses different times of pulses to 
 manage an array of LEDs. By default, NRZ Protocol uses WS2812b at 800MHz times, but any other protocol times can be used.
 
@@ -283,24 +285,6 @@ This variable is between 0 and 1 and can be used to limit the maximum LED usage 
 # Curve factor
 
 If you wish to keep your whites as bright as possible but also subdue the white LEDs for better pastels, this may be for you. This curve factor is the parameter "a" in the ‘power curve’ function 1-(exp(ax)-1)/(exp(a)-1), where x is the saturation in the range (0,1). The syntax is `"cf":#`, and typical ranges would be between -5 and 5. Negative values suppress the white LEDs and positive values keep them turned on (relative to how they are to begin with), so start with something like "cf":-1 if you want to play with it. While 0 technically corresponds to a linear power curve, I use this case to turn off the power curve altogether. If you want something close to linear, use `"cf":0.1`. 
-
-# Dithering
-
-Deformation of PWM to avoid noises and armonic interferences.
-
-| Key | Value | Description |
-|:-----:|:----:|:------------|
-| `"di"` | `0` | **(_default_)**
-| | `0` to `32768` | 
-
-# Trailing Leading
-
-By default, trailing mode is used. But some hardware may require to use leading, like TRIACs. This array will specify which channels must be leading:
-
-| Key | Value | Description |
-|:-----:|:----:|:------------|
-| `"ld"` | none | **(_default_)**
-|| `[ N, ... ]` | `N` must be `0` (Trailing) or `1` (Leading) for each channel
 
 # Initial values
 
