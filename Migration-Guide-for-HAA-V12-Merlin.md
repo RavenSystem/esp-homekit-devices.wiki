@@ -45,5 +45,22 @@ Declarations of type `"r":[{...}]` into actions, that set a GPIO LOW or HIGH, to
 
 ## Binary Inputs
 
+Some Services use special drivers with GPIO, and now they need to declare them into `"io":[...]` array.
+
+### Power Measure Service with HLW8012/BL0937
+
+`"dt" : [ CF, CF1, Sel ]`: Power Measure service with `"n":1` or `"n":2` needs to declare used CF and CF1 GPIOs as Input into "io":[...] array, and Sel GPIO as Output. See [GPIOs Configuration](https://github.com/RavenSystem/esp-homekit-devices/wiki/Migration-Guide-for-HAA-V12-Merlin/GPIOs-Configuration)
+
+For example:
+
+`"dt" : [ 12, 13, 15 ]` will need:
+
+```json
+"io":[
+  [ [ 12, 13 ], 0, 1 ],
+  [ [ 15 ], 0, 2 ]
+]
+```
+
 ## Buttons/Switches
 
