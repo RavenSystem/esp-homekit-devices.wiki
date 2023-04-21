@@ -69,3 +69,29 @@ For example:
 
 ### Free Monitor Service with Pulse
 
+GPIOs from `"g" : [ GPIO, Type, Pull-up, Trigger GPIO ]` must be declared into `"io":`array.
+
+Because `Pull-up` is declared into `"io"` array, it must be removed from `"g":[...]` array from Free Monitor, because in v12, declaration is `"g" : [ GPIO, Type, Trigger GPIO ]`.
+
+`GPIO` must be Input. If Pull-up is missing or `0`, remove it from following declaration:
+
+```json
+[ [ GPIO ], 1, Pull-up ]
+```
+
+`Trigger GPIO` must be Output:
+
+```json
+[ [ Trigger GPIO ], 2 ]
+```
+
+For example:
+
+`"g" : [ 12, 1, 1, 16 ]` will be `"g" : [ 12, 1, 16 ]`, and needs:
+
+```json
+"io":[
+  [ [ 12 ], 1, 1],
+  [ [ 16 ], 2 ]
+]
+```
