@@ -73,17 +73,9 @@ GPIOs from `"g" : [ GPIO, Type, Pull-up, Trigger GPIO ]` must be declared into `
 
 Because `Pull-up` is declared into `"io"` array, it must be removed from `"g":[...]` array from Free Monitor, because in v12, declaration is `"g" : [ GPIO, Type, Trigger GPIO ]`.
 
-`GPIO` must be Input. If Pull-up is missing or `0`, remove it from following declaration:
+`GPIO` must be Input. If Pull-up is missing or `0`, remove it from following declaration: `[ [ GPIO ], 1, Pull-up ]`
 
-```json
-[ [ GPIO ], 1, Pull-up ]
-```
-
-`Trigger GPIO` must be Output:
-
-```json
-[ [ Trigger GPIO ], 2 ]
-```
+`Trigger GPIO` must be Output: `[ [ Trigger GPIO ], 2 ]`
 
 For example:
 
