@@ -1,5 +1,3 @@
-**THIS IS STILL IN A BETA STAGE AND CAN CHANGE**
-
 Since HAA V12 Merlin, GPIOs behavior must be configured in an array to determine how hardware will work.
 
 This array is declared by the key `"io":[...]` and contains other arrays. Each other array is a group of GPIOs declaration.
