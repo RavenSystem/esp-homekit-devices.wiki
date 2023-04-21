@@ -109,3 +109,15 @@ By default, trailing mode is used. But some hardware may require to use leading,
 |:-------------:|:----------------
 |     `0`       | No PWM Dithering __(default)__
 |`0` to `32768 `| Deformation of PWM to avoid noises and armonic interferences.
+
+### Mode `10`. ADC (Only ESP32)
+
+`[ [ gpios ], mode, pull-up/down, attenuation ]`
+
+|  Attenuation | Description
+|:----------:|:----------------
+|     `0`    | No input attenuation, ADC can measure up to approx __(default)__
+|     `1`    | The input voltage of ADC will be attenuated extending the range of measurement by about 2.5 dB (1.33 x)
+|     `2`    | The input voltage of ADC will be attenuated extending the range of measurement by about 6 dB (2 x)
+|     `3`    | The input voltage of ADC will be attenuated extending the range of measurement by about 11 dB (3.55 x)
+
