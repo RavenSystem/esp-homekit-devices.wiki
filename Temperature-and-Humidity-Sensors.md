@@ -107,7 +107,7 @@ Sensor GPIO is defined by the `"g"` key contained within the service object.
 Home Accessory Architect only supports one-wire temperature and humidity sensors.
 This is a mandatory option that specifies the GPIO the sensor is connected to.
 
-**NOTE:** When specifying a thermistor sensor type the value of `"g"` will be
+**NOTE:** When specifying a thermistor sensor type (ADC) for ESP8266, the value of `"g"` will be
 ignored.
 
 # Sensor Type
