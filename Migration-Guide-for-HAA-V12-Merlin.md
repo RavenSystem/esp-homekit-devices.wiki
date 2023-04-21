@@ -49,6 +49,14 @@ Declarations of type `"r":[{...}]` into actions, that set a GPIO LOW or HIGH, to
 
 TO-DO
 
+## PWM
+
+TO-DO
+
+## NRZ
+
+TO-DO
+
 ## Binary Inputs
 
 Some Services use special drivers with GPIO, and now they need to declare them into `"io":[...]` array.
@@ -88,3 +96,7 @@ For example:
   [ [ 16 ], 2 ]
 ]
 ```
+
+# UART
+
+TO-DO
