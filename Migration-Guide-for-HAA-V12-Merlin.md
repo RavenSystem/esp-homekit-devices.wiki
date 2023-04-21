@@ -17,7 +17,9 @@ Declarations of type `"r":[{...}]` into actions, that set a GPIO LOW or HIGH, to
 `"r":[{"g":12}]` will need the following declaration into `"io"`:
 
 ```json
-[ [ 12 ], 0, 2 ]
+"io":[
+  [ [ 12 ], 0, 2 ]
+]
 ```
 
 ### Example 2:
@@ -25,7 +27,9 @@ Declarations of type `"r":[{...}]` into actions, that set a GPIO LOW or HIGH, to
 `"r":[{"g":12},{"g":13,"v":1}]` will need the following declaration into `"io"`. Note that GPIOs `12` and `13` has same configuration:
 
 ```json
-[ [ 12, 13 ], 0, 2 ]
+"io":[
+  [ [ 12, 13 ], 0, 2 ]
+]
 ```
 
 ### Example 1:
@@ -33,8 +37,10 @@ Declarations of type `"r":[{...}]` into actions, that set a GPIO LOW or HIGH, to
 `"r":[{"g":5,"n":1}]` and other action with `"r":[{"g":4,"v":1}]` will need the following declaration into `"io"` and `"n":1` used to set GPIO 5 to HIGH must be removed, because initial state now is declared in `"io"`:
 
 ```json
-[ [ 5 ], 0, 2, 1 ],
-[ [ 4 ], 0, 2 ]
+"io":[
+  [ [ 5 ], 0, 2, 1 ],
+  [ [ 4 ], 0, 2 ]
+]
 ```
 
 ## Binary Inputs
