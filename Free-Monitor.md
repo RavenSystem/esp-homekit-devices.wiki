@@ -246,15 +246,15 @@ Value of target characteristic will be overwritten, but no actions will be trigg
 Array that contains GPIO and pulse type, used by Free Monitor Pulse Type. GPIO 16 can NOT be used because it does not support hardware interrupts.
 
 ```
-"g" : [ GPIO, Type, Pull-up ]
+"g" : [ GPIO, Type ]
 ```
 
 Remember to declare GPIO as Input into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
 
-Optionally, an extra GPIO can be declared to send a trigger pulse when [Pulse Width](#3-Pulse-Width) is used. If trigger GPIO is inverted, a value of 100 must be added to GPIO number. Example: Inverted GPIO `4` will be `104`.
+Optionally, an extra GPIO can be declared to send a trigger pulse when [Pulse Width](#3-Pulse-Width) is used. If `trigger GPIO` is inverted, a value of 100 must be added to GPIO number. Example: Inverted GPIO `4` will be `104`.
 
 ```
-"g" : [ GPIO, Type, Pull-up, Trigger GPIO ]
+"g" : [ GPIO, Type, Trigger GPIO ]
 ```
 
 Remember to declare Trigger GPIO as Output into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
