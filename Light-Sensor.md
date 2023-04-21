@@ -12,6 +12,7 @@ The following configuration is available:
 |---------|:-----:|-------------|
 | [Wildcard Actions](#Wildcard-Actions) | `"y[n]` | Perform an action when a service reaches a target lux value
 | [Sensor Type](#Sensor-Type) | `"n"` | Type of sensor attached to service
+| [GPIO](#GPIO) | `"g"` | GPIO used by ADC for ESP32 chips
 | [Configuration Data Array](#Configuration-Data) | `"dt"` |
 | [Resistor Value](#Resistor-Value) | `"re"` | 
 | [Power Value](#Power-Value) | `"po"` | 
@@ -49,6 +50,16 @@ Sensor type is defined by the `"n"` key contained within the service object.
 |     | `1` | ADC
 |     | `2` | BH1750. Requires I2C bus declaration
 <!-- markdownlint-enable MD013 -->
+
+# GPIO
+
+Only needed for ESP32, because ESP8266 has only one ADC pin.
+
+Remember to declare GPIO as ADC into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
+
+| Key | Type | Description |
+|:---:|:----:|:-------------|
+| `"g"` | integer | GPIO number
 
 # Configuration Data
 
