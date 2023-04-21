@@ -18,7 +18,7 @@ The following configuration is available:
 |---------|:-----:|-------------|
 | [Free Monitor Type](#Free-Monitor-Type) | `"n"` | Type of source
 | [Target HomeKit Characteristic](#Target-HomeKit-Characteristic) | `"tg"` | Characteristic of other service that receives Free Monitor value
-| [GPIO](#GPIO) | `"g"` | Declarations used by Pulse Type
+| [GPIO](#GPIO) | `"g"` | Declarations used by Pulse Type or ADC
 | [I2C Data](#I2C-Data) | `"ic"` | Declarations to connect to target I2C device
 | [I2C Initial Commands](#I2C-Initial-Commands) | `"in"` | Declarations used by I2C to init connected hardware
 | [I2C Trigger Command](#I2C-Trigger-Command) | `"it"` | Declarations used by I2C to configure trigger command
