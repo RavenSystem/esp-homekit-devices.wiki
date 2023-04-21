@@ -43,6 +43,9 @@ Declarations of type `"r":[{...}]` into actions, that set a GPIO LOW or HIGH, to
 ]
 ```
 
+## Buttons/Switches
+
+
 ## Binary Inputs
 
 Some Services use special drivers with GPIO, and now they need to declare them into `"io":[...]` array.
@@ -62,5 +65,5 @@ For example:
 ]
 ```
 
-## Buttons/Switches
+### Free Monitor Service with Pulse
 
