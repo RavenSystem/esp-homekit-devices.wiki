@@ -116,7 +116,7 @@ Configure GPIOs to use as ADC Inputs. It has a 12 bits width, getting raw values
 
 Check which GPIOs are ADC available, because only ADC unit 1 is supported. ADC unit 2 from some ESP32 chips can not be used because it is attached to WiFi and both are self-exclusive.
 
-ESP8266 has only one ADC pin with 10 bits width (`` to `1023`) and it doesn't need any configuration.
+ESP8266 has only one ADC pin with 10 bits width (`0` to `1023`) and it doesn't need any configuration.
 
 `[ [ gpios ], mode, pull-up/down, attenuation ]`
 
