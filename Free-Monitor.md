@@ -148,11 +148,13 @@ If `Source Number` doesn't need a `Characteristic number`, use a value of `0`. A
 
 ## 10 and 11: ADC
 
-Raw values come from Analog Pin (ADC). Those raw values are from `0` to `1023`. 
+Raw values come from Analog Pin (ADC). Those raw values are from `0` to `1023` for ESP8266, and from `0` to `4095` for ESP32. 
 
-Inverted ADC means that raw value will be `1023 - ADC`.
+Inverted ADC means that raw value will be `1023 - ADC` for ESP8266 and `4095 - ADC` for ESP32.
 
-**Example** of a Free Monitor reading a MQ-135 sensor connected to ADC pin and setting the state of an Air Quality Service:
+For ESP32 chips, remember to declare GPIO as ADC into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration), and declare it into `"g":[ GPIO ]` Free Monitor service key.
+
+**Example** of a Free Monitor reading a MQ-135 sensor connected to ADC pin of ESP8266 and setting the state of an Air Quality Service:
 ```json
 {
   "a":[
@@ -247,11 +249,15 @@ Array that contains GPIO and pulse type, used by Free Monitor Pulse Type. GPIO 1
 "g" : [ GPIO, Type, Pull-up ]
 ```
 
+Remember to declare GPIO as Input into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
+
 Optionally, an extra GPIO can be declared to send a trigger pulse when [Pulse Width](#3-Pulse-Width) is used. If trigger GPIO is inverted, a value of 100 must be added to GPIO number. Example: Inverted GPIO `4` will be `104`.
 
 ```
 "g" : [ GPIO, Type, Pull-up, Trigger GPIO ]
 ```
+
+Remember to declare Trigger GPIO as Output into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
 
 | Type | Description |
 |:-----:|:------------|
