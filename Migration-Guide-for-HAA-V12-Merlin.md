@@ -36,7 +36,7 @@ Declarations of type `"r":[{...}]` into actions, that set a GPIO LOW or HIGH, to
 
 `"r":[{"g":5,"n":1}]` and other action with `"r":[{"g":4,"v":1}]` will need the following declaration into `"io"`.
 
-`"n":1` used to set GPIO 5 to HIGH must be removed, because initial state now is declared in `"io"`:
+`"n":1` used to set GPIO `5` to HIGH __must be removed__, because initial state now is declared in `"io"`:
 
 ```json
 "io":[
