@@ -112,6 +112,10 @@ By default, trailing mode is used. But some hardware may require to use leading,
 
 ### Mode `10`. ADC (Only ESP32)
 
+Configure GPIOs to use as ADC Inputs. It has a 12 bits width, getting raw values from `0` to `4095`.
+
+Check which GPIOs are ADC available, because only ADC unit 1 is supported. ADC unit 2 from some ESP32 chips can not be used because it is attached to WiFi and both are self-exclusive.
+
 `[ [ gpios ], mode, pull-up/down, attenuation ]`
 
 |  Attenuation | Description
