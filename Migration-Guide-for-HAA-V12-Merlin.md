@@ -59,7 +59,7 @@ TO-DO
 
 ### Example 1:
 
-A Lightbulb Service `{"t":30,"ty":8,"g":[5,1,6]}` needs the following declaration into `"io"`:
+A Lightbulb Service `{"t":30,"ty":8,"g":[5,1,6]}` needs the following declaration into `"io"`, declaring GPIO 5 as output:
 
 ```json
 "io":[
