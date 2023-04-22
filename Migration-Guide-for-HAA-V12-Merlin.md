@@ -55,7 +55,11 @@ TO-DO
 
 ## NRZ
 
-TO-DO
+[Lightbulb Service](Lightbulb) using [NRZ protocol](Lightbulb#nrz-protocol) uses an Output GPIO declared in . This GPIO must be declared as output into `"io":[...]` array.
+
+### Example 1:
+
+
 
 ## Binary Inputs
 
