@@ -136,7 +136,7 @@ A `"c":{"o":2, ...}` setting will be:
 
 Free Monitor Service using [UART Receiver](Free-Monitor#23-24-and-25-uart-receiver) must activate receiver mode in [UART configuration](General-Configuration#UART-Configuration).
 
-To activate UART receiver mode, simply change UART number `"n":` from `"r":[{...}]` array according to this table:
+To activate UART receiver mode, simply change UART number `"n":` from `"r":[{...}]` [UART configuration](General-Configuration#UART-Configuration) array according to this table:
 
 |  v11  |   v12  |
 |:-----:|:------:|
