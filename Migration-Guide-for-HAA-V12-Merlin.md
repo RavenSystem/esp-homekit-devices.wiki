@@ -57,7 +57,57 @@ Removed options from `"b":[...]`, `"f[n]":[...]` and `"g[n]":[...]`:
 | `"i":` | Inverted input and pulse type
 | `"f":` | GPIO Input filter
 
-TO-DO
+These options must be removed, and setup them into `"io":` array with type `6`.
+
+### Example 1:
+
+`"b":[{"g":0,"t":5}]` will need the following declaration into `"io"`:
+
+```json
+"io":[
+  [ [ 0 ], 6, 1 ]
+]
+```
+
+### Example 2:
+
+`"b":[{"g":5,"p":0},{"g":5,"t":0}]` will be `"b":[{"g":5},{"g":5,"t":0}]` (`"p":0` is removed), and needs the following declaration into `"io"`:
+
+```json
+"io":[
+  [ [ 5 ], 6 ]
+]
+```
+
+### Example 3:
+
+`"f4":[{"g":5,"p":0,"i":1}]` will be `"f4":[{"g":5}]` (`"p":0` and `"i":1` are removed), and needs the following declaration into `"io"`:
+
+```json
+"io":[
+  [ [ 5 ], 6, 0, 1 ]
+]
+```
+
+### Example 4:
+
+`"b":[{"g":3,"f":10}]` will be `"b":[{"g":3}]` (`"f":10` id removed), and needs the following declaration into `"io"`:
+
+```json
+"io":[
+  [ [ 3 ], 6, 1, 0, 10 ]
+]
+```
+
+### Example 5:
+
+`"b":[{"g":13,"p":0},{"g":13,"t":0}]` and `"b":[{"g":5,"p":0},{"g":5,"t":0}]` will be `"b":[{"g":13}]` and `"b":[{"g":5},{"g":5,"t":0}]` (`"p":0` id removed), and needs the following declaration into `"io"`:
+
+```json
+"io":[
+  [ [ 5, 13 ], 6 ]
+]
+```
 
 ## PWM
 
