@@ -10,7 +10,7 @@ See [GPIOs Configuration](GPIOs-Configuration) details.
 
 ## Binary Outputs
 
-Declarations of type `"r":[{...}]` into actions, that set a GPIO LOW or HIGH, to activate a relay, or a LED, for example, uses GPIO that must be declared into `"io":[...]` as Output.
+Declarations of type `"r":[{...}]` into actions, that set a GPIO LOW or HIGH, to activate a relay, or a LED, for example, uses GPIO that must be declared into `"io":[...]` as Output. Same for status LED declared with `"l":` key in configuration section.
 
 ### Example 1:
 
@@ -44,6 +44,17 @@ Declarations of type `"r":[{...}]` into actions, that set a GPIO LOW or HIGH, to
   [ [ 4 ], 2 ]
 ]
 ```
+
+### Example 4:
+
+`"l":13` status LED declaration will need the following declaration into `"io"`:
+
+```json
+"io":[
+  [ [ 13 ], 3 ]
+]
+```
+
 
 ## Buttons/Switches
 
