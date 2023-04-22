@@ -57,7 +57,7 @@ Removed options from `"b":[...]`, `"f[n]":[...]` and `"g[n]":[...]`:
 | `"i":` | Inverted input and pulse type
 | `"f":` | GPIO Input filter
 
-These options must be removed, and setup them into `"io":` array with type `6`.
+These options must be removed, and set them into `"io":` array with type `6`.
 
 ### Example 1:
 
