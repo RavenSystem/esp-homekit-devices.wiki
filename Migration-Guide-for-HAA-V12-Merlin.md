@@ -18,7 +18,7 @@ Declarations of type `"r":[{...}]` into actions, that set a GPIO LOW or HIGH, to
 
 ```json
 "io":[
-  [ [ 12 ], 0, 2 ]
+  [ [ 12 ], 2 ]
 ]
 ```
 
@@ -28,7 +28,7 @@ Declarations of type `"r":[{...}]` into actions, that set a GPIO LOW or HIGH, to
 
 ```json
 "io":[
-  [ [ 12, 13 ], 0, 2 ]
+  [ [ 12, 13 ], 2 ]
 ]
 ```
 
@@ -40,8 +40,8 @@ Declarations of type `"r":[{...}]` into actions, that set a GPIO LOW or HIGH, to
 
 ```json
 "io":[
-  [ [ 5 ], 0, 2, 1 ],
-  [ [ 4 ], 0, 2 ]
+  [ [ 5 ], 2, 0, 1 ],
+  [ [ 4 ], 2 ]
 ]
 ```
 
@@ -55,11 +55,17 @@ TO-DO
 
 ## NRZ
 
-[Lightbulb Service](Lightbulb) using [NRZ protocol](Lightbulb#nrz-protocol) uses an Output GPIO declared in . This GPIO must be declared as output into `"io":[...]` array.
+[Lightbulb Service](Lightbulb) using [NRZ protocol](Lightbulb#nrz-protocol) uses a GPIO declared in `"g":[...]` array. This GPIO must be declared as output into `"io":[...]` array.
 
 ### Example 1:
 
+A Lightbulb Service `{"t":30,"ty":8,"g":[5,1,6]}` needs the following declaration into `"io":
 
+```json
+"io":[
+  [ [ 5 ], 2 ]
+]
+```
 
 ## Binary Inputs
 
@@ -75,8 +81,8 @@ For example:
 
 ```json
 "io":[
-  [ [ 12, 13 ], 0, 1 ],
-  [ [ 15 ], 0, 2 ]
+  [ [ 12, 13 ], 1 ],
+  [ [ 15 ], 2 ]
 ]
 ```
 
