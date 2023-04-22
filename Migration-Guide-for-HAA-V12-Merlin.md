@@ -47,6 +47,15 @@ Declarations of type `"r":[{...}]` into actions, that set a GPIO LOW or HIGH, to
 
 ## Buttons/Switches
 
+Arrays of types `"b":[...]`, `"f[n]":[...]` and `"g[n]":[...]` used to declare buttons, switches, binary sensors... have removed some options that now must be declared into `"io":` array.
+
+Removed options from `"b":[...]`, `"f[n]":[...]` and `"g[n]":[...]`:
+
+| Option | Description
+|:------:|:-----------
+| `"p":` | Internal GPIO pull-up resistor
+| `"i":` | Inverted input and pulse type
+
 TO-DO
 
 ## PWM
