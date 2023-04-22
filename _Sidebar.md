@@ -41,6 +41,7 @@
 [Window Covering](Window-Covering)<br>
 
 **Other**<br>
+[Migration HAA V12 Merlin](Migration-Guide-for-HAA-V12-Merlin)<br>
 [Devices Database](Devices-Database)<br>
 [Infra-red](HAA-Infra-Red)<br>
 
