@@ -97,6 +97,37 @@ For example:
 ]
 ```
 
+# Logs
+
+In V12 Merlin, there are more log types to allow use of ESP32 UART3. Then, some log types have a different value that must be modified:
+
+|  v11  |   v12  |
+|:-----:|:------:|
+|`"o":3`| `"o":4`|
+|`"o":4`| `"o":5`|
+|`"o":5`| `"o":6`|
+|`"o":6`| `"o":8`|
+|`"o":7`| `"o":9`|
+|`"o":8`|`"o":10`|
+
 # UART
 
-TO-DO
+## UART Logs
+
+If UART logs are enabled in configuration section, like `"o":1`, in V12 Merlin it is needed to activate UART explicitly with an [UART declaration](General-Configuration#UART-Configuration).
+
+### Example 1:
+
+A `"c":{"o":1, ...}` setting will be:
+
+```
+"c":{"o":1, "r":[{"n":0}], ...}
+```
+
+### Example 2:
+
+A `"c":{"o":2, ...}` setting will be:
+
+```
+"c":{"o":2, "r":[{"n":1}], ...}
+```
