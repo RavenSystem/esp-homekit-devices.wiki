@@ -55,6 +55,7 @@ Removed options from `"b":[...]`, `"f[n]":[...]` and `"g[n]":[...]`:
 |:------:|:-----------
 | `"p":` | Internal GPIO pull-up resistor
 | `"i":` | Inverted input and pulse type
+| `"f":` | GPIO Input filter
 
 TO-DO
 
