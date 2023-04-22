@@ -99,7 +99,7 @@ For example:
 
 # Logs
 
-In V12 Merlin, there are more log types to allow use of ESP32 UART2. Then, some old log types have a different value that must be modified as follow:
+In V12 Merlin, there are more [log types](General-Configuration#log-output) to allow use of ESP32 UART2. Then, some old log types have a different value that must be modified as follow:
 
 |  v11  |   v12  |
 |:-----:|:------:|
