@@ -2,7 +2,7 @@
 
 
 #### EXAMPLE TO LEARN: HomeKit Switch with UART output, inverted status LED, relay on GPIO 12, button connected to GPIO 0 and toggle connected to GPIO 14:
-* `{"c":{"o":1,"l":13,"i":1},"a":[{"t":1,"0":{"r":[{"g":12,"v":0}]},"1":{"r":[{"g":12,"v":1}]},"b":[{"g":0,"p":1,"t":1},{"g":14,"p":1,"t":1},{"g":14,"t":0}]}]}`
+* `{"c":{"io":[[[13],3],[[12],2],[[0],6],[[14],6,1]],"o":1,"l":13,"i":1},"a":[{"t":1,"0":{"r":[{"g":12,"v":0}]},"1":{"r":[{"g":12,"v":1}]},"b":[{"g":0,"t":1},{"g":14,"t":1},{"g":14,"t":0}]}]}`
 
 * Simplified version, removing all default values:
 `{"c":{"o":1,"l":13},"a":[{"0":{"r":[{"g":12}]},"1":{"r":[{"g":12,"v":1}]},"b":[{"g":0},{"g":14},{"g":14,"t":0}]}]}`
@@ -10,6 +10,7 @@
 ```json
 {                 <- Start of MEPLHAA Script
   "c": {          <- General config section
+    "io": [...],  <- GPIOS Configuration
     "o": 1,       <- Enable UART log output
     "l": 13,      <- Enable status LED at GPIO 13
     "i": 1        <- Set status LED to inverted mode
@@ -36,12 +37,10 @@
       "b": [      <- Buttons. Must be an array
         {         <- First button
           "g": 0, <- First button at GPIO 0
-          "p": 1, <- Enable internal pull-up resistor
           "t": 1  <- Set button to single press type
         },        <- End of first button
         {         <- Second button
           "g": 14,<- Second button at GPIO 14
-          "p": 1, <- Enable internal pull-up resistor
           "t": 1  <- Set button to single press type
         },        <- End of second button
         {         <- Third button
