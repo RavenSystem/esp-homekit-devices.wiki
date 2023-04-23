@@ -55,7 +55,6 @@ Declarations of type `"r":[{...}]` into actions, that set a GPIO LOW or HIGH, to
 ]
 ```
 
-
 ## Buttons/Switches
 
 Arrays of types `"b":[...]`, `"f[n]":[...]` and `"g[n]":[...]` used to declare buttons, switches, binary sensors... have removed some options that now must be declared into `"io":` array.
@@ -122,7 +121,38 @@ These options must be removed, and set them into `"io":` array with type `6`.
 
 ## PWM
 
-TO-DO
+Lightbulb service using PWM has move these GPIOs options to `"io":[...]` array:
+
+- Normal or open-drain output.
+- Direct or inverted output.
+- Dithering.
+- Trailing or leading.
+
+Then, `"ld":` and `"di":` must be removed from Lightbulb service because they are useless, and include their declarations into `"io":` array.
+
+And most important, GPIOs into `"g":[...]` array must be declared into `"io":` array as PWM type.
+
+Example 1:
+
+`"g":[15,13,12]` will need the following declaration into `"io"`:
+
+```json
+"io":[
+  [ [ 15, 13, 12 ], 7 ]
+]
+```
+
+Example 2:
+
+`"g":[15,13,12,4],"ld":[0,1,0,1]` will be only `"g":[15,13,12,4]` (`"ld":[0,1,0,1]` is removed), and needs the following declaration into `"io"`:
+
+```json
+"io":[
+  [ [ 15, 12 ], 7,
+  [ [ 13, 4 ], 7, 0, 0, 2 ],
+]
+```
+
 
 ## NRZ
 
