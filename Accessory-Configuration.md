@@ -137,7 +137,7 @@ to cause service actions `"0"` & `"1"` to be triggered.
 ```json
 {
   "c": {
-    "io": [ [ [ 0 ], 6, 1 ], [ [ 12 ], 2 ] ]
+    "io": [ [ [ 0 ], 6 ], [ [ 12 ], 2 ] ]
   },
   "a": [{
     "t": 1,
