@@ -112,7 +112,7 @@ These options must be removed, and set them into `"io":` array with type `6`.
 
 ### Example 5:
 
-`"b":[{"g":13,"p":0},{"g":13,"t":0}]` and `"b":[{"g":5,"p":0},{"g":5,"t":0}]` will be `"b":[{"g":13}]` and `"b":[{"g":5},{"g":5,"t":0}]` (`"p":0` is removed), and needs the following declaration into `"io"`:
+`"b":[{"g":13,"p":0},{"g":13,"t":0}]` and `"b":[{"g":5,"p":0},{"g":5,"t":0}]` will be `"b":[{"g":13},{"g":13,"t":0}]` and `"b":[{"g":5},{"g":5,"t":0}]` (`"p":0` is removed), and needs the following declaration into `"io"`:
 
 ```json
 "io":[
