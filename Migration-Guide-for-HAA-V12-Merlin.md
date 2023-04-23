@@ -223,3 +223,13 @@ To activate UART receiver mode, simply change UART number `"n":` from `"r":[{...
 |:-----:|:------:|
 |`"n":0`|`"n":10`|
 |`"n":2`|`"n":12`|
+
+If `"ul:[min,Max]` is used, remove it, and declare it into UART declaration with `"l":` key.
+
+### Example 1:
+
+`"c":{"ul":[15,20],"r":[{"n":0,"s":9600}]}` will be:
+
+```json
+"c":{"r":[{"n":10,"s":9600,"l":[15,20]}]}
+```
