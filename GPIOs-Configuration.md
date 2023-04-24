@@ -48,6 +48,21 @@ enabling an internal pull-up or pull-down resistor.
 |   `2`  | * Enable internal pull-down resistor
 |   `3`  | * Enable internal pull-up and pull-down resistors
 
+### Mode `0`. Disable:
+
+`[ [ gpios ], mode, pull-up/down ]`
+
+Used to set a GPIO disable. This sets GPIO in a high impedance state without any function.
+
+In ESP8266, all GPIOs (except 9 an 10) are set in this state.
+
+In ESP32 chips, disabled GPIOs must be declared explicitly.
+
+### Mode `1`. Input:
+
+`[ [ gpios ], mode, pull-up/down ]`
+
+Used to set a GPIO as input, needed for some drivers. This mode is not the proper to use with buttons, switches, or any other binary sensor. For those, use mode `6`.
 
 ### Modes `2`, `3`, `4` and `5`. Output options:
 
