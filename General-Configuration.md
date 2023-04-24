@@ -9,7 +9,7 @@ This section is optional, and default values will be used if you don't use it.
 | [Gratuitous ARP Period](#Gratuitous-ARP-Period) | `"e"` | `60` | float | Set a custom Gratuitous ARP packet period
 | [Binary Input Filter](#Binary-Input-Filter) | `"f"` | `10` | integer | Binary input debounce filter
 | [Binary Input Continuous Mode](#Binary-Input-Continuous-Mode) | `"c"` | `0` | integer | Binary input continuous mode setting
-| [HomeKit Clients](#HomeKit-Clients) | `"h"` | `20` | integer | Maximum number of simultaneous HomeKit Clients
+| [HomeKit Clients](#HomeKit-Clients) | `"h"` | `12` | integer | Maximum number of simultaneous HomeKit Clients
 | [Invert Status LED](#Invert-status-LED-signal) | `"i"` | `3` | integer | Invert status LED GPIO and open-drain options
 | [I2C Bus](#I2C-Bus) | `"ic"` | none | array | I2C bus declaration
 | [MCP23017 Interface](#MCP23017-Interface) | `"mc"` | none | array | MCP23017 GPIO Expansion interface
