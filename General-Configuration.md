@@ -10,7 +10,7 @@ This section is optional, and default values will be used if you don't use it.
 | [Binary Input Filter](#Binary-Input-Filter) | `"f"` | `10` | integer | Binary input debounce filter
 | [Binary Input Continuous Mode](#Binary-Input-Continuous-Mode) | `"c"` | `0` | integer | Binary input continuous mode setting
 | [HomeKit Clients](#HomeKit-Clients) | `"h"` | `12` | integer | Maximum number of simultaneous HomeKit Clients
-| [Invert Status LED](#Invert-status-LED-signal) | `"i"` | `3` | integer | Invert status LED GPIO and open-drain options
+| [Invert Status LED](#Invert-status-LED-signal) | `"i"` | `1` | integer | Invert status LED GPIO and open-drain options
 | [I2C Bus](#I2C-Bus) | `"ic"` | none | array | I2C bus declaration
 | [MCP23017 Interface](#MCP23017-Interface) | `"mc"` | none | array | MCP23017 GPIO Expansion interface
 | [GPIOs Configuration Array](#GPIOs-Configuration-Array) | `"io"` | none | array | Array to declare all GPIO behaviors
@@ -471,9 +471,9 @@ is not present then no delay will be executed.
 
 | Key | Value | Description |
 |:---:|:-----:|:---|
-| "h" | 20 | **Maximum number of simultaneous Homekit Clients (_default_)**
+| "h" | 12 | **Maximum number of simultaneous Homekit Clients (_default_)**
 |     | 0 | Disable HomeKit Server
-|     | 2 - 20 | 
+|     | 2 - 12 | 
 
 The `"h"` option allows you to change maximum number of simultaneous HomeKit clients that
 can connect to device, or completely disable the HomeKit server component.
