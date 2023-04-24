@@ -116,19 +116,11 @@ feel free to contact them in their GitHub repositories.
 - Shelly Devices OTA Version:
   - Connect to Shelly Wifi hotspot, configure your Wifi network, and search its IP address.
   - Install Tasmota using:
-    - ESP8266 [mgos-to-tasmota](https://github.com/arendst/mgos-to-tasmota#install)
-    - ESP32 models [mgos32-to-tasmota32](https://github.com/tasmota/mgos32-to-tasmota32)
+    - ESP8266 [mgos-to-tasmota](https://github.com/arendst/mgos-to-tasmota)
   - Connect to Tasmota Wifi hotspot, and configure your Wifi network.
   - Install HAA from Tasmota.
-- Tasmota to HAA: Open device IP address in a web browser, go to `Firmware Upgrade` -> `Upgrade by file upload`, and use this file (Keep it compressed):
-  - ESP8266 [tasmota2haa.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa.bin.gz)
-  - ESP32 [tasmota2haa_esp32.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa_esp32.bin.gz)
-  - ESP32 1-Core [tasmota2haa_esp32_1.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa_esp32_1.bin.gz)
-  - ESP32 C2 [tasmota2haa_esp32_c2.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa_esp32_c2.bin.gz)
-  - ESP32 C3 [tasmota2haa_esp32_c3.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa_esp32_c3.bin.gz)
-  - ESP32 S2 [tasmota2haa_esp32_s2.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa_esp32_s2.bin.gz)
-  - ESP32 S3 [tasmota2haa_esp32_s3.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa_esp32_s3.bin.gz)
-
+- Tasmota to HAA: Open device IP address in a web browser, go to `Firmware Upgrade` -> `Upgrade by file upload`, and use this file:
+  - ESP8266 [tasmota2haa.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa.bin.gz) (Keep it compressed)
 When you do a fresh install of HAA using OTA, remember to do a complete power cycle to reboot all additional hardware of device.
 
 **IMPORTANT:** Revert to original firmware using OTA is NOT possible from HAA due to its sign security system and the lack of reflash boot sector feature. A wired connection is needed.
