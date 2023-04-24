@@ -54,7 +54,7 @@ enabling an internal pull-up or pull-down resistor.
 
 Used to set a GPIO disable. This sets GPIO in a high impedance state without any function.
 
-In ESP8266, all GPIOs (except 9 an 10) are set in this state.
+In ESP8266, all user GPIOs (except 9 an 10) are set in this state.
 
 In ESP32 chips, disabled GPIOs must be declared explicitly.
 
