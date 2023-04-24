@@ -82,17 +82,8 @@ Last lash must **not** be pressent.
 Don't worry about using a non-SSL web server, because all necessary files are signed and
 verified by hardcoded public key of firmware.
 
-In your server, you must load following files from:
+In your server, you must load all files from:
 https://github.com/RavenSystem/haa/releases
-
-- haaboot.bin
-- haaboot.bin.sec
-- haamain.bin
-- haamain.bin.sec
-- haaversion
-- otamain.bin
-- otamain.bin.sec
-- otaversion
 
 # Installing a specific version
 
@@ -124,10 +115,19 @@ feel free to contact them in their GitHub repositories.
 - [Sonoff DIY mode](https://github.com/RavenSystem/esp-homekit-devices/issues/1434#issuecomment-849478261)
 - Shelly Devices OTA Version:
   - Connect to Shelly Wifi hotspot, configure your Wifi network, and search its IP address.
-  - Install Tasmota using [mg2tasmota link](https://github.com/arendst/mgos-to-tasmota#install)
+  - Install Tasmota using:
+    - ESP8266 [mgos-to-tasmota](https://github.com/arendst/mgos-to-tasmota#install)
+    - ESP32 models [mgos32-to-tasmota32](https://github.com/tasmota/mgos32-to-tasmota32)
   - Connect to Tasmota Wifi hotspot, and configure your Wifi network.
   - Install HAA from Tasmota.
-- Tasmota to HAA: Open device IP address in a web browser, go to `Firmware Upgrade` -> `Upgrade by file upload`, and use [tasmota2haa.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa.bin.gz) file (Keep it compressed).
+- Tasmota to HAA: Open device IP address in a web browser, go to `Firmware Upgrade` -> `Upgrade by file upload`, and use this file (Keep it compressed):
+  - ESP8266 [tasmota2haa.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa.bin.gz)
+  - ESP32 [tasmota2haa_esp32.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa_esp32.bin.gz)
+  - ESP32 1-Core [tasmota2haa_esp32_1.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa_esp32_1.bin.gz)
+  - ESP32 C2 [tasmota2haa_esp32_c2.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa_esp32_c2.bin.gz)
+  - ESP32 C3 [tasmota2haa_esp32_c3.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa_esp32_c3.bin.gz)
+  - ESP32 S2 [tasmota2haa_esp32_s2.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa_esp32_s2.bin.gz)
+  - ESP32 S3 [tasmota2haa_esp32_s3.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa_esp32_s3.bin.gz)
 
 When you do a fresh install of HAA using OTA, remember to do a complete power cycle to reboot all additional hardware of device.
 
