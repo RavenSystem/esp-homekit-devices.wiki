@@ -177,7 +177,12 @@ pressed.
 | `"c"` | `0` | **Disable (_default_)**
 |  | `1` | Enable
 
-By default, Binary Input Continuous Mode is not used because HAA uses hardware interruptions to detect changes in input GPIOs. But there are some GPIOs that don't allow hardware interruptions, like GPIO 16 from ESP8266. Use MCP23017 interfaces as input are incompatible with interruptions too, and GPIOs using pulse mode. In these cases, it is needed to enable Continuous Mode to avoid use of hardware interruptions.
+By default, Binary Input Continuous Mode is not used because HAA uses ISRs (Hardware interruptions) to detect changes in input GPIOs. But there are some GPIOs that don't allow hardware interruptions, like GPIO 16 of ESP8266. Use of MCP23017 interfaces as input are incompatible with interruptions too, and GPIOs using pulse mode. In these cases, it is needed to enable Continuous Mode to avoid use of hardware interruptions.
+
+To summarize, Binary Input Continuous Mode must be enable for any of these cases:
+- Using a GPIO as input button/switch that doesn't allow ISR, like GPIO 16 of ESP8266.
+- Using a GPIO as input button/switch with pulse mode.
+- Using a channel of MCP23017 interface as inputs buttons/switches.
 
 ## Custom Hostname
 
