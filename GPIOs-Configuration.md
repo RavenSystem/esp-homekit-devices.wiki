@@ -84,6 +84,9 @@ With some peripherals and hardware the actual GPIO signal may need to be inverte
 to ensure the correct action is performed when the GPIO changes state. This is
 normal for binary inputs that are active _low_.
 
+Other peripherals send a pulse instead setting GPIO signal _high_ constantly. For example, an AC@50Hz signal from mains, that will do 
+GPIO signal to trigger low and high 50 times per second. In this cases, input with pulse detection is needed.
+
 |  Button mode  | Description
 |:-------------:|:----------------
 |       `0`     | Normal input __(default)__
@@ -99,6 +102,8 @@ pressed.
 |:---------------:|:----------------
 |        `5`      | Default GPIO filter value __(default)__
 |   `1` to `255`  | Set filter value to avoid bounces and interferences. `1` is the softer value.
+
+Note: pulse detection, inputs from MCP23017 and GPIOs without ISR (hardware interruption) need [Binary Input Continuous Mode](https://github.com/RavenSystem/esp-homekit-devices/wiki/GPIOs-Configuration/_edit#Binary-Input-Continuous-Mode) enabled with `"c":1` key into [General Configuration](https://github.com/RavenSystem/esp-homekit-devices/wiki/General-Configuration).
 
 ### Modes `7` and `8`. PWM Software options:
 
