@@ -28,7 +28,7 @@ The following configuration is available for temperature and humidity sensors:
 <!-- spellchecker: disable -->
 ```json
 {
-  "c": { "l": 13 },
+  "c": { "io":[[[13],3],[[0],6],[[12],2]], "l": 13 },
   "a": [{
     "t": 1,
     "0": { "r": [{ "g": 12, "v": 0  }] },
@@ -68,7 +68,7 @@ default options but are included to make the example more readable:**
 <!-- markdownlint-disable MD013 -->
 ```json
 {
-  "c": { "l": 13 },
+  "c": { "io":[[[13],3]], "l": 13 },
   "a": [{
     "t": 22,
     "n": 5,
@@ -273,7 +273,7 @@ e.g.
 
 ```json
 {
-  "c": { "l": 13 },
+  "c": { "io":[[[13],3]], "l": 13 },
   "a": [{
     "t": 22,
     "n": 8,
