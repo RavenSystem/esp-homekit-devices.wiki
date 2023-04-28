@@ -40,7 +40,7 @@ The following configuration is available:
 
 ```json
 {
-  "c":{"t":3},
+  "c":{"io":[[[3],2]],"t":3},
   "a":[{
     "t":25,
     "w":3,
