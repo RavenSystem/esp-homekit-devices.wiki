@@ -39,7 +39,10 @@ The following configuration options are available for power measure:
 
 ```json
 {
-  "c":{"l":2,"b":[{"g":13,"t":5}]},
+  "c":{
+    "io":[[[0,2],3],[[13],6],[[15],2]],
+    "l":2,"b":[{"g":13,"t":5}]
+  },
   "a":[
     {
       "t":2,
@@ -70,7 +73,10 @@ See [Measurement Calibration](#Measurement-Calibration) for setting `"vf"`,
 
 ```json
 {
-  "c": {"n":"2nice-1aptop","l":1,"b":[{"g":3,"t":5}],"u":1},
+  "c": {
+    "io":[[[1,13],3],[[3],6,1],[[14,12],2],[[4,5],1]],
+    "n":"2nice-1aptop","l":1,"b":[{"g":3,"t":5}],"u":1
+  },
   "a": [{
     "t": 2,
     "0": {"r":[{"g":14,"v":0},{"g":13,"v":1}]},
