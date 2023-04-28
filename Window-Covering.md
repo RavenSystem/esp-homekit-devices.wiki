@@ -35,7 +35,7 @@ The following configuration is available for window coverings:
 {
   "c": {
     "io": [ [[0],3], [[2],6], [[5,13],6,0,1], [[4,15],2] ],
-    "l": 0, "b": [{ "g": 2, "t": 5 }]}
+    "l": 0, "b": [{ "g": 2, "t": 5 }]
   },
   "a": [{
     "t": 45,
