@@ -25,7 +25,7 @@ The following configuration is available for TVs:
 
 ```json
 {
-  "c":{ "t":14, "p":"J(J(AcAcAcDFAc" },
+  "c":{ "io":[[[14],2]], "t":14, "p":"J(J(AcAcAcDFAc" },
   "a":[{
     "t":60,
     "xa":0,
@@ -48,10 +48,6 @@ The following configuration is available for TVs:
     "23":{"i":[{"r":2,"c":"CeCeBaAfAaD"}]},
     "q0":[{"h":"192.168.1.100","r":0}],
     "q1":[{"h":"192.168.1.100","r":1}]
-  },
-  {
-    "i":0.5,
-    "1":{ "s":[{ "a":1 }]}
   }]
 }
 ```
