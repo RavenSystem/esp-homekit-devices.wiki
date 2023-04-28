@@ -49,7 +49,7 @@ The following configuration is available for lightbulbs:
 
 ```json
 {
-  "c":{"q":500,"b":[{"g":0,"t":5}]},
+  "c":{"q":500,"io":[[[0],6],[[15,13,12],7]],"b":[{"g":0,"t":5}]},
   "a":[{
     "t":30,
     "g":[15,13,12],
@@ -164,6 +164,7 @@ A WS2812B 800MHz RGB LED strip with a total of 20 LEDs attached to GPIO 5:
 
 ```json
 {
+  "c":{ "io":[[[5],2]] },
   "a":[{
     "t":30,
     "ty":8,
@@ -176,6 +177,7 @@ A SK6812 RGBW LED strip configured in 3 segments (5, 10 and 5 LEDs) attached to 
 
 ```json
 {
+  "c":{ "io":[[[5],2]] },
   "a":[{
     "t":30,
     "ty":8,
@@ -269,7 +271,6 @@ To calibrate your lights, enable logs and tell Siri to set the light cyan. Adjus
 The D50 standard illuminant is the default, but you can change this to make your colors warmer or cooler. For example, standard illuminant A Is a lot warmer and will shift all your whites towards the warm end of the Planckian locus. Refer to the table here for a list of standard illuminates to try. The MEPLHAA script syntax is `"wp": [ wx, wy ]`.
 
 Table: TO-DO
-
 
 
 
