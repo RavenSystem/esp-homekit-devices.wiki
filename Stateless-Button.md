@@ -26,6 +26,7 @@ single press type is triggered. All Stateless Button functions will work too.
 ```json
 {
   "c": {
+    "io": [ [ [ 0 ], 6 ] ],
     "b": [{ "g": 0, "t": 5 }]
   },
   "a": [{
