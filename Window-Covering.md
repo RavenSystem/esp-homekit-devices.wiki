@@ -33,7 +33,10 @@ The following configuration is available for window coverings:
 <!-- markdownlint-disable MD013 -->
 ```json
 {
-  "c": { "l": 0, "b": [{ "g": 2, "p": 0, "t": 5 }], "0": { "r": [{ "g": 15 }, { "g": 16 }] } },
+  "c": {
+    "io": [ [[0],3], [[2],6], [[5,13],6,0,1], [[4,15],2] ],
+    "l": 0, "b": [{ "g": 2, "t": 5 }]}
+  },
   "a": [{
     "t": 45,
     "o": 18,
@@ -44,8 +47,8 @@ The following configuration is available for window coverings:
     "2": { "r": [{ "g": 15 }, { "g": 4 }] },
     "3": { "r": [{ "g": 15, "i": 0.2 }, { "g": 4 }] },
     "4": { "r": [{ "g": 15 }, { "g": 4, "i": 0.2 }] },
-    "f0": [{ "g": 5, "i": 1, "p": 0, "t":0 }],
-    "f1": [{ "g": 13, "i": 1, "p": 0, "t":0 }],
+    "f0": [{ "g": 5, "t":0 }],
+    "f1": [{ "g": 13, "t":0 }],
     "f2": [{ "g": 5 }, { "g": 13 }]
   }]
 }
