@@ -73,7 +73,7 @@ about hardware...
 
 ## Issues
 
-Issues must be used only to report bugs and collect data to solve them. For questions, suggestion... use Discussions section or Discord chat.
+Issues must be used only to report bugs and collect data to solve them. Please, for questions, MEPLHAA scripts, suggestion... use Discussions section or Discord chat.
 
 Before opening a new issue, check if there is another of same topic.
 
