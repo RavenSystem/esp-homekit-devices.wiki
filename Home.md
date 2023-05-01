@@ -73,7 +73,7 @@ about hardware...
 
 ## Issues
 
-Issues must be used only to report bugs and collect data to solve them. Please, for questions, MEPLHAA scripts, suggestion... use [Discussions](https://github.com/RavenSystem/esp-homekit-devices/discussions) or [Discord chat](https://discord.com/servers/esp-homekit-devices-594630635696553994).
+Issues must be used ONLY to report BUGS and collect data to solve them. Please, for questions, MEPLHAA scripts, suggestion... use [Discussions](https://github.com/RavenSystem/esp-homekit-devices/discussions) or [Discord chat](https://discord.com/servers/esp-homekit-devices-594630635696553994).
 
 Before opening a new issue, check if there is another of same topic.
 
