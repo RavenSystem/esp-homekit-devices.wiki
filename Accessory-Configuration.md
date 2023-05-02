@@ -1344,11 +1344,13 @@ Read value from a source service characteristic and write it in a target service
 
 Set a PWM duty, frequency or dithering value to a GPIO declared as PWM.
 
+`"q" : [ [ PWM Action 1 ], [ PWM Action 2 ], ... ]`
+
 Remember to declare used GPIOs as PWM Output into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
 
 | Option | Values | Description
 |--------|------|:-----------
-| `"q": [ GPIO, Duty, Frequency, Dithering ]` | array | Each action is an array of 4 elements.
+| `[ GPIO, Duty, Frequency, Dithering ]` | array | Each action is an array of 4 elements.
 | `GPIO` | integer | GPIO declared as PWM
 | `Duty` | `0` to `65535` | Duty cycle of PWM. Default value is `0`
 | `Frequency` | integer | Frequency of PWM, in Hz. Default value is `0`
