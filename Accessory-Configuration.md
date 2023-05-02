@@ -1348,7 +1348,7 @@ Remember to declare used GPIOs as PWM Output into `"io":[...]` array. See [GPIOs
 
 | Option | Values | Description
 |--------|------|:-----------
-| `[ GPIO, Duty, Frequency, Dithering ]` | array | Each action is an array of 4 elements.
+| `"q": [ GPIO, Duty, Frequency, Dithering ]` | array | Each action is an array of 4 elements.
 | `GPIO` | integer | GPIO declared as PWM
 | `Duty` | `0` to `65535` | Duty cycle of PWM. Default value is `0`
 | `Frequency` | integer | Frequency of PWM, in Hz. Default value is `0`
@@ -1359,6 +1359,25 @@ Remember to declare used GPIOs as PWM Output into `"io":[...]` array. See [GPIOs
 If you only want to change PWM frequency, set `GPIO` to `-1`.
 
 If you want to change `Dithering` without changing `Frequency`, set `Frequency` to `0`.
+
+### Example of a Virtual Piano with a buzzer connected to GPIO 4:
+
+```json
+{
+  "c":{"z":0,"q":1,"io":[[4],7],
+  "a":[{"i":0.5,"1":{"q":[[4,0,1]]},
+  "es":[
+    {"i":0.5,"1":{"q":[[4,32768,262]]}},
+    {"i":0.5,"1":{"q":[[4,32768,294]]}},
+    {"i":0.5,"1":{"q":[[4,32768,330]]}},
+    {"i":0.5,"1":{"q":[[4,32768,349]]}},
+    {"i":0.5,"1":{"q":[[4,32768,392]]}},
+    {"i":0.5,"1":{"q":[[4,32768,440]]}},
+    {"i":0.5,"1":{"q":[[4,32768,494]]}},
+    {"i":0.5,"1":{"q":[[4,32768,523]]}}
+  ]}]
+}
+```
 
 # HomeKit Visibility
 
