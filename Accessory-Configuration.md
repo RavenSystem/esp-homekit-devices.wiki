@@ -1362,6 +1362,8 @@ If you want to change `Dithering` without changing `Frequency`, set `Frequency` 
 
 ### Example of a Virtual Piano with a buzzer connected to GPIO 4:
 
+https://youtu.be/XodmGL_dHRw
+
 ```json
 {
   "c":{"z":0,"q":1,"io":[[4],7],
