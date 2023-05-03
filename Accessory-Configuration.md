@@ -188,7 +188,7 @@ attached to different services or functions.
 {
   "c": {
     "l": 13,
-    "io": [ [ [ 13 ], 3 ], [ [ 14 ], 6 ], [ [ 12 ], 2 ] ]
+    "io": [ [ [ 14 ], 6 ], [ [ 12, 13 ], 2 ] ]
   },
   "a": [{
     "t": 1,
@@ -321,7 +321,7 @@ down the ping no longer gets a response and the switch can turn off the power.
 
 ``` json
 {
-  "c":{ "io": [ [ [ 13 ], 3 ], [ [ 12 ], 2 ] ], "l":13 },
+  "c":{ "io": [ [ [ 12, 13 ], 2 ] ], "l":13 },
   "a":[{
     "t": 1,
     "0": { "r": [{ "g": 12 }] },
@@ -343,7 +343,7 @@ external action (`"i":1`).
 
 ``` json
 {
-  "c":{ "io": [ [ [ 13 ], 3 ], [ [ 12 ], 2 ], [ [ 0 ], 6 ] ], "l":13, "b":[{ "g":0,"t":5 }] },
+  "c":{ "io": [ [ [ 12, 13 ], 2 ], [ [ 0 ], 6 ] ], "l":13, "b":[{ "g":0,"t":5 }] },
   "a":[{
     "t": 2,
     "0": { "r": [{ "g":12 }] },
@@ -365,7 +365,7 @@ the HomeKit application.
 
 ``` json
 {
-  "c":{ "io": [ [ [ 13 ], 3 ], [ [ 0 ], 6 ] ], "l":13, "b":[{ "g":0,"t":5 }] },
+  "c":{ "io": [ [ [ 13 ], 2 ], [ [ 0 ], 6 ] ], "l":13, "b":[{ "g":0,"t":5 }] },
   "a":[{
     "t": 2,
     "q0": [{ "h":"my-tv" }],
@@ -515,7 +515,7 @@ between readings then only the 35ºC action will be performed.
 <!-- spellchecker: disable -->
 ``` json
 {
-  "c": { "io": [ [ [ 13 ], 3 ], [ [ 12 ], 2 ] ], "l": 13 },
+  "c": { "io": [ [ [ 12, 13 ], 2 ] ], "l": 13 },
   "a": [{
     "t": 22,
     "g": 14,
@@ -559,7 +559,7 @@ Check the device page for details of the specific states.
 <!-- markdownlint-enable MD001 -->
 ``` json
 {
-  "c": { "io": [ [ [ 13 ], 3 ], [ [ 12 ], 2 ], [ [ 0, 14 ], 6 ] ], "l": 13 },
+  "c": { "io": [ [ [ 12, 13 ], 2 ], [ [ 0, 14 ], 6 ] ], "l": 13 },
   "a": [{
     "t": 4,
     "0": { "r": [{ "g": 12, "v": 0 }] },
@@ -580,7 +580,7 @@ When the button connected to GPIO 0 is pressed the mechanism will lock.
 <!-- markdownlint-disable MD013 -->
 ``` json
 {
-  "c": { "io": [ [ [ 13 ], 3 ], [ [ 12 ], 2 ], [ [ 14 ], 6 ] ], "l": 13 },
+  "c": { "io": [ [ [ 12, 13 ], 2 ], [ [ 14 ], 6 ] ], "l": 13 },
   "a": [{
     "t": 40,
     "d":18,
@@ -635,7 +635,7 @@ Check the device page for details of the specific states.
 <!-- markdownlint-enable MD001 -->
 ``` json
 {
-  "c": { "io": [ [ [ 13 ], 3 ], [ [ 12 ], 2 ], [ [ 14 ], 6 ] ], "l": 13 },
+  "c": { "io": [ [ [ 12, 13 ], 2 ], [ [ 14 ], 6 ] ], "l": 13 },
   "a": [{
     "t": 4,
     "0": { "r": [{ "g": 12, "v": 0 }] },
@@ -694,7 +694,7 @@ be combined.**
 
 ``` json
 {
-  "c": { "io": [ [ [ 13 ], 3 ], [ [ 12 ], 2 ], [ [ 0 ], 6 ] ], "l": 13 },
+  "c": { "io": [ [ [ 12, 13 ], 2 ], [ [ 0 ], 6 ] ], "l": 13 },
   "a": [{
     "t": 1,
     "0": { "r": [{ "g": 12, "v": 0 }] },
@@ -719,7 +719,7 @@ from the config to save device memory.
 <!-- markdownlint-disable MD013 -->
 ``` json
 {
-  "c": { "io": [ [ [ 13 ], 3 ], [ [ 12 ], 2 ], [ [ 0 ], 6 ] ], "l": 13 },
+  "c": { "io": [ [ [ 12, 13 ], 2 ], [ [ 0 ], 6 ] ], "l": 13 },
   "a": [
     {
       "t": 1,
@@ -1099,7 +1099,7 @@ the GET method: `http://192.168.2.15/cm?cmnd=Power%20ON`
 <!-- spellchecker: disable -->
 ``` json
 {
-  "c": { "io": [ [ [ 13 ], 3 ], [ [ 0 ], 6 ] ], "l": 13 },
+  "c": { "io": [ [ [ 13 ], 2 ], [ [ 0 ], 6 ] ], "l": 13 },
   "a": [{
     "t": 1,
     "0": { "h": [{ "h": "192.168.2.15", "u": "cm?cmnd=Power%20OFF"}]},
@@ -1127,7 +1127,7 @@ values are read e.g.
 <!-- spellchecker: disable -->
 ``` json
 {
-  "c": { "io": [ [ [ 13 ], 3 ] ], "l": 13 },
+  "c": { "io": [ [ [ 13 ], 2 ] ], "l": 13 },
   "a": [{
     "t":24,
     "g":14,
@@ -1305,7 +1305,7 @@ are contained in the same `"u"` array.
 
 ``` json
 {
-  "c":{"io":[[[13],3],[[0],6]],"l":13,"b":[{"g":0,"t":5}],"r":[{"n":0, "s":9600, "p":0, "b":0}]},
+  "c":{"io":[[[13],2],[[0],6]],"l":13,"b":[{"g":0,"t":5}],"r":[{"n":0, "s":9600, "p":0, "b":0}]},
   "a": [{
     "t": 1,
     "0": { "u":[{"n":0, "v": "48656c6c6f20576f726c64" }]},
