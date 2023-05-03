@@ -27,7 +27,7 @@ The following configuration is available:
 <!-- spellchecker: disable -->
 ```json
 {
-  "c": { "io": [ [ [ 13 ], 3 ] ], "l": 13 },
+  "c": { "io": [ [ [ 13 ], 2 ] ], "l": 13 },
   "a": [{
     "t": 50,
     "n": 0,
