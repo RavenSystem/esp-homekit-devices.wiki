@@ -49,7 +49,7 @@ The following configuration is available for lightbulbs:
 
 ```json
 {
-  "c":{"q":500,"io":[[[0],6],[[15,13,12],7]],"b":[{"g":0,"t":5}]},
+  "c":{"q":500,"io":[[[15,13,12],7],[[0],6]],"b":[{"g":0,"t":5}]},
   "a":[{
     "t":30,
     "g":[15,13,12],
