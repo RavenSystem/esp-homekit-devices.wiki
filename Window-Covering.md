@@ -34,7 +34,7 @@ The following configuration is available for window coverings:
 ```json
 {
   "c": {
-    "io": [ [[0],3], [[2],6], [[5,13],6,0,1], [[4,15],2] ],
+    "io": [ [[14,15,0],2], [[2],6], [[5,13],6,0,1] ],
     "l": 0, "b": [{ "g": 2, "t": 5 }]
   },
   "a": [{
