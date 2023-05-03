@@ -142,7 +142,7 @@ to be entered e.g.
 ```json
 {
   "c": {
-    "io": [ [ [ 13 ], 3 ], [ [ 0 ], 6 ] ],
+    "io": [ [ [ 13 ], 2 ], [ [ 0 ], 6 ] ],
     "l": 13,
     "b": [{ "g": 0, "t": 5 }]
   }
@@ -200,7 +200,7 @@ list etc. then put it in this option.
 ```json
 {
   "c": {
-    "io": [ [ [ 13 ], 3 ], [ [ 0 ], 6 ] ],
+    "io": [ [ [ 13 ], 2 ], [ [ 0 ], 6 ] ],
     "l": 13,
     "b": [{ "g": 0, "t": 5 }],
     "n": "sonoff-laptop"
@@ -444,7 +444,7 @@ not be able to enter setup mode without rebooting the device.
 ```json
 {
   "c": {
-    "io": [ [ [ 13 ], 3 ], [ [ 0 ], 6 ] ],
+    "io": [ [ [ 13 ], 2 ], [ [ 0 ], 6 ] ],
     "l": 13,
     "b": [{ "g": 0, "t": 5 }],
     "m": 10
@@ -687,7 +687,7 @@ but can not get status from your attached accessory.
 ``` json
 {
   "c":{
-    "io": [ [ [ 13 ], 3 ], [ [ 0 ], 6 ] ],
+    "io": [ [ [ 13 ], 2 ], [ [ 0 ], 6 ] ],
     "l": 13,
     "b": [{"g":0,"t":5}],
     "r": [
@@ -844,7 +844,7 @@ device has WiFi connectivity and turn it off when connectivity is lost.
 ``` json
 {
   "c": {
-    "io": [ [ [ 13 ], 3 ], [ [ 12, 14 ], 2 ], [ [ 0 ], 6 ] ],
+    "io": [ [ [ 13, 12, 14 ], 2 ], [ [ 0 ], 6 ] ],
     "l": 13,
     "2": {  "r": [{ "g": 14, "v": 1 }] },
     "3": {  "r": [{ "g": 14, "v": 1 }] },
