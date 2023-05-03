@@ -40,7 +40,7 @@ The following configuration options are available for power measure:
 ```json
 {
   "c":{
-    "io":[[[0,2],3],[[13],6],[[15],2]],
+    "io":[[[15,0,2],2],[[13],6]],
     "l":2,"b":[{"g":13,"t":5}]
   },
   "a":[
@@ -74,7 +74,7 @@ See [Measurement Calibration](#Measurement-Calibration) for setting `"vf"`,
 ```json
 {
   "c": {
-    "io":[[[1,13],3],[[3],6,1],[[14,12],2],[[4,5],1]],
+    "io":[[[14,12,1,13],2],[[3],6,1],[[4,5],1]],
     "n":"2nice-1aptop","l":1,"b":[{"g":3,"t":5}],"u":1
   },
   "a": [{
