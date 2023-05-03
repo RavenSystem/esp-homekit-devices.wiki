@@ -6,7 +6,7 @@ This section is optional, and default values will be used if you don't use it.
 | [Invoke setup mode](#Buttons-to-invoke-setup-mode) | `"b"` | none | array | Inputs that can be used to enter setup mode
 | [Initial delay](#Initial-delay) | `"cd"` | `0` | float | Set delay in seconds before first accessory creation
 | [HomeKit Device Category](#HomeKit-Device-Category) | `"ct"` | none | integer | Customized device category
-| [Gratuitous ARP Period](#Gratuitous-ARP-Period) | `"e"` | `60` | float | Set a custom Gratuitous ARP packet period
+| [Gratuitous ARP Period](#Gratuitous-ARP-Period) | `"e"` | `60` | float | Set a custom Gratuitous ARP packet period (Only ESP8266)
 | [Binary Input Filter](#Binary-Input-Filter) | `"f"` | `10` | integer | Binary input debounce filter
 | [Binary Input Continuous Mode](#Binary-Input-Continuous-Mode) | `"c"` | `0` | integer | Binary input continuous mode setting
 | [HomeKit Clients](#HomeKit-Clients) | `"h"` | `12` | integer | Maximum number of simultaneous HomeKit Clients
@@ -30,7 +30,7 @@ This section is optional, and default values will be used if you don't use it.
 | [UART Configuration](#UART-Configuration) | `"r"` | none | array | UART configuration settings
 | [IR Configuration](#Infra-red-Configuration) | `"t"`<br>`"j"`<br>`"x"`<br>`"p"` | none | integer<br>integer<br>integer<br>string | Infra-red configuration settings
 | [Serial Number Prefix](#Serial-Number-Prefix) | `"sn"` | `XXXXXX-<Acc#>` | string | Customise serial number provided to HomeKit on pairing
-| [WiFi Sleep Mode](#WiFi-Sleep-Mode) | `"d"` | `1` | integer | Select WiFi Sleep mode for power save
+| [WiFi Sleep Mode](#WiFi-Sleep-Mode) | `"d"` | `1` | integer | Select WiFi Sleep mode for power save (Only ESP32 models)
 | [mDNS TTL](#HomeKit-mDNS-TTL) | `"ttl"` | `[4500,2250]` | array | mDNS configuration
 | [Unsecure Rest API](#Enable-Unsecure-HomeKit-rest-API) | `"u"` | `0` | integer | Enable / Disable HomeKit unencrypted Rest API
 | [Setup Mode Toggle Count](#Setup-Mode-Toggle-Count) | `"z"` | `8` | integer | Count of times I/O must be toggled to enter setup mode
@@ -218,6 +218,8 @@ get more details on valid hostnames.
 boot, the name will be `HAA-XXXXXX`.**
 
 ## Gratuitous ARP Period
+
+Only ESP8266. ESP32 models have a fixed period of 60 seconds.
 
 | Key | Value | Description |
 |:----:|:-----:|:---|
@@ -524,6 +526,8 @@ here: <https://developer.apple.com/homekit/specification/>
 <!-- TODO:: Add a new section on controlling your device via the REST API -->
 
 ## WiFi Sleep Mode
+
+Only ESP32 models. ESP8266 has not wifi sleep DTIM mode.
 
 Option to enable or disable WiFi Modem sleep. By default, WiFi driver will use router DTIM beacon to transmit and receive data; but some networks can be incompatible with this, and disable WiFi sleep modem is needed.
 
