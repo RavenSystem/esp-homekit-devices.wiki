@@ -24,7 +24,7 @@ The following configuration is available for lock mechanisms:
 
 ```json
 {
-  "c":{ "io":[[[5],6,0,1],[[4],2]] },
+  "c":{ "io":[[[4],2],[[5],6,0,1]] },
   "a":[{
     "t":4,
     "i":3,
