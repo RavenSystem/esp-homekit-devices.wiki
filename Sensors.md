@@ -33,7 +33,7 @@ The following configuration is available for sensors:
 
 ```json
 {
-  "c": { "io":[ [[13],3], [[14],6,1], [[16],2] ], "l": 13},
+  "c": { "io":[ [[16,13],2], [[14],6,1] ], "l": 13},
   "a": [{
     "t": 12,
     "i": 10,
