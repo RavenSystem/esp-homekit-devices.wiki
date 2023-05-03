@@ -29,7 +29,7 @@ The following configuration is available for switches:
 ```json
 {
   "c": { 
-    "io": [ [ [ 13 ], 3 ], [ [ 0 ], 6 ], [ [ 12 ], 2 ] ],
+    "io": [ [ [ 12, 13 ], 2 ], [ [ 0 ], 6 ] ],
     "l": 13, "b": [{ "g": 0, "t": 5 }]
   },
   "a": [{
