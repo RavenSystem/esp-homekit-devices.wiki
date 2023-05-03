@@ -39,7 +39,7 @@ The following configuration is available for garage doors:
 ```json
 {
   "c":{
-    "io":[[[13],3],[[0],6],[[14],6,1],[[12],2]],
+    "io":[[[12,13],2],[[0],6],[[14],6,1]],
     "l":13,"b":[{"g":0,"t":5}]
   },
   "a":[{
