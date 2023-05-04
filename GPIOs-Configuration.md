@@ -33,8 +33,9 @@ ADC pin of ESP8266 doesn't need any declaration here.
 |   `4`  | * Output and input with open-drain
 |   `5`  | * Output and input
 |   `6`  | Input only with binary input (button/switch) support
-|   `7`  | PWM Software only output
-|   `8`  | PWM Software only output with open-drain
+|   `7`  | Software PWM, only output
+|   `8`  | Software PWM, only output with open-drain
+|   `9`  | * Hardware PWM, only output
 |  `10`  | * ADC Input
 
 Depending on the hardware attached to a GPIO there may be a need for
@@ -74,7 +75,7 @@ Used to set a GPIO as input, needed for some drivers. This mode is not the prope
 |       `1`       | Set GPIO output to HIGH value
 
 
-### Mode `6`. Input only with binary input (button/switch) support options:
+### Mode `6`. Input only with binary input (button/switch) support
 
 If MCP23017 interfaces are used, remember to use hundreds to select MCP23017 of GPIO. For example, GPIO 6 of first MCP23017 will be `106`.
 
@@ -105,7 +106,7 @@ pressed.
 
 Note: pulse detection, inputs from MCP23017 and GPIOs without ISR (hardware interruption) need [Binary Input Continuous Mode](https://github.com/RavenSystem/esp-homekit-devices/wiki/GPIOs-Configuration/_edit#Binary-Input-Continuous-Mode) enabled with `"c":1` key into [General Configuration](https://github.com/RavenSystem/esp-homekit-devices/wiki/General-Configuration).
 
-### Modes `7` and `8`. PWM Software options:
+### Modes `7` and `8`. Software PWM options
 
 `[ [ gpios ], mode, pull-up/down, initial value, PWM mode, PWM dithering ]`
 
@@ -126,7 +127,30 @@ By default, trailing mode is used. But some hardware may require to use leading,
 | PWM Dithering | Description
 |:-------------:|:----------------
 |     `0`       | No PWM Dithering __(default)__
-|`0` to `32768 `| Deformation of PWM to avoid noises and armonic interferences.
+|`0` to `32768` | Deformation of PWM to avoid noises and armonic interferences.
+
+### Mode `9`. Hardware PWM options (Only ESP32)
+
+`[ [ gpios ], mode, pull-up/down, initial value, PWM mode, timer ]`
+
+|  Initial value  | Description
+|:---------------:|:----------------
+|       `0`       | Set initial PWM output value to `0` __(default)__
+|  `0` to `65535` | Initial PWM output value
+
+By default, trailing mode is used. But some hardware may require to use leading, like TRIACs. This array will specify which channels must be leading:
+
+|  PWM Mode  | Description
+|:----------:|:----------------
+|     `0`    | Normal Trailing __(default)__
+|     `1`    | Inverted Trailing
+|     `2`    | Normal Leading
+|     `3`    | Inverted Leading
+
+| Timer | Description
+|:-----:|:----------------
+|     `0`       | Timer 0 __(default)__
+|  `0` to `3`   | LEDC Timer used by selected GPIO. Each timer can have a different frequency.
 
 ### Mode `10`. ADC (Only ESP32)
 
