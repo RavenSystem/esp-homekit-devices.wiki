@@ -1358,9 +1358,11 @@ Remember to declare used GPIOs as PWM Output into `"io":[...]` array. See [GPIOs
 
 `GPIO` is mandatory.
 
-If you only want to change PWM frequency, set `GPIO` to `-1`.
+If you only want to change software PWM frequency, set `GPIO` to `-1`.
 
-If you want to change `Dithering` without changing `Frequency`, set `Frequency` to `0`.
+To change hardware PWM frequency and duty, set `Dithering` to `1`.
+
+If you want to change `Dithering` (available only for software PWM) without changing `Frequency`, set `Frequency` to `0`.
 
 ### Example of a Virtual Piano with a buzzer connected to GPIO 4:
 
