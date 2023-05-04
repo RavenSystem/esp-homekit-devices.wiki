@@ -25,6 +25,7 @@ This section is optional, and default values will be used if you don't use it.
 | [Ping Action Period](#Ping-Action-Period) | `"pt"` | `5` | float | Time between ping actions
 | [Ping Gateway Watchdog](#Ping-Gateway-Watchdog) | `"w"` | disabled | integer | Network watchdog action
 | [Software PWM Frequency](#Software-PWM-Frequency) | `"q"` | `305` | integer | Set a custom software PWM frequency
+| [Hardware PWM Frequency](#Hardware-PWM-Frequency) | `"y"` | `[5000,5000,...]` | array | Set custom hardware PWM frequencies
 | [Zero Cross GPIO](#Zero-Cross-GPIO) | `"zc"` | none | array | Configure Zero-Cross GPIO
 | [HAA Setup Service](#HAA-Setup-Service) | `"s"` | `1` | integer | Set accessory number where HAA Setup Service will be
 | [UART Configuration](#UART-Configuration) | `"r"` | none | array | UART configuration settings
@@ -237,6 +238,21 @@ This option enables the setting of a custom software PWM frequency in Hz. The va
 be set from 1 to 2000. The default is 305 Hz.
 
 A custom PWM frequency is predominantly used when controlling lighting. Setting `"q"` 
+to lower values may result in lights blinking very fast.
+
+## Hardware PWM Frequency
+
+Only for ESP32 models.
+
+| Key | Value | Description |
+|:----:|:-----:|:---|
+| `"y"` | `[ freq_0, freq_1, ... ]` | Array of frequencies for each PWM timer
+| |`1` to `10000` | **5000 Hz (_default_)**
+
+This option enables the setting of custom hardware PWM frequencies in Hz for each PWM timer. The value can
+be set from 1 to 10000. The default is 5000 Hz.
+
+A custom PWM frequency is predominantly used when controlling lighting. Setting `"y"` 
 to lower values may result in lights blinking very fast.
 
 ## Zero Cross GPIO
