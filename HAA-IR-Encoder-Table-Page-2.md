@@ -711,3 +711,5 @@ Standard IR timing value (`N`) and the equivalent code used by HAA (`C`):
 |34375|>&|34380|>(|34385|>)|34390|>=|34395|>?|
 |34400|>*|34405|>,|34410|>.|34415|>;|34420|>:|
 |34425|>-|34430|>_|34435|><|34440|>>|     |  |
+
+#### [Goto Page 1](HAA-IR-Encoder-Table)
