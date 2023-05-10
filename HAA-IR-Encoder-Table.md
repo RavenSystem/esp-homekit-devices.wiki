@@ -777,3 +777,4 @@ Standard IR timing value (`N`) and the equivalent code used by HAA (`C`):
 |17950|qU|17955|qV|17960|qW|17965|qX|17970|qY|
 |17975|qZ|17980|qa|17985|qb|17990|qc|17995|qd|
 
+#### [Goto Page 2](HAA-IR-Encoder-Table-Page-2)
