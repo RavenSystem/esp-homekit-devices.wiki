@@ -1,3 +1,8 @@
+Standard IR timing value (`N`) and the equivalent code used by HAA (`C`):
+
+## Page 2
+#### [Goto Page 1](HAA-IR-Encoder-Table)
+
 |N|C|N|C|N|C|N|C|N|C|
 |-----:|:--:|-----:|:--:|-----:|:--:|-----:|:--:|-----:|:--:|
 |18000|qe|18005|qf|18010|qg|18015|qh|18020|qi|
