@@ -4,7 +4,8 @@ This section is optional, and default values will be used if you don't use it.
 | Option | Key | Default | Type | Description
 |--------|:----:|:------:|------| -----------
 | [Invoke setup mode](#Buttons-to-invoke-setup-mode) | `"b"` | none | array | Inputs that can be used to enter setup mode
-| [Initial delay](#Initial-delay) | `"cd"` | `0` | float | Set delay in seconds before first accessory creation
+| [Boot delay](#Boot-delay) | `"v"` | `0` | float | Set delay in seconds at boot
+| [Initial delay](#Initial-delay) | `"cd"` | `0` | float | Set delay in seconds before first service creation
 | [HomeKit Device Category](#HomeKit-Device-Category) | `"ct"` | none | integer | Customized device category
 | [Gratuitous ARP Period](#Gratuitous-ARP-Period) | `"e"` | `60` | float | Set a custom Gratuitous ARP packet period
 | [Binary Input Filter](#Binary-Input-Filter) | `"f"` | `10` | integer | Binary input debounce filter
@@ -470,14 +471,23 @@ In this example the Setup Mode Timer has been set to `10 seconds` (`"m": 10`).
 Beware not to set it to a value to less than 8 if you are using option `"b"`
 with a long press button of 8 seconds (`"t": 5`)...
 
-# Initial delay
+# Boot delay
 
-The Delay before accesories creation option is defined by the `"cd"` key within the
-accessory object.
+The Delay at boot option, before any hardware configuration or GPIO setup has been done, is defined by the `"v"` key.
 
 | Key | Default | Type | Description |
 |:----:|:------:|:-----|-------------|
-| "cd" | disabled| float | Time in seconds to delay before first accessory creation
+| "v" | 0 | float | Time in seconds to delay before first accessory creation
+
+Useful when peripherals and external hardware need more time to boot than ESP chip.
+
+# Initial delay
+
+The Delay before services creation option is defined by the `"cd"` key.
+
+| Key | Default | Type | Description |
+|:----:|:------:|:-----|-------------|
+| "cd" | 0 | float | Time in seconds to delay before first accessory creation
 
 By default accessories are created within HAA immediately after boot.
 There are times when a delay is required to allow some hardware to be ready.
