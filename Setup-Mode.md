@@ -9,7 +9,7 @@ Setup mode is used to configure the device and you can perform the following, de
 - [Firmware Update](#Firmware-Update)
 - [Auto OTA Updates](#Auto-OTA-Updates)
 - [WiFi mode](#WiFi-mode)
-- [Flash](#Flash)
+- [Flash](#SPI-Flash-Mode)
 - [IR/RF Capture GPIO](#IRRF-Capture-GPIO) 
 - [Change WiFi Network](#Change-WiFi-Network)
 - [Input / Edit MEPLHAA script](#Inputting-Configuration)
@@ -188,11 +188,9 @@ the setup webpage has not been loaded in a browser within 90 seconds.
 If setup web page is loaded, device will restart automatically after 15 minutes, 
 or try to update if auto OTA updates is enabled.
 
-# Flash
+# SPI Flash Mode
 
-Only ESP8266 chips.
-
-This option shows the flash chip ID and the current flash mode used by ESP8266 chip to communicate with flash chip.
+This option shows the flash chip ID and the current flash mode used by ESP chip to communicate with flash chip.
 
 You can read about different modes here: [Espressif SPI Flash Modes](https://docs.espressif.com/projects/esptool/en/latest/esp8266/advanced-topics/spi-flash-modes.html)
 
