@@ -6,7 +6,7 @@ This section is optional, and default values will be used if you don't use it.
 | [Invoke setup mode](#Buttons-to-invoke-setup-mode) | `"b"` | none | array | Inputs that can be used to enter setup mode
 | [Initial delay](#Initial-delay) | `"cd"` | `0` | float | Set delay in seconds before first accessory creation
 | [HomeKit Device Category](#HomeKit-Device-Category) | `"ct"` | none | integer | Customized device category
-| [Gratuitous ARP Period](#Gratuitous-ARP-Period) | `"e"` | `60` | float | Set a custom Gratuitous ARP packet period (Only ESP8266)
+| [Gratuitous ARP Period](#Gratuitous-ARP-Period) | `"e"` | `60` | float | Set a custom Gratuitous ARP packet period
 | [Binary Input Filter](#Binary-Input-Filter) | `"f"` | `10` | integer | Binary input debounce filter
 | [Binary Input Continuous Mode](#Binary-Input-Continuous-Mode) | `"c"` | `0` | integer | Binary input continuous mode setting
 | [HomeKit Clients](#HomeKit-Clients) | `"h"` | `12` | integer | Maximum number of simultaneous HomeKit Clients
@@ -219,8 +219,6 @@ get more details on valid hostnames.
 boot, the name will be `HAA-XXXXXX`.**
 
 ## Gratuitous ARP Period
-
-Only ESP8266. ESP32 models have a fixed period of 60 seconds.
 
 | Key | Value | Description |
 |:----:|:-----:|:---|
