@@ -5,7 +5,7 @@ Setup mode is used to configure the device and you can perform the following, de
 - [Reset HomeKit ID](#Reset-HomeKit-ID)
 - [Reset Settings](#Reset-Settings)
 - [Remove WiFi Settings](#Remove-WiFi-Settings)
-- [Installer Setup](Installer-Setup)
+- [Installer Setup](#Installer-Setup)
 - [Firmware Update](#Firmware-Update)
 - [Auto OTA Updates](#Auto-OTA-Updates)
 - [WiFi mode](#WiFi-mode)
