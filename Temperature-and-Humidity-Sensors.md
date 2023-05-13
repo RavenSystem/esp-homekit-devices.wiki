@@ -100,6 +100,8 @@ Temperature and humidity sensors only have one action.
 
 Sensor GPIO is defined by the `"g"` key contained within the service object.
 
+This GPIO must NOT be declared into `"io":[...]` array.
+
 | Key | Value | Description |
 |:----:|:-----:|:---|
 | "g" | GPIO # | GPIO line the temperature and/or humidity sensor is connected to
