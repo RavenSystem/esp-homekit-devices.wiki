@@ -59,10 +59,12 @@ The following configuration is available for lightbulbs:
 ```
 
 This is an example of a RGB Lightbulb (`"t":30`).
+
 The PWM frequency has been set to 500Hz (`"q":500`) in the general configuration.
-The GPIO lines for the red, green & blue lights are 15, 13 & 12 respectively
-(`"g":[15,13,12]`)
-The on/off button is connected to GPIO 0 (`"b":[{"g":0}]`)
+
+The GPIO lines for the red, green & blue lights are 15, 13 & 12 respectively (`"g":[15,13,12]`).
+
+The on/off button is connected to GPIO 0 (`"b":[{"g":0}]`).
 
 # Example 2
 
@@ -83,7 +85,9 @@ The on/off button is connected to GPIO 0 (`"b":[{"g":0}]`)
 ```
 
 This is an example of a rotary encoder managing a Virtual Lightbulb (`"t":30`).
+
 The on/off button is connected to GPIO 12.
+
 Rotary encoder pins are connected to GPIOs 4 and 5.
 
 # Type
