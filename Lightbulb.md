@@ -45,7 +45,7 @@ The following configuration is available for lightbulbs:
 | [Service Characteristics](#Service-Characteristics) ||
 <!-- markdownlint-enable MD013 -->
 
-# Example
+# Example 1
 
 ```json
 {
@@ -58,11 +58,33 @@ The following configuration is available for lightbulbs:
 }
 ```
 
-This is an example of an RGB Lightbulb (`"t":30`).
+This is an example of a RGB Lightbulb (`"t":30`).
 The PWM frequency has been set to 500Hz (`"q":500`) in the general configuration.
 The GPIO lines for the red, green & blue lights are 15, 13 & 12 respectively
 (`"g":[15,13,12]`)
 The on/off button is connected to GPIO 0 (`"b":[{"g":0}]`)
+
+# Example 2
+
+```json
+{
+  "c":{
+    "io":[[[12],6],[[4,5],6,0,0,1]],
+    "z":0,"b":[{"g":12,"t":5}]
+  },
+  "a":[
+    {"t":30,"b":[{"g":12}]},
+    {"h":0,"i":0.2,"1":{"m":[[7001,-10000],[7003,1],[7003,-1],[1,305]]},"f1":[{"g":4,"t":0}]},
+    {"h":0,"i":0.2,"1":{"m":[[-1,-10000],[7001,1],[7001,-1],[1,605]]},"f1":[{"g":5,"t":0}]},
+    {"h":0,"i":0.4,"0":{"m":[[-2,-10001]]}},
+    {"h":0,"i":0.4,"0":{"m":[[-2,-10001]]}}
+  ]
+}
+```
+
+This is an example of a rotary encoder managing a Virtual Lightbulb (`"t":30`).
+The on/off button is connected to GPIO 12.
+Rotary encoder pins are connected to GPIOs 4 and 5.
 
 # Type
 
