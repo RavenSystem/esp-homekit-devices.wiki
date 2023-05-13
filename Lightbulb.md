@@ -45,7 +45,9 @@ The following configuration is available for lightbulbs:
 | [Service Characteristics](#Service-Characteristics) ||
 <!-- markdownlint-enable MD013 -->
 
-# Example 1
+## Example 1
+
+Software PWM.
 
 ```json
 {
@@ -66,7 +68,9 @@ The GPIO lines for the red, green & blue lights are 15, 13 & 12 respectively (`"
 
 The on/off button is connected to GPIO 0 (`"b":[{"g":0}]`).
 
-# Example 2
+## Example 2
+
+Rotary Encoder to control brightness.
 
 ```json
 {
