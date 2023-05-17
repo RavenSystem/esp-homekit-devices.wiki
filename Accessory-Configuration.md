@@ -129,10 +129,14 @@ The third time the input state occurs service action `"0"` will be triggered etc
 Binary input key `"b"` is an array object. Multiple GPIO inputs can be defined
 to cause service actions `"0"` & `"1"` to be triggered.
 
+Each object must be an array `[ gpio, type ]`
+
+`type` is optional, and default value of `1` will be used if it is missed.
+
 | Key | Default | Type | Description
 |:----:|:------:|------| -----------
-| `"g"` | none | integer | [Binary Input GPIO](#Binary-Input-GPIO)
-| `"t"` |   `1`  | integer | [Press Type](#Press-Type)
+| `gpio` | none | integer | [Binary Input GPIO](#Binary-Input-GPIO)
+| `type` | `1`  | integer | [Press Type](#Press-Type)
 
 ```json
 {
@@ -141,16 +145,14 @@ to cause service actions `"0"` & `"1"` to be triggered.
   },
   "a": [{
     "t": 1,
-    "0": { "r": [{ "g": 12, "v": 0 }] },
-    "1": { "r": [{ "g": 12, "v": 1 }] },
-    "b": [{ "g": 0, "t": 1 }]
+    "0": { "r": [ [ 12, 0 ] ] },
+    "1": { "r": [ [ 12, 1 ] ] },
+    "b": [ [ 0, 1 ] ]
   }]
 }
 ```
 
-In the above example a button is attached to GPIO 0 (`"g": 0`), the internal
-GPIO pull-up resistor is enabled (`"p": 1`), the GPIO logic is not inverted
-(`"i": 0`) and the button is activated by a single press (`"t": 1`).
+In the above example a button is attached to GPIO 0 and the button is activated by a single press.
 
 **NOTE: The example above has entries for the default values. It is recommended
 these are omitted in an actual configuration to reduce memory usage.**
@@ -161,7 +163,7 @@ These options are explained in more detail below.
 
 | Key | Default | Type | Description
 |:----:|:------:|------| -----------
-| `"g"` | none | integer | GPIO connected to the binary input source
+| `gpio` | none | integer | GPIO connected to the binary input source
 
 This option is mandatory for each binary input definition and must contain the GPIO
 number the input is connected to. If you want to use ESP8266 ADC as binary input, declare it as GPIO 17.
@@ -170,7 +172,7 @@ number the input is connected to. If you want to use ESP8266 ADC as binary input
 
 | Key | Value | Description
 |:----:|:-----:|:---
-| `"t"` | `0` | Single press, opposite to 1
+| `type` | `0` | Single press, opposite to 1
 | | `1` | **Single press (_default_)**
 | | `2` | Double press
 | | `3` | Long press
@@ -192,9 +194,9 @@ attached to different services or functions.
   },
   "a": [{
     "t": 1,
-    "0": { "r": [{ "g": 12, "v": 0 }] },
-    "1": { "r": [{ "g": 12, "v": 1 }] },
-    "b": [ { "g": 14, "t": 1 }, { "g": 14, "t": 0 }]
+    "0": { "r": [ [ 12, 0 ] ] },
+    "1": { "r": [ [ 12, 1 ] ] },
+    "b": [ [ 14 , 1 ], [ 14, 0 ] ]
   }]
 }
 ```
@@ -697,9 +699,9 @@ be combined.**
   "c": { "io": [ [ [ 12, 13 ], 2 ], [ [ 0 ], 6 ] ], "l": 13 },
   "a": [{
     "t": 1,
-    "0": { "r": [{ "g": 12, "v": 0 }] },
-    "1": { "r": [{ "g": 12, "v": 1 }] },
-    "b": [{ "g": 0, "t": 1 }]
+    "0": { "r": [ [ 12, 0 ] ] },
+    "1": { "r": [ [ 12, 1 ] ] },
+    "b": [ [ 0, 1 ] ]
   }]
 }
 ```
@@ -814,19 +816,23 @@ See [Action Example 3](#Actions-Example-3) for an example.
 
 The binary output array is defined by the `"r"` key within a service object.
 
+Each object must be an array `[ gpio, value, inching ]`
+
+`value` and `inching` are optional, and default will be used if any is missed.
+
 | Option | Key | Default | Type | Description
 |--------|:----:|:------:|------| -----------
-| [Output GPIO](#output-gpio) | `"g"` | none | integer | GPIO changed on result of an action
-| [Inching](#Inching) | `"i"` | none | float | Time period before returning pin to previous state
-| [Value](#Value ) | `"v"` | `0` | integer | Binary level to apply to the output GPIO
+| [Output GPIO](#output-gpio) | `gpio` | none | integer | GPIO changed on result of an action
+| [Value](#Value ) | `value` | `0` | integer | Binary level to apply to the output GPIO
+| [Inching](#Inching) | `inching` | none | float | Time period before returning pin to previous state
 
 The binary output array contains a list of GPIO level changes to perform when
-an action is invoked e.g. Set GPIO 12 low `{"g": 12, "v": 0}` or set
-GPIO 12 high for 2 seconds `{"g": 12, "v": 1, "i": 2}`
+an action is invoked e.g. Set GPIO 12 low `[ 12, 0 ]` or set
+GPIO 12 high for 2 seconds `[ 12, 1, 2 ]`
 
 Sometimes multiple actions need to be performed when an action is invoked. In
 this case the binary output array will have multiple entries in its list e.g.
-`{"g": 12, "i": 1.5}, "g": 12, "v": 1, "i": 2}`
+`"r": [ [ 12, 0, 1.5 ], [ 12, 1, 2] ]`
 
 Each defined action has an array of binary outputs `"r"` e.g. relays, LEDs etc.
 These outputs have a number of different configuration options defined below.
@@ -835,10 +841,10 @@ These outputs have a number of different configuration options defined below.
 
 | Key | Value | Description
 |:----:|:-----:|:---
-| `"g"` | integer | GPIO used as the binary output
+| `gpio` | integer | GPIO used as the binary output
 
 This option is mandatory for each action defined. The `"g"` specifies a GPIO
-to use as the binary output for the action performed e.g. `"g": 12` specifies
+to use as the binary output for the action performed e.g. `[ 12 ]` specifies
 GPIO `12` to be used as the binary output.
 
 Remember to declare used GPIOs as Output into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
@@ -847,26 +853,23 @@ Remember to declare used GPIOs as Output into `"io":[...]` array. See [GPIOs Con
 
 | Key | Value | Description
 |:----:|:-----:|:---
-| `"v"` | `0` | **Drive output low (_default_)**
+| `value` | `0` | **Drive output low (_default_)**
 | | `1` | Drive output high
 
 This option specifies the level to drive the GPIO output pin. Driving the pin low
 normally results in an "_off_" state and a high normally results in an "_on_"
 state.
 
-Using `"n":1` key is possible to set a HIGH level when GPIO output appears for first time.
-Default value is LOW.
-
 ### Inching
 
 | Key | Value | Description
 |:----:|:-----:|:---
-| `"i"` | `0.02` to very large | The time in seconds to wait
+| `inching` | `0.02` to very large | The time in seconds to wait
 
 This option can be used to trigger an automatic return of the output to its
 previous state after a preset period of time has elapsed.
-The inching `"i"` value is a floating point number specifying the number of
-seconds e.g. `{ "i": 1.34 }` will result in a period of 1.34 seconds elapsing
+The inching value is a floating point number specifying the number of
+seconds e.g. `[ 12, 1, 1.34 ]` will result in a period of 1.34 seconds elapsing
 before the output pin is returned to its previous state.
 The time can be specified in hundredths of seconds.
 **NOTE: Positive values only are allowed**
@@ -976,13 +979,17 @@ outlet switch connected to GPIO `0` can be disabled using the HomeKit client.
 
 System actions are defined by the `"s"` key array within a service object.
 
-| Key | Value | Description
-|:----:|:-----:|:---
-| `"a"` | `0` | Reboot the device
-| | `1` | Enter device setup mode
-| | `2` | Search for OTA firmware update
-| | `3` | Disconnect and reconnect to Wifi
-| | `4` | Reconnect to Wifi resetting network interface
+The array must have all needed system actions.
+
+`"s": [ action0, action1, ... ]`
+
+| Value | Description
+|:-----:|:------
+| `0` | Reboot the device
+| `1` | Enter device setup mode
+| `2` | Search for OTA firmware update
+| `3` | Disconnect and reconnect to Wifi
+| `4` | Reconnect to Wifi resetting network interface
 
 See [Actions Example 4](#Actions-Example-4) for an example.
 
