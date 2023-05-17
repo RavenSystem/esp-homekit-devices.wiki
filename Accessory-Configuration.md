@@ -1281,8 +1281,12 @@ The `UART Number` defines the UART port to use.
 |:----:|:-----:|:---|
 | `"n"` | `0`  | UART0 and HEX format command **default**
 |     | `1`  | UART1 and HEX format command
+|     | `2`  | * UART2 and HEX format command
 |     | `10` | UART0 and TEXT format command
 |     | `11` | UART1 and TEXT format command
+|     | `12` | * UART2 and TEXT format command
+
+* UART2 is only available in ESP32 chips.
 
 See [UART Configuration](General-Configuration#UART-Configuration) for details and settings.
 
