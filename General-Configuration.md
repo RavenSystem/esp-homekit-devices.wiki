@@ -7,7 +7,7 @@ This section is optional, and default values will be used if you don't use it.
 | [Boot delay](#Boot-delay) | `"v"` | `0` | float | Set delay in seconds at boot
 | [Initial delay](#Initial-delay) | `"cd"` | `0` | float | Set delay in seconds before first service creation
 | [HomeKit Device Category](#HomeKit-Device-Category) | `"ct"` | none | integer | Customized device category
-| [Gratuitous ARP Period](#Gratuitous-ARP-Period) | `"e"` | `60` | float | Set a custom Gratuitous ARP packet period
+| [Gratuitous ARP Period](#Gratuitous-ARP-Period) | `"e"` | `285` | float | Set a custom Gratuitous ARP packet period
 | [Binary Input Filter](#Binary-Input-Filter) | `"f"` | `10` | integer | Binary input debounce filter
 | [Binary Input Continuous Mode](#Binary-Input-Continuous-Mode) | `"c"` | `0` | integer | Binary input continuous mode setting
 | [HomeKit Clients](#HomeKit-Clients) | `"h"` | `12` | integer | Maximum number of simultaneous HomeKit Clients
@@ -33,8 +33,9 @@ This section is optional, and default values will be used if you don't use it.
 | [IR Configuration](#Infra-red-Configuration) | `"t"`<br>`"j"`<br>`"x"`<br>`"p"` | none | integer<br>integer<br>integer<br>string | Infra-red configuration settings
 | [Serial Number Prefix](#Serial-Number-Prefix) | `"sn"` | `XXXXXX-<Acc#>` | string | Customise serial number provided to HomeKit on pairing
 | [WiFi Sleep Mode](#WiFi-Sleep-Mode) | `"d"` | `1` | integer | Select WiFi Sleep mode for power save (Only ESP32 models)
+| [WiFi Bandwidth 40MHz](#WiFi-Bandwidth-40MHz) | `"dt"` | `0` | integer | Enable Wifi bandwidth 40MHz (Only ESP32 models)
 | [mDNS TTL](#HomeKit-mDNS-TTL) | `"ttl"` | `[4500,2250]` | array | mDNS configuration
-| [Unsecure Rest API](#Enable-Unsecure-HomeKit-rest-API) | `"u"` | `0` | integer | Enable / Disable HomeKit unencrypted Rest API
+| [Unsecure HomeKit Rest API](#Enable-Unsecure-HomeKit-rest-API) | `"u"` | `0` | integer | Enable / Disable HomeKit unencrypted Rest API
 | [Setup Mode Toggle Count](#Setup-Mode-Toggle-Count) | `"z"` | `8` | integer | Count of times I/O must be toggled to enter setup mode
 <!-- markdownlint-enable MD013 -->
 
@@ -223,7 +224,7 @@ boot, the name will be `HAA-XXXXXX`.**
 
 | Key | Value | Description |
 |:----:|:-----:|:---|
-| `"e"` | `1.5` to `382.5` | **60 Seconds (_default_)**
+| `"e"` | `1.5` to `382.5` | **285 Seconds (_default_)**
 
 HAA sends a Gratuitous ARP packet (GARP) each 60 seconds, by default, to prevent ARP spoofing attacks and keep WiFi connectivity. Using a very low value, like `"e":3`, could help to keep WiFi connectivity and avoid disconnections in noise environments.
 
@@ -560,6 +561,21 @@ Option to enable or disable WiFi Modem sleep. By default, WiFi driver will use r
 | `"d"` | `1` | **Enable WiFi Modem Sleep (_default_)**
 | | 0 | Disable WiFi Sleep
 
+
+## WiFi Bandwidth 40MHz
+
+Only ESP32 models. ESP8266 has not wifi bandwidth 40MHz.
+
+By default, wifi bandwidth is 20MHz. It is enough for all HAA network traffic, and to mitigate interferences.
+
+It is possible to select 40MHz, but only for HAA Main firmware running in normal mode.
+
+Installer firmwares and setup modes will use only 20MHz to maximize compatibility and minimize interferences.
+
+| Key | Value | Description |
+|:----:|:-----:|:---|
+| `"dt"` | `0` | **Wifi Bandwidth 20MHz (_default_)**
+| | 1 | Wifi Bandwidth 40MHz
 
 ## HomeKit mDNS TTL
 
