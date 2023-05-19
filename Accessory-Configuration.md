@@ -44,13 +44,13 @@ A configuration file should have the following layout e.g.
       "0": { ... },    <-- Action definition
       "1": { ... },    <-- Action definition
       "b": [[ ... ]]   <-- Binary I/O input definitions
-      "l": [[ ... ]]   <-- ICMP Ping input definitions
+      "l": [{ ... }]   <-- ICMP Ping input definitions
       "s": 5           <-- Initial State definition
       "f0": [[ ... ]]  <-- State Inputs definitions
       "g0": [[ ... ]]  <-- Status Inputs definitions
-      "q0": [[ ... ]]  <-- ICMP Ping status definitions
-      "p0": [[ ... ]]  <-- ICMP Ping state definitions
-      "y0": [[ ... ]]  <-- Wildcard action definitions
+      "q0": [{ ... }]  <-- ICMP Ping status definitions
+      "p0": [{ ... }]  <-- ICMP Ping state definitions
+      "y0": { ... }  <-- Wildcard action definitions
     },
     { ... },           <-- Second accessory
     { ... }            <-- Third accessory
