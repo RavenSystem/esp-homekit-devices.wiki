@@ -12,14 +12,14 @@ The following configuration is available for temperature and humidity sensors:
 <!-- markdownlint-disable MD013 -->
 | Section | Key | Description |
 |---------|:-----:|-------------|
-| [Actions](#Actions) | "0", "1" etc. | The actions performed by the service
-| [Wildcard Actions](#Wildcard-Actions) | "y[n]" | Perform an action when an service reaches a target value
-| [Sensor GPIO](#Sensor-GPIO) | "g" | GPIO line sensor is attached to
-| [Sensor Type](#Sensor-Type) | "n" | Type of sensor attached to service
-| [Sensor Polling Time](#Sensor-Polling-Time) | "j" | Frequency sensor is read
-| [Humidity Offset](#Humidity-Offset) | "k" | Correction offset to apply
-| [Temperature Offset](#Temperature-Offset) | "z" | Correction offset to apply
-| [Sensor Index](#DS18B20-Sensor) | "u" | Sensor to use when multiple sensors attached to same GPIO. **DS18B20 only**
+| [Actions](#Actions) | `"0"`, `"1"`, etc. | The actions performed by the service
+| [Wildcard Actions](#Wildcard-Actions) | `"y[n]"` | Perform an action when an service reaches a target value
+| [Sensor GPIO](#Sensor-GPIO) | `"g"` | GPIO line sensor is attached to
+| [Sensor Type](#Sensor-Type) | `"n"` | Type of sensor attached to service
+| [Sensor Polling Time](#Sensor-Polling-Time) | `"j"` | Frequency sensor is read
+| [Humidity Offset](#Humidity-Offset) | `"k"` | Correction offset to apply
+| [Temperature Offset](#Temperature-Offset) | `"z"` | Correction offset to apply
+| [Sensor Index](#DS18B20-Sensor) | `"u"` | Sensor to use when multiple sensors attached to same GPIO. **DS18B20 only**
 | [Data History Characteristics](#Data-History-Characteristics) ||
 <!-- markdownlint-enable MD013 -->
 
@@ -31,9 +31,9 @@ The following configuration is available for temperature and humidity sensors:
   "c": { "io":[[[12,13],2],[[0],6]], "l": 13 },
   "a": [{
     "t": 1,
-    "0": { "r": [{ "g": 12, "v": 0  }] },
-    "1": { "r": [{ "g": 12, "v": 1 }] },
-    "b": [{ "g": 0 }],
+    "0": { "r": [[12]] },
+    "1": { "r": [[12,1]] },
+    "b": [[0]],
     "s": 5
   }, {
     "t": 24,
@@ -50,7 +50,7 @@ This is an example of a Sonoff TH10 unit with a temperature & humidity sensor
 connected to GPIO 14 and an LED connected to GPIO 13 (`"l": 13`).
 The device also has a switch output (`"t": 1`) connected to GPIO 12 with
 actions `"0"` & `"1"`. The switch has a button connected to GPIO 0
-(`"b": [{ "g": 0 }]`).
+(`"b": [[0]]`).
 
 A second accessory, with the temperature & humidity sensor services (`"t": 24`),
 is attached to GPIO 14 (`"g": 14`) and is a Si7021 sensor (`"n": 4`). The
@@ -60,7 +60,7 @@ applied to the humidity sensor.
 
 **NOTE: The following options are not needed in this example as they are the
 default options but are included to make the example more readable:**
-`"t": 1`, `"v": 0` & `"j": 30`
+`"t": 1` & `"j": 30`
 
 # Example 2
 
@@ -92,7 +92,7 @@ the sensor reading is >30ºC.
 
 | Action | State | Description |
 |:------:|:------|:------------|
-| "5" | Sensor Error | Action to perform when there is a sensor error
+| `"5"` | Sensor Error | Action to perform when there is a sensor error
 
 Temperature and humidity sensors only have one action.
 
@@ -104,7 +104,7 @@ This GPIO must NOT be declared into `"io":[...]` array.
 
 | Key | Value | Description |
 |:----:|:-----:|:---|
-| "g" | GPIO # | GPIO line the temperature and/or humidity sensor is connected to
+| `"g"` | `GPIO #` | GPIO line the temperature and/or humidity sensor is connected to
 
 Home Accessory Architect only supports one-wire temperature and humidity sensors.
 This is a mandatory option that specifies the GPIO the sensor is connected to.
@@ -121,20 +121,20 @@ A variety of one-wire sensors are available and supported by HAA.
 <!-- markdownlint-disable MD013 -->
 | Key | Type | Device Type Support | Description |
 |:----:|:-----|:--------------------|-------------|
-| "n"  | 1 | 22, 23 & 24 | [DHT11](#DHT11-Sensor) Temperature and humidity sensor
-| | 2  | 22, 23 & 24 | [DHT22](#DHT22-Sensor) Type 1 **(_default_)** Temperature & humidity sensor
-| | 3  | 22 | [DS18B20](#DS18B20-Sensor) Temperature sensor
-| | 4  | 22, 23 & 24 | [Si7021 1-Wire version](#Si7021-Sensor) Temperature and humidity sensor
-| | 5  | 22 | ADC NTC [Thermistor](#Thermistor-Sensor)
-| | 6  | 22 | ADC PTC [Thermistor](#Thermistor-Sensor)
-| | 7  | 22 | Raw ADC NTC [Thermistor](#Thermistor-Sensor)
-| | 8  | 22 | Raw ADC PTC [Thermistor](#Thermistor-Sensor)
-| | 9  | 23 | Raw ADC Humidity Sensor
-| | 10 | 23 | Raw ADC Humidity Sensor (Inverted logic)
+| `"n"`  | `1` | `22`, `23` & `24` | [DHT11](#DHT11-Sensor) Temperature and humidity sensor
+| | `2`  | `22`, `23` & `24` | [DHT22](#DHT22-Sensor) Type 1 **(_default_)** Temperature & humidity sensor
+| | `3`  | `22` | [DS18B20](#DS18B20-Sensor) Temperature sensor
+| | `4`  | `22`, `23` & `24` | [Si7021 1-Wire version](#Si7021-Sensor) Temperature and humidity sensor
+| | `5`  | `22` | ADC NTC [Thermistor](#Thermistor-Sensor)
+| | `6`  | `22` | ADC PTC [Thermistor](#Thermistor-Sensor)
+| | `7`  | `22` | Raw ADC NTC [Thermistor](#Thermistor-Sensor)
+| | `8`  | `22` | Raw ADC PTC [Thermistor](#Thermistor-Sensor)
+| | `9`  | `23` | Raw ADC Humidity Sensor
+| | `10` | `23` | Raw ADC Humidity Sensor (Inverted logic)
 <!-- markdownlint-enable MD013 -->
 
-Sensor type 3 can only be used with device type 22 (`Temperature Sensor`),
-but sensor types 1, 2 & 4 can be used with any device type as they contain both
+Sensor type `3` can only be used with device type `22` (`Temperature Sensor`),
+but sensor types `1`, `2` & `4` can be used with any device type as they contain both
 a temperature sensor and a humidity sensor.
 
 ## DHT11 Sensor
@@ -223,8 +223,8 @@ service object.
 
 | Key | Value | Description |
 |:-----:|:----:|:------------|
-| "j" | 30 | **Sensor is polled every 30 seconds (_default_)**
-| | 0.1 to 65535 | Float specifying the number of seconds between polls
+| `"j"` | `30` | **Sensor is polled every 30 seconds (_default_)**
+| | `0.1` to `65535` | Float specifying the number of seconds between polls
 
 A temperature and/or humidity sensor is polled on a regular basis to read the
 latest values. These values are then posted to HomeKit. If this option is not
@@ -239,8 +239,8 @@ object.
 
 | Key | Value | Description |
 |:-----:|:----:|:------------|
-| "z" | 0.0 | **No offset is applied (_default_)**
-| | -∞ < 0.0 > +∞ | Offset is added to temperature value read
+| `"z"` | `0.0` | **No offset is applied (_default_)**
+| | `-∞ < 0.0 > +∞` | Offset is added to temperature value read
 
 The accuracy of the available one-wire sensors varies and may sometimes read
 consistently higher or lower than the actual temperature. The temperature offset
@@ -256,8 +256,8 @@ object.
 
 | Key | Value | Description |
 |:-----:|:----:|:------------|
-| "k" | 0 | **No offset is applied (_default_)**
-| | -∞ < 0 > +∞ | Offset is added to humidity value read
+| `"k"` | `0` | **No offset is applied (_default_)**
+| | `-∞ < 0 > +∞` | Offset is added to humidity value read
 
 The accuracy of the available one-wire sensors varies and may sometimes read
 consistently higher or lower than the actual humidity. The humidity offset
@@ -296,8 +296,8 @@ The supported list is:
 
 | Key | Action |
 |:------:|:-----|
-| "y0" | Trigger action when service reaches a specific temperature
-| "y1" | Trigger action when service reaches a specific humidity
+| `"y0"` | Trigger action when service reaches a specific temperature
+| `"y1"` | Trigger action when service reaches a specific humidity
 
 Refer to [Wildcard Actions](Accessory-Configuration#Wildcard-Actions) for
 more detail.
@@ -306,5 +306,5 @@ more detail.
 
 | Characteristic | Description |
 |:------:|:-----|
-| 0 | * Current Temperature
-| 1 | * Current Relative Humidity
+| `0` | * Current Temperature
+| `1` | * Current Relative Humidity
