@@ -10,8 +10,8 @@ The following configuration is available:
 <!-- markdownlint-disable MD013 -->
 | Section | Key | Description |
 |---------|:-----:|-------------|
-| [Actions](#Actions) | `"0"`, `"1"` etc. | The actions performed by the service
-| [Digital Inputs](#Digital-Inputs) | `"b"` | GPIOs that invoke specific actions
+| [Actions](#Actions) | `"0"`, `"1"`, etc. | The actions performed by the service
+| [Binary Inputs](#Binary-Inputs) | `"b"` | GPIOs that invoke specific actions
 | [State & Status Inputs](#State-and-Status-Inputs) | `"f[n]"` & `"g[n]"` | Inputs that manage service state
 | [Service Notifications](#Accessory-Notifications) | `"m"` | Notifications sent by other services
 | [ICMP Ping Inputs](#ICMP-Ping-Inputs) | `"q[n]"` & `"p[n]"` | Ping inputs that manage service state
@@ -50,8 +50,8 @@ The following configuration is available:
 | `"11"` | Device ON, Dehumidifying Soft ON | Humidifier is active and dehumidifying in soft mode
 | `"14"` | Device ON | Humidifier is active. It execs only when prior state was All OFF
 
-Multiple actions are supported by a humidifier. The [Digital Outputs](Accessory-Configuration#Digital-Outputs)
-`"r": [{}]` for each should be configured to attain the desired state.
+Multiple actions are supported by a humidifier. The [Binary Outputs](Accessory-Configuration#Binary-Outputs)
+`"r": [ ]` for each should be configured to attain the desired state.
 
 # Sensor GPIO
 
@@ -210,11 +210,11 @@ The list of notifications `"m"` supported by a thermostat are as follows:
 See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
 section for details of how to configure these notifications.
 
-# Digital Inputs
+# Binary Inputs
 
-Digital Inputs `"b"` are supported by this service.
+Binary Inputs `"b"` are supported by this service.
 
-See [Digital Inputs](Accessory-Configuration#Digital-Inputs) for
+See [Binary Inputs](Accessory-Configuration#Binary-Inputs) for
 details on how to define this mandatory option.
 
 # State and Status Inputs
