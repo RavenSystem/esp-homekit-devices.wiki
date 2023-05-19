@@ -28,9 +28,9 @@ The following configuration is available for lock mechanisms:
   "a":[{
     "t":4,
     "i":3,
-    "0":{"r":[{"g":4,"v":1,"i":0.5}]},
-    "1":{"r":[{"g":4}]},
-    "b":[{"g":5,"t":0}]
+    "0":{"r":[[4,1,0.5]]},
+    "1":{"r":[[4]]},
+    "b":[[5,0]]
   }]
 }
 ```
