@@ -12,7 +12,7 @@ The following configuration is available for switches:
 | Section | Key | Description |
 |---------|:-----:|-------------|
 | [Actions](#Actions) | `"0"`, `"1"` etc. | The actions performed by the service
-| [Digital Inputs](#Digital-Inputs) | `"b"` | GPIOs that invoke specific actions
+| [Binary Inputs](#Binary-Inputs) | `"b"` | GPIOs that invoke specific actions
 | [Inching Time](Accessory-Configuration#Inching-Time) | `"i"` | Time period before returning service to off state
 | [State & Status Inputs](#State-and-Status-Inputs) | `"f[n]"` & `"g[n]"` | Inputs that manage service state
 | [ICMP Ping Inputs](#ICMP-Ping-Inputs) | `"q[n]"` & `"p[n]"` | Ping inputs that manage service state
@@ -44,12 +44,12 @@ The following configuration is available for switches:
 ```
 
 This is an example of a Sonoff Basic unit configured as a switch (`"t": 1`),
-using GPIO 12 as the digital output to control the power relay in the device.
+using GPIO 12 as the binary output to control the power relay in the device.
 The LED is defined as being connected to GPIO 13. A button is also defined
 for entering [Setup Mode](Setup-Mode) when the button on GPIO 0 is pressed for longer
 then 8 seconds.
 
-A digital input is configured as being connected to GPIO 0 and two button
+A binary input is configured as being connected to GPIO 0 and two button
 actions are defined; `"0" & "1"`. The first press of the button invokes action
 `"0"` and sets the GPIO `12` to a logic low (`0`). The second press of the button
 invokes action `"1"` and sets the output to a logic high (`1`).
@@ -73,8 +73,8 @@ default options but are included to make the example more readable:**
 | `"0"` | Off | The default action after boot unless the Initial State has been set
 | `"1"` | On |
 
-A switch has two actions. The [Digital Outputs](Accessory-Configuration#Digital-Outputs)
-`"r": [{}]` for each should be configured to attain the desired state.
+A switch has two actions. The [Binary Outputs](Accessory-Configuration#Binary-Outputs)
+`"r": [ ]` for each should be configured to attain the desired state.
 
 # Maximum Use Time
 
@@ -112,11 +112,11 @@ The list of Service Notifications `"m"` values supported are:
 See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
 section for details of how to configure these notifications.
 
-# Digital Inputs
+# Binary Inputs
 
-Digital Inputs `"b"` are supported by this service.
+Binary Inputs `"b"` are supported by this service.
 
-See [Digital Inputs](Accessory-Configuration#Digital-Inputs) for
+See [Binary Inputs](Accessory-Configuration#Binary-Inputs) for
 details on how to define this mandatory option.
 
 # State and Status Inputs
