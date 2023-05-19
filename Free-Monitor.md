@@ -76,7 +76,7 @@ Example of a Occupancy Sensor service with Free Monitor reading values from a HC
   "es": [{
     "t": 80,
     "n": 3,
-    "g": [ 5, 3, 4],
+    "g": [ 5, 3, 4 ],
     "j": 1,
     "ff": 0.01718213058,
     "y0": [{
