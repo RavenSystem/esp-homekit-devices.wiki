@@ -27,20 +27,20 @@ single press type is triggered. All Stateless Button functions will work too.
 {
   "c": {
     "io": [ [ [ 0 ], 6 ] ],
-    "b": [{ "g": 0, "t": 5 }]
+    "b": [ [ 0, 5 ] ]
   },
   "a": [{
     "t": 3,
-    "f0": [{ "g": 0, "t": 1 }],
-    "f1": [{ "g": 0, "t": 2 }],
-    "f2": [{ "g": 0, "t": 3 }]
+    "f0": [ [ 0, 1 ] ],
+    "f1": [ [ 0, 2 ] ],
+    "f2": [ [ 0, 3 ] ]
   }]
 }
 ```
 
 This is an example of a stateless button (`"t": 3`) connected to GPIO 0 with 3
-state inputs defined; single press (`"t": 1`), double press (`"t": 2`) & long press
-(`"t": 3`)
+state inputs defined; single press (`1`), double press (`2`) & long press
+(`3`)
 
 # Actions
 
