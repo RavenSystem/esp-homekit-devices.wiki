@@ -2,22 +2,22 @@ A HomeKit TV service.
 
 | Type | Service Type |
 |:----:|:------------|
-| 60 | TV Service
+| `60` | TV Service
 
 The following configuration is available for TVs:
 
 <!-- markdownlint-disable MD013 -->
 | Section | Key | Description |
 |---------|:-----:|-------------|
-| [Actions](#Actions) | "0", "1" etc. | The actions performed by the service
-| [Digital Inputs](#Digital-Inputs) | "b" | GPIOs that invoke specific actions
-| [State & Status Inputs](#State-and-Status-Inputs) | "f[n]" & "g[n]" | Inputs that manage service state
-| [ICMP Ping Inputs](#ICMP-Ping-Inputs) | "q[n]" & "p[n]" | Ping inputs that manage service state
-| [Service Notifications](#Service-Notifications) | "m" | Notifications to send to another service
-| [Initial Lock State](#Initial-Lock-State) | "ks" | Lock state at boot
-| [Initial State](#Initial-State) | "s" | State a switch service enters on boot
-| [Actions on Boot](Accessory-Configuration#Execution-of-Actions-on-Boot) | "xa" | Enable / Disable execution of service actions on boot
-| [TV Input Sources](#TV-Input-Sources) | "i" | Array of supported TV Inputs e.g. HDMI, DVB etc.
+| [Actions](#Actions) | `"0"`, `"1"`, etc. | The actions performed by the service
+| [Digital Inputs](#Digital-Inputs) | `"b"` | GPIOs that invoke specific actions
+| [State & Status Inputs](#State-and-Status-Inputs) | `"f[n]"` & `"g[n]"` | Inputs that manage service state
+| [ICMP Ping Inputs](#ICMP-Ping-Inputs) | `"q[n]"` & `"p[n]"` | Ping inputs that manage service state
+| [Service Notifications](#Service-Notifications) | `"m"` | Notifications to send to another service
+| [Initial Lock State](#Initial-Lock-State) | `"ks"` | Lock state at boot
+| [Initial State](#Initial-State) | `"s"` | State a switch service enters on boot
+| [Actions on Boot](Accessory-Configuration#Execution-of-Actions-on-Boot) | `"xa"` | Enable / Disable execution of service actions on boot
+| [TV Input Sources](#TV-Input-Sources) | `"i"` | Array of supported TV Inputs e.g. HDMI, DVB etc.
 | [Historical Data Characteristics](#Historical-Data-Characteristics) ||
 <!-- markdownlint-enable MD013 -->
 
@@ -98,21 +98,21 @@ the HAA TV Service provides.
 
 | Key | Action | Description |
 |:----:|:-------|:------------|
-| "0" | Power off | **Power off the TV (_default_)**
-| "1" | Power on | Power on the TV
-| "6" | Arrow up |
-| "7" | Arrow down |
-| "8" | Arrow left |
-| "9" | Arrow right |
-| "10" | Select / OK |
-| "11" | Back |
-| "13" | Play / Pause |
-| "17" | Info |
-| "20" | No mute |
-| "21" | Mute |
-| "22" | Volume up |
-| "23" | Volume down |
-| "30" | Show TV Settings |
+| `"0"` | Power off | **Power off the TV (_default_)**
+| `"1"` | Power on | Power on the TV
+| `"6"` | Arrow up |
+| `"7"` | Arrow down |
+| `"8"` | Arrow left |
+| `"9"` | Arrow right |
+| `"10"` | Select / OK |
+| `"11"` | Back |
+| `"13"` | Play / Pause |
+| `"17"` | Info |
+| `"20"` | No mute |
+| `"21"` | Mute |
+| `"22"` | Volume up |
+| `"23"` | Volume down |
+| `"30"` | Show TV Settings |
 
 # Service Notifications
 
@@ -120,10 +120,10 @@ The list of Service Notifications `"m"` values supported by a TV Service are:
 
 | Value | Notification |
 |:-----:|:------------|
-| 0 | **Turn OFF (_default_)**
-| 1 | Turn ON
-| -1 | Set status to ON
-| -2 | Set status to OFF
+| `0` | **Turn OFF (_default_)**
+| `1` | Turn ON
+| `-1` | Set status to ON
+| `-2` | Set status to OFF
 
 See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
 section for details of how to configure these notifications.
@@ -142,11 +142,11 @@ The supported list is:
 
 | Key | Action |
 |:------:|:-----|
-| "f0" | Perform action "0" (_Off_)
-| "f1" | Perform action "1" (_On_)
+| `"f0"` | Set service state and perform action "0" (_Off_)
+| `"f1"` | Set service state and perform action "1" (_On_)
 ||
-| "g0" | Set service state to _Off_
-| "g1" | Set service state to _On_
+| `"g0"` | Set service state to _Off_
+| `"g1"` | Set service state to _On_
 
 Refer to [State Inputs](Accessory-Configuration#Fixed-State-Inputs) for
 more detail and examples.
@@ -158,11 +158,11 @@ The supported list is:
 
 | Key | Action |
 |:------:|:-----|
-| "p0" | Perform action "0" (_Off_)
-| "p1" | Perform action "1" (_On_)
+| `"p0"` | Set service state and perform action "0" (_Off_)
+| `"p1"` | Set service state and perform action "1" (_On_)
 ||
-| "q0" | Set service state to _Off_
-| "q1" | Set service state to _On_
+| `"q0"` | Set service state to _Off_
+| `"q1"` | Set service state to _On_
 
 Refer to [ICMP Ping Inputs](Accessory-Configuration#ICMP-Ping-Inputs) for
 more detail.
@@ -173,10 +173,10 @@ The Initial Lock State about Service and Physical controls.
 
 | Key  | Value | Notification |
 | :---:|:-----:|:------------|
-| "ks" | 0 | All locked
-| | 1 | Service unlocked. Physical controls locked
-| | 2 | Service locked. Physical controls unlocked
-| | 3 | **All unlocked (_default_)**
+| `"ks"` | `0` | All locked
+| | `1` | Service unlocked. Physical controls locked
+| | `2` | Service locked. Physical controls unlocked
+| | `3` | **All unlocked (_default_)**
 
 # Initial State
 
@@ -189,5 +189,5 @@ The initial state that a switch enters on boot can be set using the `"s"` option
 
 | Characteristic | Description |
 |:------:|:-----|
-| 0 | On / Off
+| `0` | On / Off
 | ... TO-DO
