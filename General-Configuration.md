@@ -147,14 +147,14 @@ to be entered e.g.
   "c": {
     "io": [ [ [ 13 ], 2 ], [ [ 0 ], 6 ] ],
     "l": 13,
-    "b": [{ "g": 0, "t": 5 }]
+    "b": [ [ 0, 5 ] ]
   }
 }
 ```
 
 In this example the binary input `"b"` key contains a single definition of a
-button connected to GPIO 0 (`"g": 0`) and configured with a press type of
-`Hold for 8 seconds` (`"t": 5`).
+button connected to GPIO 0 and configured with a press type 5, of
+`Hold for 8 seconds`.
 
 See here for more examples of different [press types](Accessory-Configuration#Press-Type).
 
@@ -205,7 +205,7 @@ list etc. then put it in this option.
   "c": {
     "io": [ [ [ 13 ], 2 ], [ [ 0 ], 6 ] ],
     "l": 13,
-    "b": [{ "g": 0, "t": 5 }],
+    "b": [ [ 0, 5 ] ],
     "n": "sonoff-laptop"
   }
 }
@@ -352,16 +352,16 @@ use `00000010` in decimal: `2`.
 
 MCP23017 with digital input and output actions:
 
-Use `"g":` with MCP23017 index and GPIO number. For example: GPIO 4 of channel B of first declared MCP23017 will be `"g" : 112`.
+Use `"r":[ pin, value ]` with MCP23017 index and GPIO number. For example: GPIO 4 of channel B of first declared MCP23017 will be `112`.
 
-To call a GPIO from a MCP23017 interface, you must use normal `"g":` key of `"r":` array. 
-ESP8266 GPIOs are from 0 to 16, but MCP23017 GPIOs are used in this format: `"g":XYY`
+To call a GPIO from a MCP23017 interface, you must use normal `"r":[ pin, value ]` array. 
+ESP8266 GPIOs are from 0 to 16, but MCP23017 GPIOs are used in this format: `XYY`
   - X: is the index of MCP interface in MEPLHAA script.
   - YY: is the number of GPIO, from 00 to 15. Channel A GPIOs are from 00 to 07; and channel B, from 08 to 15.
 
 For example, to set to HIGH GPIO 4 of third declared MCP interface:
 ```json
-"r" : [ { "g" : 304, "v" : 1 } ]
+"r" : [ [ 304 , 1 ] ]
 ```
 
 ## GPIOs Configuration Array
@@ -462,7 +462,7 @@ not be able to enter setup mode without rebooting the device.
   "c": {
     "io": [ [ [ 13 ], 2 ], [ [ 0 ], 6 ] ],
     "l": 13,
-    "b": [{ "g": 0, "t": 5 }],
+    "b": [ [ 0, 5 ] ],
     "m": 10
   }
 }
@@ -729,7 +729,7 @@ but can not get status from your attached accessory.
   "c":{
     "io": [ [ [ 13 ], 2 ], [ [ 0 ], 6 ] ],
     "l": 13,
-    "b": [{"g":0,"t":5}],
+    "b": [ [ 0, 5 ] ],
     "r": [
       { "n":0, "s":9600, "p":0, "b":0 }
     ]
@@ -886,16 +886,16 @@ device has WiFi connectivity and turn it off when connectivity is lost.
   "c": {
     "io": [ [ [ 13, 12, 14 ], 2 ], [ [ 0 ], 6 ] ],
     "l": 13,
-    "2": {  "r": [{ "g": 14, "v": 1 }] },
-    "3": {  "r": [{ "g": 14, "v": 1 }] },
-    "4": {  "r": [{ "g": 14, "v": 0 }] },
-    "5": {  "r": [{ "g": 14, "v": 0 }] }
+    "2": {  "r": [ [ 14, 1 ] ] },
+    "3": {  "r": [ [ 14, 1 ] ] },
+    "4": {  "r": [ [ 14, 0 ] ] },
+    "5": {  "r": [ [ 14, 0 ] ] }
   },
   "a": [{
     "t": 1,
-    "0": { "r": [{ "g": 12, "v": 0 }] },
-    "1": { "r": [{ "g": 12, "v": 1 }] },
-    "b": [{ "g": 0, "t": 1 }]
+    "0": { "r": [ [ 12, 0 ] ] },
+    "1": { "r": [ [ 12, 1 ] ] },
+    "b": [ [ 0, 1 ] ]
   }]
 }
 ```
