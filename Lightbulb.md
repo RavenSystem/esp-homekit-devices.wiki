@@ -21,8 +21,8 @@ The following configuration is available for lightbulbs:
 | Section | Key | Description |
 |---------|:-----:|-------------|
 | [Type](#Type) | `"ty"` | Type of lightbulb
-| [Actions](#Actions) | `"0"`, `"1"` etc. | The actions performed by the service
-| [Digital Inputs](#Digital-Inputs) | `"b"` | GPIOs that invoke specific actions
+| [Actions](#Actions) | `"0"`, `"1"`, etc. | The actions performed by the service
+| [Binary Inputs](#Binary-Inputs) | `"b"` | GPIOs that invoke specific actions
 | [State & Status Inputs](#State-and-Status-Inputs) | `"f[n]"` & `"g[n]"` | Inputs that manage service state
 | [Service Notifications](#Service-Notifications) | `"m"` | Notifications sent by other services
 | [Wildcard Actions](#Wildcard-Actions) | `"y[n]"` | Perform an action when a service reaches a target value
@@ -112,8 +112,8 @@ It defines type of lightbulb based on hardware to use.
 | `"0"` | Off | The default action after boot unless the Initial State has been set
 | `"1"` | On |
 
-A lightbulb has two actions. The [Digital Outputs](Accessory-Configuration#Digital-Outputs)
-`"r": [{}]` for each should be configured to attain the desired state.
+A lightbulb has two actions. The [Binary Outputs](Accessory-Configuration#Binary-Outputs)
+`"r": [ ]` for each should be configured to attain the desired state.
 
 # RGBW GPIO Channels
 
@@ -394,11 +394,11 @@ another service using the `"m"` option within the action object.
 See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
 section for details of how to configure these notifications.
 
-# Digital Inputs
+# Binary Inputs
 
-Digital Inputs `"b"` are supported by this service.
+Binary Inputs `"b"` are supported by this service.
 
-See [Digital Inputs](Accessory-Configuration#Digital-Inputs) for
+See [Binary Inputs](Accessory-Configuration#Binary-Inputs) for
 details on how to define this mandatory option.
 
 # State and Status Inputs
