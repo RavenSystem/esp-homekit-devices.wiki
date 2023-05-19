@@ -67,8 +67,8 @@ fan control GPIO lines to adjust its speed.
 | `"1"` | On |
 <!-- markdownlint-enable MD013 -->
 
-A fan has two actions. The [Digital Outputs](Accessory-Configuration#Digital-Outputs)
-`"r": [{}]` for each should be configured to attain the desired state.
+A fan has two actions. The [Binary Outputs](Accessory-Configuration#Binary-Outputs)
+`"r": [ ]` for each should be configured to attain the desired state.
 
 # Speed Step
 
@@ -106,11 +106,11 @@ The list of Service Notifications `"m"` values supported are:
 See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
 section for details of how to configure these notifications.
 
-# Digital Inputs
+# Binary Inputs
 
-Digital Inputs `"b"` are supported by this service.
+Binary Inputs `"b"` are supported by this service.
 
-See [Digital Inputs](Accessory-Configuration#Digital-Inputs) for
+See [Binary Inputs](Accessory-Configuration#Binary-Inputs) for
 details on how to define this mandatory option.
 
 # State and Status Inputs
