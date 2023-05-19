@@ -20,7 +20,7 @@ The following configuration is available for garage doors:
 | Section | Key | Description |
 |---------|:-----:|-------------|
 | [Actions](#Actions) | `"0"`, `"1"`, etc. | The actions performed by the service
-| [Digital Inputs](#Digital-Inputs) | `"b"` | GPIOs that invoke specific actions
+| [Binary Inputs](#Binary-Inputs) | `"b"` | GPIOs that invoke specific actions
 | [Inching Time](Accessory-Configuration#Inching-Time) | `"i"` | Time period before returning service to close state
 | [State & Status Inputs](#State-and-Status-Inputs) | `"f[n]"` | Inputs that manage service state
 | [Service Notifications](#Service-Notifications) | `"m"` | Notifications sent from another service
@@ -92,8 +92,8 @@ A garage door has a number of actions as documented below:
 | `"12"` | Close a stopped door | Handle request to close a middle open stopped door
 | `"13"` | Open a stopped door | Handle request to open a middle open stopped door
 
-The [Digital Outputs](Accessory-Configuration#Digital-Outputs)
-`"r": [{}]` for each should be configured to attain the desired state.
+The [Binary Outputs](Accessory-Configuration#Binary-Outputs)
+`"r": [ ]` for each should be configured to attain the desired state.
 
 # Door Opening Time
 
@@ -176,11 +176,11 @@ The list of notifications `"m"` supported by a garage door are as follows:
 See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
 section for details of how to configure these notifications.
 
-# Digital Inputs
+# Binary Inputs
 
-Digital Inputs `"b"` are supported by this service.
+Binary Inputs `"b"` are supported by this service.
 
-See [Digital Inputs](Accessory-Configuration#Digital-Inputs) for
+See [Binary Inputs](Accessory-Configuration#Binary-Inputs) for
 details on how to define this mandatory option.
 
 # State and Status Inputs
