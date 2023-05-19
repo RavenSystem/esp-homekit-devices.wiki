@@ -20,7 +20,7 @@ The following configuration is available for sensors:
 | Section | Key | Description |
 |---------|:-----:|-------------|
 | [Actions](#Actions) | `"0"`, `"1"`, etc. | The actions performed by the service
-| [Digital Inputs](#Digital-Inputs) | `"b"` | GPIOs that invoke specific actions
+| [Binary Inputs](#Binary-Inputs) | `"b"` | GPIOs that invoke specific actions
 | [Inching Time](Accessory-Configuration#Inching-Time) | `"i"` | Time period before returning service to previous state
 | [State & Status Inputs](#State-and-Status-Inputs) | `"f[n]"` & `"g[n]"` | Inputs that manage service state
 | [Service Notifications](#Service-Notifications) | `"m"` | Notifications to send to another service
@@ -56,11 +56,11 @@ action `"0"` will be performed because of the inching time option (`"i": 10`)
 default options but are included to make the example more readable:**
 `"t": 1` & `"v": 0`
 
-# Digital Inputs
+# Binary Inputs
 
-Digital Inputs `"b"` are supported by this service.
+Binary Inputs `"b"` are supported by this service.
 
-See [Digital Inputs](Accessory-Configuration#Digital-Inputs) for
+See [Binary Inputs](Accessory-Configuration#Binary-Inputs) for
 details on how to define this mandatory option.
 
 # Actions
