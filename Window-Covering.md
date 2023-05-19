@@ -76,7 +76,7 @@ A window covering has a number of actions as documented below:
 | `"7"` | Obstruction removed |
 | `"8"` | Obstruction detected |
 
-The [Binary Outputs](Accessory-Configuration#Binary-Outputs) `"r": [ [ ], [ ], ... ]` for each should be configured to attain the desired state.
+The [Binary Outputs](Accessory-Configuration#Binary-Outputs) `"r": [ ]` for each should be configured to attain the desired state.
 
 # Covering Type
 
