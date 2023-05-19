@@ -2,7 +2,7 @@ A HomeKit Window Covering service.
 
 | Type | Service Type |
 |:----:|:------------|
-| 45 | Window Covering
+| `45` | Window Covering
 
 Window Covering was introduced in firmware version `0.9.0`
 <!-- FIXME: Remove this line after July 2020 -->
@@ -12,19 +12,19 @@ The following configuration is available for window coverings:
 <!-- markdownlint-disable MD013 -->
 | Section | Key | Description |
 |---------|:-----:|-------------|
-| [Actions](#Actions) | "0", "1" etc. | The actions performed by the service
-| [Digital Inputs](#Digital-Inputs) | "b" | GPIOs that invoke specific actions
-| [Service Notifications](#Service-Notifications) | "m" | Notifications received from another service
-| [Initial Lock State](#Initial-Lock-State) | "ks" | Lock state at boot
-| [State & Status Inputs](#State-and-Status-Inputs) | "f[n]" | Inputs that manage service state
-| [Actions on Boot](#Execution-of-Actions-on-Boot) | "xa" | Enable / Disable execution of service actions on boot
-| [Wildcard Actions](#Wildcard-Actions) | "y[n]" | Perform an action when a service reaches a target value
-| [Covering Type](#Covering-Type) | "w" | Type of covering
-| [Opening Time](#Opening-Time) | "o" | Time for service to completely open
-| [Closing Time](#Closing-Time) | "c" | Time for service to completely close
-| [Correction Value](#Correction-Value) | "f" | Non-linear correction value for
-| [Margin](#Margin) | "m" | Percentage margin to sync cover when fully open / close
-| [Virtual Stop](#Virtual-Stop) | "vs" | Simulates stop function from Home App
+| [Actions](#Actions) | `"0"`, `"1"`, etc. | The actions performed by the service
+| [Digital Inputs](#Digital-Inputs) | `"b"` | GPIOs that invoke specific actions
+| [Service Notifications](#Service-Notifications) | `"m"` | Notifications received from another service
+| [Initial Lock State](#Initial-Lock-State) | `"ks"` | Lock state at boot
+| [State & Status Inputs](#State-and-Status-Inputs) | `"f[n]"` | Inputs that manage service state
+| [Actions on Boot](#Execution-of-Actions-on-Boot) | `"xa"` | Enable / Disable execution of service actions on boot
+| [Wildcard Actions](#Wildcard-Actions) | `"y[n]"` | Perform an action when a service reaches a target value
+| [Covering Type](#Covering-Type) | `"w"` | Type of covering
+| [Opening Time](#Opening-Time) | `"o"` | Time for service to completely open
+| [Closing Time](#Closing-Time) | `"c"` | Time for service to completely close
+| [Correction Value](#Correction-Value) | `"f"` | Non-linear correction value for
+| [Margin](#Margin) | `"m"` | Percentage margin to sync cover when fully open / close
+| [Virtual Stop](#Virtual-Stop) | `"vs"` | Simulates stop function from Home App
 | [Data History Characteristics](#Data-History-Characteristics) ||
 <!-- markdownlint-enable MD013 -->
 
@@ -35,28 +35,27 @@ The following configuration is available for window coverings:
 {
   "c": {
     "io": [ [[14,15,0],2], [[2],6], [[5,13],6,0,1] ],
-    "l": 0, "b": [{ "g": 2, "t": 5 }]
+    "l": 0, "b": [ [2,5] ]
   },
   "a": [{
     "t": 45,
     "o": 18,
     "c": 14,
     "f": 70,
-    "0": { "r": [{ "g": 15, "v": 1 }, { "g": 4 }] },
-    "1": { "r": [{ "g": 15 }, { "g": 4, "v": 1 }] },
-    "2": { "r": [{ "g": 15 }, { "g": 4 }] },
-    "3": { "r": [{ "g": 15, "i": 0.2 }, { "g": 4 }] },
-    "4": { "r": [{ "g": 15 }, { "g": 4, "i": 0.2 }] },
-    "f0": [{ "g": 5, "t":0 }],
-    "f1": [{ "g": 13, "t":0 }],
-    "f2": [{ "g": 5 }, { "g": 13 }]
+    "0": { "r": [ [15,1], [4] ] },
+    "1": { "r": [ [15], [4,1] ] },
+    "2": { "r": [ [15], [4] ] },
+    "3": { "r": [ [15,0,0.2], [4] ] },
+    "4": { "r": [ [15], [4,0,0.2] ] },
+    "f0": [ [5,0] ],
+    "f1": [ [13,0] ],
+    "f2": [ [5], [13] ]
   }]
 }
 ```
 <!-- markdownlint-enable MD013 -->
 The above example defines a Shelly 2.5 Window Covering driver with
-external switches and a status LED `"c": { "l": 0, "b": [{ "g": 2, "p": 0,
-"t": 5 }], "0": { "r": [{ "g": 16 }] } }`.
+external switches and a status LED `"c": { "l": 0, "b": [ [2,5] ] }`.
 The opening time is defined as 18 seconds `"o": 18`.
 The closing time is defined as 14 seconds `"c": 14`.
 A non-linear correction of 70% has also been set `"f": 70`.
@@ -67,18 +66,18 @@ A window covering has a number of actions as documented below:
 
 | Key | Action | Description |
 |:------:|:------|:------------|
-| "0" | Close, from stop | Close the window covering from the stopped state
-| "1" | Open, from stop | Open the window covering from the stopped state
-| "2" | Stop | Stop the window covering opening or closing
-| "3" | Close, from opening | Action a close while window covering is opening
-| "4" | Open, from closing | Action an open while window covering is closing
-| "5" | Stop, from closing | Stop the window covering while it is closing
-| "6" | Stop, from opening | Stop the window covering while it is opening
-| "7" | Obstruction removed |
-| "8" | Obstruction detected |
+| `"0"` | Close, from stop | Close the window covering from the stopped state
+| `"1"` | Open, from stop | Open the window covering from the stopped state
+| `"2"` | Stop | Stop the window covering opening or closing
+| `"3"` | Close, from opening | Action a close while window covering is opening
+| `"4"` | Open, from closing | Action an open while window covering is closing
+| `"5"` | Stop, from closing | Stop the window covering while it is closing
+| `"6"` | Stop, from opening | Stop the window covering while it is opening
+| `"7"` | Obstruction removed |
+| `"8"` | Obstruction detected |
 
 The [Digital Outputs](Accessory-Configuration#Digital-Outputs)
-`"r": [{}]` for each should be configured to attain the desired state.
+`"r": [ [ ], [ ], ... ]` for each should be configured to attain the desired state.
 
 # Covering Type
 
@@ -87,9 +86,9 @@ service object.
 
 | Key | Value | Description |
 |:----:|:-----:|:------------|
-| "w" | 0 | **Window covering (_default_)** e.g. a roller blind
-| | 1 | Window e.g. a motorized window
-| | 2 | Door e.g. a motorized door
+| `"w"` | `0` | **Window covering (_default_)** e.g. a roller blind
+| | `1` | Window e.g. a motorized window
+| | `2` | Door e.g. a motorized door
 
 This option specifies the type of covering. Refer to the HomeKit specifications to
 see details on the differences between these device types.
@@ -101,7 +100,7 @@ service object.
 
 | Key | Value | Description |
 |:----:|:-----:|:------------|
-| "o" | 15 | **Service opening time (_default_)**
+| `"o"` | `15` | **Service opening time (_default_)**
 |  | float | Value specifying number of seconds
 
 This option specifies the time the service takes to open completely.
@@ -114,7 +113,7 @@ service object.
 
 | Key | Value | Description |
 |:----:|:-----:|:------------|
-| "c" | 15 | **Service closing time (_default_)**
+| `"c"` | `15` | **Service closing time (_default_)**
 |  | float | Value specifying number of seconds
 
 This option specifies the time the service takes to close completely.
@@ -127,8 +126,8 @@ service object.
 
 | Key | Value | Description |
 |:----:|:-----:|:------------|
-| "f" | 0 | **Non-linear correction value (_default)**
-|  | 0 - 100 | Percentage value
+| `"f"` | `0` | **Non-linear correction value (_default)**
+|  | `0` to `100` | Percentage value
 
 Some window coverings may require a correction factor to determine their real
 position with respect to open or closing state. This may be due to the it being
@@ -152,8 +151,8 @@ service object.
 
 | Key | Value | Description |
 |:----:|:-----:|:------------|
-| "m" | 15 | **Percentage margin (_default_)**
-|  | 0 - 100 | Integer value specifying percentage
+| `"m"` | `15` | **Percentage margin (_default_)**
+|  | `0` to `100` | Integer value specifying percentage
 
 This option specifies the additional working time when a cover is set to fully open
 or fully closed to recalibrate its position. For example, if opening working time is 18 seconds, and
@@ -168,8 +167,8 @@ again from Apple Home App, instead changing movement direction.
 
 | Key | Value | Description |
 |:----:|:-----:|:------------|
-| "vs" | 0 | **Virtual Stop disabled (_default_)**
-|  | 1 | Virtual Stop enabled
+| `"vs"` | `0` | **Virtual Stop disabled (_default_)**
+|  | `1` | Virtual Stop enabled
 
 # Service Notifications
 
@@ -177,11 +176,11 @@ The list of notifications `"m"` supported by a window covering are as follows:
 
 | Value | Notification |
 |:-----:|:------------|
-| -2 | Obstruction removed
-| -1 | Obstruction detected
-| 0 - 100 | Set window covering to specified open percentage
-| 101 | It will stop the window covering opening or closing
-| 200 - 300 | Set window covering state only to specified open percentage - 200
+| `-2` | Obstruction removed
+| `-1` | Obstruction detected
+| `0` to `100` | Set window covering to specified open percentage
+| `101` | It will stop the window covering opening or closing
+| `200` to `300` | Set window covering state only to specified open percentage - 200
 
 See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
 section for details of how to configure these notifications.
@@ -200,13 +199,13 @@ The supported list is:
 
 | Key | Required State |
 |:------:|:-----|
-| "f0" | Close window covering
-| "f1" | Open window covering
-| "f2" | Stop window covering opening or closing
-| "f3" | Toggle between closing and stop
-| "f4" | Toggle between opening and stop
-| "f5" | Indicates that there is no obstruction
-| "f6" | Indicates that there is an obstruction
+| `"f0"` | Close window covering
+| `"f1"` | Open window covering
+| `"f2"` | Stop window covering opening or closing
+| `"f3"` | Toggle between closing and stop
+| `"f4"` | Toggle between opening and stop
+| `"f5"` | Indicates that there is no obstruction
+| `"f6"` | Indicates that there is an obstruction
 
 Refer to [State Inputs](Accessory-Configuration#State-Inputs) for
 more detail and examples.
@@ -217,10 +216,10 @@ The Initial Lock State about Service and Physical controls.
 
 | Key  | Value | Notification |
 | :---:|:-----:|:------------|
-| "ks" | 0 | All locked
-| | 1 | Service unlocked. Physical controls locked
-| | 2 | Service locked. Physical controls unlocked
-| | 3 | **All unlocked (_default_)**
+| `"ks"` | `0` | All locked
+| | `1` | Service unlocked. Physical controls locked
+| | `2` | Service locked. Physical controls unlocked
+| | `3` | **All unlocked (_default_)**
 
 # Execution of Actions on Boot
 
@@ -236,7 +235,7 @@ The supported list is:
 
 | Key | Action |
 |:------:|:-----|
-| "y0" | Trigger action when service reaches a specific position
+| `"y0"` | Trigger action when service reaches a specific position
 
 The position of the window covering is expressed as a percentage
 e.g. `{"y0":[{"v": 20, "0"{...}}]}`
@@ -248,8 +247,7 @@ more detail.
 
 | Characteristic | Description |
 |:------:|:-----|
-| 0 | Current position
-| 1 | Target position
-| 2 | Position state
-| 3 | Obstruction detected
-
+| `0` | Current position
+| `1` | Target position
+| `2` | Position state
+| `3` | Obstruction detected
