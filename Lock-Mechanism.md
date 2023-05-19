@@ -11,6 +11,7 @@ The following configuration is available for lock mechanisms:
 |---------|:-----:|-------------|
 | [Actions](#Actions) | `"0"`, `"1"`, etc. | The actions performed by the service
 | [Inching Time](Accessory-Configuration#Inching-Time) | `"i"` | Time period before returning first mechanism to previous state
+| [Binary Inputs](#Binary-Inputs) | `"b"` | GPIOs that invoke specific actions
 | [State & Status Inputs](#State-and-Status-Inputs) | `"f[n]"` & `"g[n]"` | Inputs that manage service state
 | [ICMP Ping Inputs](#ICMP-Ping-Inputs) | `"q[n]"` & `"p[n]"` | Ping inputs that manage service state
 | [Service Notifications](#Service-Notifications) | `"m"` | Notifications sent by other services
@@ -74,6 +75,13 @@ another service using the `"m"` option within the action object.
 
 See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
 section for details of how to configure these notifications.
+
+# Binary Inputs
+
+Binary Inputs `"b"` are supported by this service.
+
+See [Binary Inputs](Accessory-Configuration#Binary-Inputs) for
+details on how to define this mandatory option.
 
 # State and Status Inputs
 
