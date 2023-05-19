@@ -202,9 +202,9 @@ attached to different services or functions.
 ```
 
 In this example we have created a toggle switch by declaring two binary input
-types with the same GPIO `"g": 14` one of press type `1` and one of press type `0`.
-When you press the button _down_ type `"t": 0` is triggered and on button _up_
-type `"t": 1` is triggered (**_the default type_**)
+types with the same GPIO `14` one of press type `1` and one of press type `0`.
+When you press the button _down_ type `0` is triggered and on button _up_
+type `1` is triggered (**_the default type_**)
 
 
 # ICMP Ping Inputs
@@ -326,8 +326,8 @@ down the ping no longer gets a response and the switch can turn off the power.
   "c":{ "io": [ [ [ 12, 13 ], 2 ] ], "l":13 },
   "a":[{
     "t": 1,
-    "0": { "r": [{ "g": 12 }] },
-    "1": { "r": [{ "g": 12, "v": 1 }] },
+    "0": { "r": [ [ 12 ] ] },
+    "1": { "r": [ [ 12, 1 ] ] },
     "p0": [{ "h":"iMac-de-Jose","r":0 }],
     "p1": [{ "h":"iMac-de-Jose" }]
   }]
@@ -345,12 +345,12 @@ external action (`"i":1`).
 
 ``` json
 {
-  "c":{ "io": [ [ [ 12, 13 ], 2 ], [ [ 0 ], 6 ] ], "l":13, "b":[{ "g":0,"t":5 }] },
+  "c":{ "io": [ [ [ 12, 13 ], 2 ], [ [ 0 ], 6 ] ], "l":13, "b":[ [ 0, 5 ] ] },
   "a":[{
     "t": 2,
-    "0": { "r": [{ "g":12 }] },
-    "1": { "r": [{ "g":12, "v":1 } ]},
-    "b": [{ "g": 0 }],
+    "0": { "r": [ [ 12 ] ] },
+    "1": { "r": [ [ 12, 1 ] ]},
+    "b": [ [ 0 ] ],
     "p0": [{ "h":"my-tv", "i":1 }],
     "p1": [{ "h":"my-tv", "i":1, "r":0 }]
   }]
@@ -367,7 +367,7 @@ the HomeKit application.
 
 ``` json
 {
-  "c":{ "io": [ [ [ 13 ], 2 ], [ [ 0 ], 6 ] ], "l":13, "b":[{ "g":0,"t":5 }] },
+  "c":{ "io": [ [ [ 13 ], 2 ], [ [ 0 ], 6 ] ], "l":13, "b":[ [ 0, 5 ] ] },
   "a":[{
     "t": 2,
     "q0": [{ "h":"my-tv" }],
@@ -526,10 +526,10 @@ between readings then only the 35ºC action will be performed.
     "y0": [{
       "v": 35,
       "r": 1,
-      "0": { "r": [{ "g": 12, "v": 1 }] }
+      "0": { "r": [ [ 12, 1 ] ] }
     }, {
       "v": 20,
-      "0": { "r": [{ "g": 12, "v": 0 }] }
+      "0": { "r": [ [ 12 ] ] }
     }]
   }]
 }
@@ -564,10 +564,10 @@ Check the device page for details of the specific states.
   "c": { "io": [ [ [ 12, 13 ], 2 ], [ [ 0, 14 ], 6 ] ], "l": 13 },
   "a": [{
     "t": 4,
-    "0": { "r": [{ "g": 12, "v": 0 }] },
-    "1": { "r": [{ "g": 12, "v": 1 }] },
-    "f0": [{ "g": 14, "t": 1 }],
-    "f1": [{ "g": 0, "t": 1 }]
+    "0": { "r": [ [ 12 ] ] },
+    "1": { "r": [ [ 12, 1 ] ] },
+    "f0": [ [ 14 ] ],
+    "f1": [ [ 0 ] ]
   }]
 }
 ```
@@ -586,12 +586,12 @@ When the button connected to GPIO 0 is pressed the mechanism will lock.
   "a": [{
     "t": 40,
     "d":18,
-    "0": { "r": [{ "g": 12, "v": 1, "i": 0.5}]},
-    "1": { "a": 0},
-    "2": { "r": [{ "g": 12, "i": 1.5},{ "g": 12, "v": 1, "i": 0.5},{ "g": 12, "v": 1, "i": 2 }]},
+    "0": { "r": [ [ 12, 1, 0.5 ] ] },
+    "1": { "a": 0 },
+    "2": { "r": [ [ 12, 0, 1.5 ], [ 12, 1, 0.5 ], [ 12, 1, 2 ] ] },
     "3": { "a": 2 },
-    "f3": [{ "g": 14, "t": 1 }],
-    "f4": [{ "g": 14, "t": 0 }]
+    "f3": [ [ 14 ] ],
+    "f4": [ [ 14, 0 ] ]
   }]
 }
 ```
@@ -640,10 +640,10 @@ Check the device page for details of the specific states.
   "c": { "io": [ [ [ 12, 13 ], 2 ], [ [ 14 ], 6 ] ], "l": 13 },
   "a": [{
     "t": 4,
-    "0": { "r": [{ "g": 12, "v": 0 }] },
-    "1": { "r": [{ "g": 12, "v": 1 }] },
-    "g0": [{ "g": 14, "t": 1 }],
-    "g1": [{ "g": 14, "t": 0 }]
+    "0": { "r": [ [ 12 ] ] },
+    "1": { "r": [ [ 12, 1 ] ] },
+    "g0": [ [ 14 ] ],
+    "g1": [ [ 14, 0 ] ]
   }]
 }
 ```
@@ -725,9 +725,9 @@ from the config to save device memory.
   "a": [
     {
       "t": 1,
-      "0": { "r": [{ "g": 12, "v": 0 }] },
-      "1": { "r": [{ "g": 12, "v": 1 }], "m": [[ 3, 1 ]] },
-      "b": [{ "g": 0, "t": 1 }]
+      "0": { "r": [ [ 12 ] ] },
+      "1": { "r": [ [ 12, 1 ] ], "m": [ [ 3, 1 ] ] },
+      "b": [ [ 0 ] ]
     },
     { "t": 1 },
     { "t": 2 }
@@ -751,10 +751,10 @@ have not been shown**
   "c": { "io": [ [ [ 12 ], 2 ], [ [ 0 ], 6 ] ] },
   "a": [{
     "t": 21,
-    "0": { "r": [{ "g": 12, "v": 0 }] },
-    "1": { "r": [{ "g": 12, "v": 1 }] },
+    "0": { "r": [ [ 12 ] ] },
+    "1": { "r": [ [ 12, 1 ] ] },
     "2": { "a": 0 },
-    "b": [{ "g": 0 }]
+    "b": [ [ 0 ] ]
   }]
 }
 ```
@@ -769,15 +769,15 @@ Using the `"a"` shortcut to copy an action reduces the size of the MEPLHAA scrip
   "c": { "io": [ [ [ 12 ], 2 ], [ [ 0 ], 6 ] ] },
   "a": [{
     "t": 21,
-    "0": { "r": [{ "g": 12, "v": 0 }] },
-    "1": { "r": [{ "g": 12, "v": 1 }], "s": [{ "a": 1}] },
-    "b": [{ "g": 0 }]
+    "0": { "r": [ [ 12 ] ] },
+    "1": { "r": [ [ 12, 1 ] ], "s": [ 1 ] },
+    "b": [ [ 0 ] ]
   }]
 }
 ```
 
 In this example the second action `"1"` sets GPIO 12 high and performs a system
-action `"s"` to enter the device setup mode (`"a": 1`).
+action `"s"` to enter the device setup mode (`1`).
 
 ## Service Actions
 
@@ -793,7 +793,7 @@ Exceptions are service types such as a temperature sensor or a humidity sensor.
 
 Service actions have other actions embedded within them to effect the action
 state they represent e.g. a switch On service action `"1"` may set a GPIO
-to cause the _on_ condition to occur e.g. `"1": { "r": [{ "g": 12, "v": 0 }] }`
+to cause the _on_ condition to occur e.g. `"1": { "r": [ [ 12, 0 ] ] }`
 
 See above examples of service actions.
 
@@ -843,7 +843,7 @@ These outputs have a number of different configuration options defined below.
 |:----:|:-----:|:---
 | `gpio` | integer | GPIO used as the binary output
 
-This option is mandatory for each action defined. The `"g"` specifies a GPIO
+This option is mandatory for each action defined. The `gpio` specifies a GPIO
 to use as the binary output for the action performed e.g. `[ 12 ]` specifies
 GPIO `12` to be used as the binary output.
 
@@ -956,13 +956,13 @@ automations will work.
   "c": { "io": [ [ [ 12 ], 2 ], [ [ 0 ], 6 ] ] },
   "a": [{
     "t": 2,
-    "0": { "r": [{ "g": 12, "v": 0 }] },
-    "1": { "r": [{ "g": 12, "v": 1 }] },
-    "b": [{ "g": 0 }]
+    "0": { "r": [ [ 12 ] ] },
+    "1": { "r": [ [ 12, 1 ] ] },
+    "b": [ [ 0 ] ]
   },{
     "s":1,
-    "0":{"m":[[ 1, -10000 ]]},
-    "1":{"m":[[ 1, -10001 ]]}
+    "0":{"m":[ [ 1, -10000 ] ] },
+    "1":{"m":[ [ 1, -10001 ] ] }
   }]
 }
 ```
@@ -1111,7 +1111,7 @@ the GET method: `http://192.168.2.15/cm?cmnd=Power%20ON`
     "t": 1,
     "0": { "h": [{ "h": "192.168.2.15", "u": "cm?cmnd=Power%20OFF"}]},
     "1": { "h": [{ "h": "192.168.2.15", "u": "cm?cmnd=Power%20ON"}]},
-    "b": [{ "g": 0 }]
+    "b": [ [ 0 ] ]
   }]
 }
 ```
@@ -1316,7 +1316,7 @@ are contained in the same `"u"` array.
 
 ``` json
 {
-  "c":{"io":[[[13],2],[[0],6]],"l":13,"b":[{"g":0,"t":5}],"r":[{"n":0, "s":9600, "p":0, "b":0}]},
+  "c":{"io":[[[13],2],[[0],6]],"l":13,"b":[[0,5]],"r":[{"n":0, "s":9600, "p":0, "b":0}]},
   "a": [{
     "t": 1,
     "0": { "u":[{"n":0, "v": "48656c6c6f20576f726c64" }]},
