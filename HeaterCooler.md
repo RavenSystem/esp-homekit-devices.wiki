@@ -11,7 +11,7 @@ The following configuration is available:
 | Section | Key | Description |
 |---------|:-----:|-------------|
 | [Actions](#Actions) | `"0"`, `"1"`, etc. | The actions performed by the service
-| [Digital Inputs](#Digital-Inputs) | `"b"` | GPIOs that invoke specific actions
+| [Binary Inputs](#Binary-Inputs) | `"b"` | GPIOs that invoke specific actions
 | [State & Status Inputs](#State-and-Status-Inputs) | `"f[n]"` & `"g[n]"` | Inputs that manage service state
 | [Service Notifications](#Service-Notifications) | `"m"` | Notifications sent by other services
 | [ICMP Ping Inputs](#ICMP-Ping-Inputs) | `"q[n]"` & `"p[n]"` | Ping inputs that manage service state
@@ -87,8 +87,8 @@ The initial state has been set to "last state before restart" (`"s":5`).
 | "13" | Open gate | Open gate when it is managed by a [HAA iAirZoning](HAA-iAirZoning) service
 | "14" | HeaterCooler ON | Execs only when prior state was total OFF
 
-Multiple actions are supported by a HeaterCooler. The [Digital Outputs](Accessory-Configuration#Digital-Outputs)
-`"r": [{}]` for each should be configured to attain the desired state.
+Multiple actions are supported by a HeaterCooler. The [Binary Outputs](Accessory-Configuration#Binary-Outputs)
+`"r": [ ]` for each should be configured to attain the desired state.
 
 # Sensor GPIO
 
@@ -300,11 +300,11 @@ The list of notifications `"m"` supported by this service are as follows:
 See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
 section for details of how to configure these notifications.
 
-# Digital Inputs
+# Binary Inputs
 
-Digital Inputs `"b"` are supported by this service.
+Binary Inputs `"b"` are supported by this service.
 
-See [Digital Inputs](Accessory-Configuration#Digital-Inputs) for
+See [Binary Inputs](Accessory-Configuration#Binary-Inputs) for
 details on how to define this mandatory option.
 
 # State and Status Inputs
