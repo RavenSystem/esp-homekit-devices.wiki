@@ -13,7 +13,7 @@ The following configuration is available for window coverings:
 | Section | Key | Description |
 |---------|:-----:|-------------|
 | [Actions](#Actions) | `"0"`, `"1"`, etc. | The actions performed by the service
-| [Digital Inputs](#Digital-Inputs) | `"b"` | GPIOs that invoke specific actions
+| [Binary Inputs](#Binary-Inputs) | `"b"` | GPIOs that invoke specific actions
 | [Service Notifications](#Service-Notifications) | `"m"` | Notifications received from another service
 | [Initial Lock State](#Initial-Lock-State) | `"ks"` | Lock state at boot
 | [State & Status Inputs](#State-and-Status-Inputs) | `"f[n]"` | Inputs that manage service state
@@ -184,11 +184,11 @@ The list of notifications `"m"` supported by a window covering are as follows:
 See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
 section for details of how to configure these notifications.
 
-# Digital Inputs
+# Binary Inputs
 
-Digital Inputs `"b"` are supported by this service.
+Binary Inputs `"b"` are supported by this service.
 
-See [Digital Inputs](Accessory-Configuration#Digital-Inputs) for
+See [Binary Inputs](Accessory-Configuration#Binary-Inputs) for
 details on how to define this mandatory option.
 
 # State and Status Inputs
