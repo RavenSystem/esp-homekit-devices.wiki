@@ -1,6 +1,6 @@
 # Requisites
 
-To use HAA firmware, it is necessary a compatible chip, enough flash storage and download needed **FullHAABoot** file from [Official HAA Repo](https://github.com/RavenSystem/haa/releases/latest):
+To use HAA firmware, it is necessary a compatible chip, enough flash storage, and download needed **FullHAABoot** file from [Official HAA Repo](https://github.com/RavenSystem/haa/releases/latest):
 
 | Chip Type | Storage | File
 |:----------|:-------:|:-------
