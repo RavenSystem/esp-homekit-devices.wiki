@@ -1,23 +1,26 @@
-**[Go to Third-Party Installation Tools](#third-party-installation-tools)**
+# Requisites
+
+To use HAA firmware, it is necessary a compatible chip, enough flash storage and download needed **FullHAABoot** file from [Official HAA Repo](https://github.com/RavenSystem/haa/releases/latest):
+
+| Chip Type | Storage | File
+|:----------|:-------:|:-------
+| ESP8266   | 1MB     | fullhaaboot.bin
+| ESP8285   | 1MB     | fullhaaboot.bin
+| ESP32     | 2MB     | fullhaaboot_esp32.bin
+| ESP32 1-Core | 2MB  | fullhaaboot_esp32_1.bin
+| ESP32 C2  | 2MB     | fullhaaboot_esp32_c2.bin
+| ESP32 C3  | 2MB     | fullhaaboot_esp32_c3.bin
+| ESP32 S2  | 2MB     | fullhaaboot_esp32_s2.bin
+| ESP32 S3  | 2MB     | fullhaaboot_esp32_s3.bin
+
+In order to install it, [ESPTool](https://github.com/espressif/esptool) must be installed in your system. [Installation on macOS](https://github.com/RavenSystem/esp-homekit-devices/wiki/Install-ESPTool-on-macOS)
 
 # Installing HAA
 
-Requisite: [ESPTool](https://github.com/espressif/esptool) must be installed in your system. [Installation on macOS](https://github.com/RavenSystem/esp-homekit-devices/wiki/Install-ESPTool-on-macOS)
+**[Alternative Third-Party Installation Tools](#third-party-installation-tools)**
 
-1. Download **FullHAABoot** file from [Official HAA Repo](https://github.com/RavenSystem/haa/releases/latest). See table to know which file is needed:
-
-| Chip Type | File
-|:---------|:----------
-| ESP8266  | fullhaaboot.bin
-| ESP32    | fullhaaboot_esp32.bin
-| ESP32 1-Core | fullhaaboot_esp32_1.bin
-| ESP32 C2 | fullhaaboot_esp32_c2.bin
-| ESP32 C3 | fullhaaboot_esp32_c3.bin
-| ESP32 S2 | fullhaaboot_esp32_s2.bin
-| ESP32 S3 | fullhaaboot_esp32_s3.bin
-
-2. Connect your device to your FTDI adapter in flash-mode, connecting GPIO-0 to GND or holding down device button while connecting if it uses GPIO-0.
-3. Use ESPTool to flash it in your device:
+1. Connect your device to your FTDI adapter in flash-mode, connecting GPIO-0 to GND or holding down device button while connecting if it uses GPIO-0.
+2. Use ESPTool to flash it in your device:
 
 - For esp8266 chips (ESP8266EX and ESP8285):
     Flash the new firmware with SPI DOUT mode (most compatible):
@@ -35,7 +38,7 @@ Requisite: [ESPTool](https://github.com/espressif/esptool) must be installed in 
     python3 -m esptool -b 460800 --before=default_reset --after=hard_reset write_flash -fs 2MB -fm dio 0x0 fullhaaboot_esp32....bin
     ```
 
-4. You must configure WiFi network, and you can configure your MEPLHAA Script.
+3. You must configure WiFi network, and you can configure your MEPLHAA Script.
 **At this step, Some devices need additional power to work, and must be
 connected to mains instead USB adapter.**
 To configure WiFi settings, device generates its own WiFi in AP mode. You must
@@ -43,7 +46,7 @@ connect to it in order to setup your WiFi network. Simply take your iOS device,
 go to Setting -> WiFi, and search a SSID with **HAA-** followed of last MAC
 address, connect to it, and wait a few seconds until connects.
 
-5. One your device is connected to HAA Wifi, open a web browser (Safari) and type:
+4. One your device is connected to HAA Wifi, open a web browser (Safari) and type:
 
 ```shell
 http://192.168.4.1:4567
@@ -52,7 +55,7 @@ http://192.168.4.1:4567
 A setup web page appears showing you all configuration options. Configure them 
 as your needs and click Save. Remember to configure [SPI Flash mode](Setup-Mode#Flash). 
 
-6. To finish initial setup, click Save button and wait about 10 minutes until
+5. To finish initial setup, click Save button and wait about 10 minutes until
 process finish (While installation is working, device doesn't show anything,
 and buttons don't work). After that, if you configured a MEPLHAA Script, you will be able to add your accessory to your
 HomeKit ecosystem using Home App; if there is not script, device will boot in setup mode.
