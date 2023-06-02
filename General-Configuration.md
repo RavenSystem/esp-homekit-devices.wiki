@@ -756,8 +756,8 @@ In **ESP8266**, there are 2 UARTs. UART0 supports both receive and transmit, UAR
 | `"n"` | `0` | UART0, using GPIO 1 (_Tx_) & 3 (_Rx_)
 | | `1` | UART1, using GPIO 2 (_Tx_)
 | | `2` | UART0, using GPIO 15 (_Tx_) & 13 (_Rx_)
-| | `10` | Same as `0`, but enabling receiver
-| | `12` | Same as `2`, but enabling receiver
+| | `10` | Same as `0`, but enabling [Free Monitor Receiver](https://github.com/RavenSystem/esp-homekit-devices/wiki/Free-Monitor#23-24-and-25-uart-receiver)
+| | `12` | Same as `2`, but enabling [Free Monitor Receiver](https://github.com/RavenSystem/esp-homekit-devices/wiki/Free-Monitor#23-24-and-25-uart-receiver)
 
 In **ESP32** models, there are 3 UARTs with receive and transmit support.
 
@@ -766,9 +766,9 @@ In **ESP32** models, there are 3 UARTs with receive and transmit support.
 | "n" | 0 | UART0
 | | 1 | UART1
 | | 2 | UART2
-| | 10 | Same as `0`, but enabling receiver
-| | 11 | Same as `1`, but enabling receiver
-| | 12 | Same as `2`, but enabling receiver
+| | 10 | Same as `0`, but enabling [Free Monitor Receiver](https://github.com/RavenSystem/esp-homekit-devices/wiki/Free-Monitor#23-24-and-25-uart-receiver)
+| | 11 | Same as `1`, but enabling [Free Monitor Receiver](https://github.com/RavenSystem/esp-homekit-devices/wiki/Free-Monitor#23-24-and-25-uart-receiver)
+| | 12 | Same as `2`, but enabling [Free Monitor Receiver](https://github.com/RavenSystem/esp-homekit-devices/wiki/Free-Monitor#23-24-and-25-uart-receiver)
 
 ### UART GPIOs (Only ESP32 models)
 
