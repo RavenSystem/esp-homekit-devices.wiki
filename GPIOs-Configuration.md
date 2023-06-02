@@ -104,7 +104,7 @@ pressed.
 |        `5`      | Default GPIO filter value __(default)__
 |   `1` to `255`  | Set filter value to avoid bounces and interferences. `1` is the softer value.
 
-Note: pulse detection, inputs from MCP23017 and GPIOs without ISR (hardware interruption) need [Binary Input Continuous Mode](https://github.com/RavenSystem/esp-homekit-devices/wiki/GPIOs-Configuration/_edit#Binary-Input-Continuous-Mode) enabled with `"c":1` key into [General Configuration](https://github.com/RavenSystem/esp-homekit-devices/wiki/General-Configuration).
+Note: pulse detection, inputs from MCP23017 and GPIOs without ISR (hardware interruption), like GPIO 16 from ESP8266, need [Binary Input Continuous Mode](https://github.com/RavenSystem/esp-homekit-devices/wiki/GPIOs-Configuration/_edit#Binary-Input-Continuous-Mode) enabled with `"c":1` key into [General Configuration](https://github.com/RavenSystem/esp-homekit-devices/wiki/General-Configuration).
 
 ### Modes `7` and `8`. Software PWM options
 
