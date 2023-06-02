@@ -70,25 +70,26 @@ fan control GPIO lines to adjust its speed.
 A fan has two actions. The [Binary Outputs](Accessory-Configuration#Binary-Outputs)
 `"r": [ ]` for each should be configured to attain the desired state.
 
-# Speed Step
+# Total of Speed Steps
 
 The Speed Step option is used to define the number of speed steps the fan has.
 When a request is made to increment or decrement the fan speed then the next
 or previous step in speed will be selected.
 
-Speed Step is defined by the `"e"` key contained within the
+Total of Speed Steps is defined by the `"e"` key contained within the
 service object.
 
 <!-- markdownlint-disable MD013 -->
 | Key | Value | Description |
 |:----:|:-----:|:------------|
 | `"e"` | `100` | **(_default_)**
-|  | `1` to `100` | Integer value specifying percentage or step change on each speed change request
+|  | `1` to `100` | Integer value specifying total of speed steps
 <!-- markdownlint-enable MD013 -->
 
-Setting the Speed Step to a value of 3 gives the fan three speeds, plus stop.
+Setting the Total of Speed Steps to a value of `3` gives the fan three speeds, plus stop.
 When viewing the fan speed from within the Home App the fan service will show
-speeds of 0%, 33%, 66% & 100% depending on which speed step has been selected.
+speeds of 0%, 33%, 66% & 100% depending on which speed step has been selected. But internally, speeds will be
+0, 1, 2 and 3.
 
 # Service Notifications
 
@@ -155,7 +156,7 @@ The supported list is:
 | `"y0"` | Trigger action when accessory reaches a specific fan speed
 
 Wildcard actions cam be mapped to each of the [Speed Steps](#Speed-Step).
-For example, if `3` Speed Steps have been defined (`"e":3`) then wildcard actions
+For example, if a Total of `3` Speed Steps have been defined (`"e":3`) then wildcard actions
 can be set for `0`, `1`, `2` and `3`.
 
 Refer to [Wildcard Actions](Accessory-Configuration#Wildcard-Actions) for
