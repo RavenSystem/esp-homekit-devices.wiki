@@ -21,7 +21,7 @@ The following configuration is available for fans:
 | [Service Notifications](#Service-Notifications) | `"m"` | Notifications sent by another service
 | [Initial Lock State](#Initial-Lock-State) | `"ks"` | Lock state at boot
 | [Initial State](#Initial-State) | `"s"` | State a switch service enters on boot
-| [Speed Step](#Speed-Step) | `"e"` | Change in speed for each speed increment action
+| [Total Speed Steps](#Total-of-Speed-Steps) | `"e"` | Available Speed Steps
 | [Actions on Boot](Accessory-Configuration#Execution-of-Actions-on-Boot) | `"xa"` | Enable / Disable execution of service actions on boot
 | [Service Characteristics](#Service-Characteristics) ||
 <!-- markdownlint-enable MD013 -->
