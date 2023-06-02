@@ -1404,11 +1404,11 @@ https://youtu.be/XodmGL_dHRw
 
 | Key | Value | Description |
 |:----:|:-----:|:---|
-| `"h"` | `0` | Service is not added to HomeKit
+| `"h"` | `0` | Service is not added to HomeKit. It can not be used with Services into [Extra Services](#Extra-Services) array.
 |  | `1` | **Service visible to HomeKit (_default_)**
 |  | `2` | Service is hidden in Apple Home App, but is showed in [**HAA Home Manager**](HAA-Home-Manager) and compatible Apps. It must be used with Services into [Extra Services](#Extra-Services) array.
 
-If this option is set to `0` the service will become invisible to HomeKit
+If this option is set to `0` the service will become outside from HomeKit
 but will still function as a service.
 Its hardware will be fully functional, as well as its status. All actions will
 function as normal too.
