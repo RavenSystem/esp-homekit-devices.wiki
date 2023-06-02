@@ -157,7 +157,7 @@ The supported list is:
 
 Wildcard actions cam be mapped to each of the [Speed Steps](#Speed-Step).
 For example, if a Total of `3` Speed Steps have been defined (`"e":3`) then wildcard actions
-can be set for `0`, `1`, `2` and `3`.
+can be set for `1`, `2` and `3`.
 
 Refer to [Wildcard Actions](Accessory-Configuration#Wildcard-Actions) for
 more detail.
