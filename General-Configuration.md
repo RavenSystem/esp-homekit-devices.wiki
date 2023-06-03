@@ -793,7 +793,7 @@ UART supports different modes.
 
 | Key | Value | Description |
 |:----:|:-----:|:---|
-| "m" | 0 | UART **_default_**
+| "m" | 0 | UART/RS232 **_default_**
 | | 1 | RS485 Half duplex
 | | 2 | IrDA
 
