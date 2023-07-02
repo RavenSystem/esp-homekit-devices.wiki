@@ -1,18 +1,18 @@
 # Requisites
 
-To use HAA firmware, it is necessary a compatible chip, enough flash storage, and download needed **FullHAABoot** file from [Official HAA Repo](https://github.com/RavenSystem/haa/releases/latest):
+To use HAA firmware, it is necessary a [compatible chip](https://www.espressif.com/en/products/socs), enough flash storage, and download needed **FullHAABoot** file from [Official HAA Repo](https://github.com/RavenSystem/haa/releases/latest):
 
-| Chip Type | Storage | File
-|:----------|:-------:|:-------
-| ESP8266   | 1MB     | fullhaaboot.bin
-| ESP8285   | 1MB     | fullhaaboot.bin
-| ESP32     | 2MB     | fullhaaboot_esp32.bin
-| ESP32 1-Core | 2MB  | fullhaaboot_esp32_1.bin
-| ESP32 C2  | 2MB     | fullhaaboot_esp32_c2.bin
-| ESP32 C3  | 2MB     | fullhaaboot_esp32_c3.bin
-| ESP32 C6  | 2MB     | fullhaaboot_esp32_c6.bin
-| ESP32 S2  | 2MB     | fullhaaboot_esp32_s2.bin
-| ESP32 S3  | 2MB     | fullhaaboot_esp32_s3.bin
+| Chip Type                                                    | Storage | File
+|:-------------------------------------------------------------|:-------:|:-------
+| [ESP8266](https://www.espressif.com/en/products/socs/esp8266)    | 1MB | fullhaaboot.bin
+| [ESP8285](https://www.espressif.com/en/products/socs/esp8266)    | 1MB | fullhaaboot.bin
+| [ESP32](https://www.espressif.com/en/products/socs/esp32)        | 2MB | fullhaaboot_esp32.bin
+| [ESP32 1-Core](https://www.espressif.com/en/products/socs/esp32) | 2MB | fullhaaboot_esp32_1.bin
+| [ESP32 C2](https://www.espressif.com/en/products/socs/esp32-c2)  | 2MB | fullhaaboot_esp32_c2.bin
+| [ESP32 C3](https://www.espressif.com/en/products/socs/esp32-c3)  | 2MB | fullhaaboot_esp32_c3.bin
+| [ESP32 C6](https://www.espressif.com/en/products/socs/esp32-c6)  | 2MB | fullhaaboot_esp32_c6.bin
+| [ESP32 S2](https://www.espressif.com/en/products/socs/esp32-s2)  | 2MB | fullhaaboot_esp32_s2.bin
+| [ESP32 S3](https://www.espressif.com/en/products/socs/esp32-s3)  | 2MB | fullhaaboot_esp32_s3.bin
 
 In order to install it, [ESPTool](https://github.com/espressif/esptool) must be installed in your system. [Installation on macOS](https://github.com/RavenSystem/esp-homekit-devices/wiki/Install-ESPTool-on-macOS)
 
