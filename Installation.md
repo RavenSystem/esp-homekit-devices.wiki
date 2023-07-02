@@ -10,6 +10,7 @@ To use HAA firmware, it is necessary a compatible chip, enough flash storage, an
 | ESP32 1-Core | 2MB  | fullhaaboot_esp32_1.bin
 | ESP32 C2  | 2MB     | fullhaaboot_esp32_c2.bin
 | ESP32 C3  | 2MB     | fullhaaboot_esp32_c3.bin
+| ESP32 C6  | 2MB     | fullhaaboot_esp32_c6.bin
 | ESP32 S2  | 2MB     | fullhaaboot_esp32_s2.bin
 | ESP32 S3  | 2MB     | fullhaaboot_esp32_s3.bin
 
