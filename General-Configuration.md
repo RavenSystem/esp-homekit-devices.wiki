@@ -224,7 +224,8 @@ boot, the name will be `HAA-XXXXXX`.**
 
 | Key | Value | Description |
 |:----:|:-----:|:---|
-| `"e"` | `1.5` to `382.5` | **285 Seconds (_default_)**
+| `"e"` | `1.5` to `382.5` | 285 Seconds **(_default_)**
+|       | `0` | Disable Gratuitous ARP
 
 HAA sends a Gratuitous ARP packet (GARP) each 60 seconds, by default, to prevent ARP spoofing attacks and keep WiFi connectivity. Using a very low value, like `"e":3`, could help to keep WiFi connectivity and avoid disconnections in noise environments.
 
