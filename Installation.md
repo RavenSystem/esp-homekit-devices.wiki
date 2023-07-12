@@ -5,7 +5,6 @@ To use HAA firmware, it is necessary a [compatible chip](https://www.espressif.c
 | Chip Type                                                    | Storage | File
 |:-------------------------------------------------------------|:-------:|:-------
 | [ESP8266](https://www.espressif.com/en/products/socs/esp8266)    | 1MB | fullhaaboot.bin
-| [ESP8285](https://www.espressif.com/en/products/socs/esp8266)    | 1MB | fullhaaboot.bin
 | [ESP32](https://www.espressif.com/en/products/socs/esp32)        | 2MB | fullhaaboot_esp32.bin
 | [ESP32 1-Core](https://www.espressif.com/en/products/socs/esp32) | 2MB | fullhaaboot_esp32_1.bin
 | [ESP32 C2](https://www.espressif.com/en/products/socs/esp32-c2)  | 2MB | fullhaaboot_esp32_c2.bin
@@ -23,7 +22,7 @@ In order to install it, [ESPTool](https://github.com/espressif/esptool) must be 
 1. Connect your device to your FTDI adapter in flash-mode, connecting GPIO-0 to GND or holding down device button while connecting if it uses GPIO-0.
 2. Use ESPTool to flash it in your device:
 
-- For esp8266 chips (ESP8266EX and ESP8285):
+- For ESP8266 chips:
     Flash the new firmware with SPI DOUT mode (most compatible):
 
     ```shell
@@ -31,7 +30,7 @@ In order to install it, [ESPTool](https://github.com/espressif/esptool) must be 
     python3 -m esptool -b 115200 --before=default_reset --after=hard_reset write_flash -fs 1MB -fm dout 0x0 fullhaaboot.bin
     ```
 
-- For esp32 chips:
+- For ESP32, ESP32-C and ESP32-S chips:
     User right chip type file.
 
     ```shell
