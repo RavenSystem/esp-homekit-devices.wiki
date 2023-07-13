@@ -1,7 +1,7 @@
 Setup mode is used to configure the device and you can perform the following, depending of running firmware and setup web color:
 
-- [Add Extra Pairing](#Add-Extra-Pairing)
-- [Remove All Extra Pairings](#Remove-All-Extra-Pairings)
+- [Add Extra Pairing](#add-extra-pairing)
+- [Remove All Extra Pairings](#remove-all-extra-pairings)
 - [Reset HomeKit ID](#Reset-HomeKit-ID)
 - [Reset Settings](#Reset-Settings)
 - [Remove WiFi Settings](#Remove-WiFi-Settings)
