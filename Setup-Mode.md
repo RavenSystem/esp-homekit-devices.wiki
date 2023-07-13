@@ -10,7 +10,7 @@ Setup mode is used to configure the device and you can perform the following, de
 - [Auto OTA Updates](#Auto-OTA-Updates)
 - [WiFi mode](#WiFi-mode)
 - [Flash](#SPI-Flash-Mode)
-- [IR/RF Capture GPIO](#IRRF-Capture-GPIO) 
+- [IR/RF Capture GPIO](#irrf-capture-gpio) 
 - [Change WiFi Network](#Change-WiFi-Network)
 - [Input / Edit MEPLHAA script](#Inputting-Configuration)
 - [Update Server](#Update-Server)
