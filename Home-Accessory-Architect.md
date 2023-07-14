@@ -4,8 +4,8 @@ and is fully customizable using a MEPLHAA Script.
 With support of multi-room you can put different services/accessories of same
 device in different Home App rooms.
 
-[Future features](https://github.com/RavenSystem/esp-homekit-devices/wiki/TODO-List)
+[Future features](todo-list)
 
-1. [Installation](Installation)
-2. [Setup Mode](Setup-Mode)
-3. [MEPLHAA Script](Configuration)
+1. [Installation](installation)
+2. [Setup Mode](setup-mode)
+3. [MEPLHAA Script](configuration)
