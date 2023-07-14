@@ -26,17 +26,17 @@ ADC pin of ESP8266 doesn't need any declaration here.
 
 |  Mode  | Description
 |:------:|:----------------
-|   [`0`](#mode-0-disable)  | Disable __(default)__
-|   `1`  | Input only
-|   `2`  | Output only
-|   `3`  | Output only with open-drain
-|   `4`  | * Output and input with open-drain
-|   `5`  | * Output and input
-|   `6`  | Input only with binary input (button/switch) support
-|   `7`  | Software PWM, only output
-|   `8`  | Software PWM, only output with open-drain
-|   `9`  | * Hardware PWM, only output
-|  `10`  | * ADC Input
+|   `0`  | [Disable](#mode-0-disable) __(default)__
+|   `1`  | [Input only](#mode-1-input)
+|   `2`  | [Output only](#modes-2-3-4-and-5-output-options)
+|   `3`  | [Output only with open-drain](#modes-2-3-4-and-5-output-options)
+|   `4`  | * [Output and input with open-drain](#modes-2-3-4-and-5-output-options)
+|   `5`  | * [Output and input](#modes-2-3-4-and-5-output-options)
+|   `6`  | [Input only with binary input (button/switch) support](#mode-6-input-only-with-binary-input-buttonswitch-support)
+|   `7`  | [Software PWM, only output](#modes-7-and-8-software-pwm-options)
+|   `8`  | [Software PWM, only output with open-drain](#modes-7-and-8-software-pwm-options)
+|   `9`  | * [Hardware PWM, only output](#mode-9-hardware-pwm-options-only-esp32)
+|  `10`  | * [ADC Input](#mode-10-adc-only-esp32)
 
 Depending on the hardware attached to a GPIO there may be a need for
 enabling an internal pull-up or pull-down resistor.
