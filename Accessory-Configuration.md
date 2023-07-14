@@ -69,7 +69,7 @@ and notifications available for it.
 Every accessory needs to have the type `"t"` option set. This defines the
 type of HomeKit service that the hardware supports e.g. switch, sensor, thermostat etc.
 
-Refer to the list of [service types](Service-Types) to determine the value
+Refer to the list of [service types](service-types) to determine the value
 to use for the `"t"` option.
 
 # Extra Services
@@ -117,7 +117,7 @@ This is an array of objects defining the GPIOs the inputs use,
 configuration of the GPIO e.g. whether or not it needs a pull up resistor, and
 the state of the input e.g. normal or inverted signal.
 
-Remember to declare used GPIOs as Input only with binary input (button/switch) support into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
+Remember to declare used GPIOs as Input only with binary input (button/switch) support into `"io":[...]` array. See [GPIOs Configuration](gpios-configuration)
 
 A binary input is a GPIO pin (or pins) that causes service action `"0"` then
 service action `"1"` to be triggered
@@ -429,7 +429,7 @@ By default actions are enabled on boot, but some circumstances require no
 actions to be performed during the boot of an accessory. When this is the case
 the actions can be disabled by setting the `"xa"` key to 0.
 
-See the [TV Service](TV-Service) device for an example on why disabling actions is
+See the [TV](tv-service) device for an example on why disabling actions is
 necessary.
 
 # Delay after creation
@@ -847,7 +847,7 @@ This option is mandatory for each action defined. The `gpio` specifies a GPIO
 to use as the binary output for the action performed e.g. `[ 12 ]` specifies
 GPIO `12` to be used as the binary output.
 
-Remember to declare used GPIOs as Output into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
+Remember to declare used GPIOs as Output into `"io":[...]` array. See [GPIOs Configuration](gpios-configuration)
 
 ### Value
 
@@ -1247,7 +1247,7 @@ accessory object or within the action object.
 **NOTE:** If `"w"` and `"c"` options are defined for the same action then the
 `"c"` option will take precedence and the `"w"` definition will be ignored.
 
-Refer to the [Using Infra-red in HAA](HAA-Infra-Red) for details on defining the
+Refer to the [Using Infra-red in HAA](haa-infra-red) for details on defining the
 protocol and protocol codes.
 
 <!-- markdownlint-disable MD001 -->
@@ -1357,7 +1357,7 @@ Set a PWM duty, frequency or dithering value to a GPIO declared as PWM.
 
 `"q" : [ [ PWM Action 1 ], [ PWM Action 2 ], ... ]`
 
-Remember to declare used GPIOs as PWM Output into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
+Remember to declare used GPIOs as PWM Output into `"io":[...]` array. See [GPIOs Configuration](gpios-configuration)
 
 | Option | Values | Description
 |--------|------|:-----------
@@ -1406,7 +1406,7 @@ https://youtu.be/XodmGL_dHRw
 |:----:|:-----:|:---|
 | `"h"` | `0` | Service is not added to HomeKit. It can not be used with Services into [Extra Services](#extra-services) array.
 |  | `1` | Service is available and visible in HomeKit **(_default_)**
-|  | `2` | Service is hidden in Apple Home App, but is showed in [**HAA Home Manager**](HAA-Home-Manager) and compatible Apps. It must be used with Services into [Extra Services](#extra-services) array.
+|  | `2` | Service is hidden in Apple Home App, but is showed in [**HAA Home Manager**](haa-home-manager) and compatible Apps. It must be used with Services into [Extra Services](#extra-services) array.
 
 If this option is set to `0` the service will become outside from HomeKit
 but will still function as a service.
@@ -1418,4 +1418,4 @@ This option is applicable to **all** services.
 # Next
 
 Now you know all about Accessory Configuration it is time to discover
-[Service Types](Service-Types)
+[Service Types](service-types)
