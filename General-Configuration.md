@@ -42,7 +42,7 @@ This section is optional, and default values will be used if you don't use it.
 Each of the above configuration options are described below, along with their
 default values.
 
-Additional to the above list of configuration options a set of [Device Actions](#Device-Actions)
+Additional to the above list of configuration options a set of [Device Actions](#device-actions)
 can be configured to be taken when specific device events occur.
 
 ## Log Output
@@ -75,7 +75,7 @@ Enabling log output is only useful if you need to see what the firmware is doing
 When enabling serial port logging ensure that you have a terminal attached to
 the UART output. In order to view the output.
 
-Remember to [configure used UART](#UART-Configuration) when enabling serial port logging.
+Remember to [configure used UART](#uart-configuration) when enabling serial port logging.
 
 If network logging is enabled then the log output can be captured and viewed
 using the following command on macOS or GNU/Linux:
@@ -107,7 +107,7 @@ and port. A FQDN hostname can be used.
 Set the GPIO pin used for LED status information. If you are using Sonoff
 devices, the LED is usually connected to GPIO 13 e.g. `{"l": 13}`
 
-Remember to declare used GPIO as Output into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
+Remember to declare used GPIO as Output into `"io":[...]` array. See [GPIOs Configuration](gpios-configuration)
 
 | Blinks | Description |
 |:------:|:------------|
@@ -156,10 +156,10 @@ In this example the binary input `"b"` key contains a single definition of a
 button connected to GPIO 0 and configured with a press type 5, of
 `Hold for 8 seconds`.
 
-See here for more examples of different [press types](Accessory-Configuration#Press-Type).
+See here for more examples of different [press types](accessory-configuration#press-type).
 
 To understand more about defining binary inputs refer to
-[binary input declarations](Accessory-Configuration#Binary-Inputs).
+[binary input declarations](accessory-configuration#binary-inputs).
 
 ## Binary Input Filter
 
@@ -214,7 +214,7 @@ list etc. then put it in this option.
 In the above example the device hostname has been set to a _friendly name_ of
 "sonoff-laptop".
 The custom hostname must be in quotes and and must not use special characters or
-blank spaces. Refer to [Hostnames](https://en.wikipedia.org/wiki/Hostname) to
+blank spaces. Refer to [Hostnames](hostname) to
 get more details on valid hostnames.
 
 **NOTE: During initial device setup i.e. after factory reset or very first
@@ -258,7 +258,7 @@ to lower values may result in lights blinking very fast.
 
 ## Zero Cross GPIO
 
-Enables PWM to be used by Zero-Cross detection. [PWM Frequency](#Custom-PWM-Frequency) should be double of AC frequency, and even a bit more (Double + 10%). For example, for AC 50Hz, a right value of [PWM Frequency](#Custom-PWM-Frequency) could be `"q" : 110`.
+Enables Software PWM to be used by Zero-Cross detection. [PWM Frequency](#custom-pwm-frequency) should be double of AC frequency, and even a bit more (Double + 10%). For example, for AC 50Hz, a right value of [PWM Frequency](#custom-pwm-frequency) could be `"q" : 110`.
 
 | Key | Value | Description |
 |:----:|:-----:|:---|
@@ -266,7 +266,7 @@ Enables PWM to be used by Zero-Cross detection. [PWM Frequency](#Custom-PWM-Freq
 
 - GPIO: Number of GPIO where Zero-Cross pin is connected.
 
-Remember to declare used GPIO as Input into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
+Remember to declare used GPIO as Input into `"io":[...]` array. See [GPIOs Configuration](gpios-configuration)
 
 - Interrupt type:
 Depending of how Zero-Cross hardware works, it is necessary to select correct interrupt. Normally, `HIGH to LOW` is the recommended value.
@@ -279,7 +279,7 @@ Depending of how Zero-Cross hardware works, it is necessary to select correct in
 
 ## HAA Setup Service
 
-Determines Accessory number (not Service) where HAA Setup Service will be placed. This service is only compatible with [HAA Home Manager](https://github.com/RavenSystem/esp-homekit-devices/wiki/HAA-Home-Manager) App, to update, enable setup mode, reboot...
+Determines Accessory number (not Service) where HAA Setup Service will be placed. This service is only compatible with [HAA Home Manager](haa-home-manager) App, to update, enable setup mode, reboot...
 
 | Key | Value | Description |
 |:----:|:-----:|:---|
@@ -289,7 +289,7 @@ Determines Accessory number (not Service) where HAA Setup Service will be placed
 
 By default, service is placed at first accessory. But in some cases it is useful to put it in other accessory, for example, when first accessory has a TV Service, that is not showed in HomeKit third-party Apps.
 
-A value of `0` will disable HAA Setup Service. Useful to save DRAM when [HAA Home Manager](https://github.com/RavenSystem/esp-homekit-devices/wiki/HAA-Home-Manager) App is not used.
+A value of `0` will disable HAA Setup Service. Useful to save DRAM when [HAA Home Manager](haa-home-manager) App is not used.
 
 ## I2C Bus
 
@@ -369,7 +369,7 @@ For example, to set to HIGH GPIO 4 of third declared MCP interface:
 
 Since HAA V12 Merlin, used GPIOs must be declared into an array with needed options, initial values, and behaviors.
 
-See [GPIOs Configuration](GPIOs-Configuration) page to know details.
+See [GPIOs Configuration](gpios-configuration) page to know details.
 
 ## NTP Server
 
@@ -412,8 +412,8 @@ These actions will occur only if there is a working NTP server to get current da
 <!-- markdownlint-disable MD013 -->
 | Key | Value | Description |
 |:----:|:-----:|:---|
-| "tt" | [ [ A, h, m, W, D, M ], ... ] | Array of arrays with all [device actions](#Device-actions) and timetable declarations
-|  | A | [Device action](#Device-actions) to exec, from `0` to `50`
+| "tt" | [ [ A, h, m, W, D, M ], ... ] | Array of arrays with all [device actions](#device-actions) and timetable declarations
+|  | A | [Device action](#device-actions) to exec, from `0` to `50`
 |  | h | Hour, from 0 to 23
 |  | m | Minute, from 0 to 59
 |  | W | Day of the week, from 0 (Sunday) to 6 (Saturday)
@@ -438,7 +438,7 @@ Setup mode toggle count was introduced in firmware version `0.8.7`
 <!-- markdownlint-enable MD013 -->
 
 One way to enter setup mode is to toggle the I/O line of one of the buttons
-defined for [entering setup mode](#Buttons-to-invoke-setup-mode).
+defined for [entering setup mode](#buttons-to-invoke-setup-mode).
 
 This option allows the configuration of the number of times to toggle the I/O.
 A value of `0` will disable this method of entering setup mode.
@@ -452,7 +452,7 @@ A value of `0` will disable this method of entering setup mode.
 
 This option specifies the time in seconds that the user has to enter setup mode
 after a device boot. Any value between `0` (disable) and `65535` can be set.
-See [Setup Mode](Setup-Mode#Entering-Setup-Mode) for details on how to enter
+See [Setup Mode](setup-mode#entering-setup-mode) for details on how to enter
 the mode.
 
 If this option is set then once the time has passed after a reset the user will
@@ -632,7 +632,7 @@ Setting this option in the General Configuration section will apply it to all
 accessories.
 
 **NOTE** This option can also be placed in an accessory's configuration section.
-If used in the [Accessory Configuration](Accessory-Configuration) section then it
+If used in the [Accessory Configuration](accessory-configuration) section then it
 will override any value that has been set as part of the General Configuration.
 
 ## Ping Action Period
@@ -682,7 +682,7 @@ When using your device to transmit infra-red commands to control other devices
 you need to, **as a minimum**, set the `"t"` option to define the GPIO
 pin that the infra-red transmitter is connected to.
 
-Remember to declare used GPIO as Output into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
+Remember to declare used GPIO as Output into `"io":[...]` array. See [GPIOs Configuration](gpios-configuration)
 
 The `"j"` option is used to invert the state of the IR Tx LED GPIO pin and configure open-drain HIGH output.
 
@@ -708,21 +708,21 @@ an alternate protocol using the `"p"` option in the action object.
 | 4 bits | `"p":"HHHH0000111122223333FF"` |
 | 6 bits | `"p":"HHHH000011112222333344445555FF"` |
 
-Refer to the [IR Code Actions](Accessory-Configuration#Send-IR-Code-Actions) section
+Refer to the [IR Code Actions](accessory-configuration#send-ir-code-actions) section
 in the Accessory Configuration details for information on defining IR code actions.
 
-Refer to the [Using Infra-red in HAA](HAA-Infra-Red) for details on defining the
+Refer to the [Using Infra-red in HAA](haa-infra-red) for details on defining the
 protocol and protocol codes.
 
 ## UART Configuration
 
 | Key | Default | Type | Description
 |:----:|:------:|------| -----------
-| "r" | none | array | Array of UARTs for use with [UART Actions](Accessory-Configuration#UART-Actions)
+| "r" | none | array | Array of UARTs for use with [UART Actions](accessory-configuration#uart-actions)
 
 Your device can use up to two UART ports to control accessories.
 To use UART ports you must configure them within the General Configuration and
-then use [UART Actions](Accessory-Configuration#UART-Actions) to send commands,
+then use [UART Actions](accessory-configuration#uart-actions) to send commands,
 but can not get status from your attached accessory.
 
 ### Example
@@ -759,8 +759,8 @@ In **ESP8266**, there are 2 UARTs. UART0 supports both receive and transmit, UAR
 | `"n"` | `0` | UART0, using GPIO 1 (_Tx_) & 3 (_Rx_)
 | | `1` | UART1, using GPIO 2 (_Tx_)
 | | `2` | UART0, using GPIO 15 (_Tx_) & 13 (_Rx_)
-| | `10` | Same as `0`, but enabling [Free Monitor Receiver](https://github.com/RavenSystem/esp-homekit-devices/wiki/Free-Monitor#23-24-and-25-uart-receiver)
-| | `12` | Same as `2`, but enabling [Free Monitor Receiver](https://github.com/RavenSystem/esp-homekit-devices/wiki/Free-Monitor#23-24-and-25-uart-receiver)
+| | `10` | Same as `0`, but enabling [Free Monitor Receiver](free-monitor#23-24-and-25-uart-receiver)
+| | `12` | Same as `2`, but enabling [Free Monitor Receiver](free-monitor#23-24-and-25-uart-receiver)
 
 In **ESP32** models, there are 3 UARTs with receive and transmit support.
 
@@ -769,9 +769,9 @@ In **ESP32** models, there are 3 UARTs with receive and transmit support.
 | "n" | 0 | UART0
 | | 1 | UART1
 | | 2 | UART2
-| | 10 | Same as `0`, but enabling [Free Monitor Receiver](https://github.com/RavenSystem/esp-homekit-devices/wiki/Free-Monitor#23-24-and-25-uart-receiver)
-| | 11 | Same as `1`, but enabling [Free Monitor Receiver](https://github.com/RavenSystem/esp-homekit-devices/wiki/Free-Monitor#23-24-and-25-uart-receiver)
-| | 12 | Same as `2`, but enabling [Free Monitor Receiver](https://github.com/RavenSystem/esp-homekit-devices/wiki/Free-Monitor#23-24-and-25-uart-receiver)
+| | 10 | Same as `0`, but enabling [Free Monitor Receiver](free-monitor#23-24-and-25-uart-receiver)
+| | 11 | Same as `1`, but enabling [Free Monitor Receiver](free-monitor#23-24-and-25-uart-receiver)
+| | 12 | Same as `2`, but enabling [Free Monitor Receiver](free-monitor#23-24-and-25-uart-receiver)
 
 ### UART GPIOs (Only ESP32 models)
 
@@ -864,20 +864,20 @@ Available Device events are:
 <!-- markdownlint-disable MD013 -->
 | Event | Key | Description |
 |:----|:-----------:|:------------|
-| [Boot](#Device-Actions) | "0" | Actions to occur at the boot of a device
-| [Post Accessory Declaration](#Device-Actions) | "1" |  Actions to occur after accessory declaration
-| [First WiFi Connection](#Device-Actions) | "2" | Actions to occur after first WiFi connection
-| [WiFi Reconnection](#Device-Actions) | "3" | Actions to occur on a WiFi reconnection
-| [WiFi Disconnection](#Device-Actions) | "4" | Actions to occur on a WiFi disconnection
-| [WiFi Disconnection After Retry](#Device-Actions) | "5" | Actions to occur after about 5 minutes without a WiFi reconnection
+| [Boot](#device-actions) | "0" | Actions to occur at the boot of a device
+| [Post Accessory Declaration](#device-actions) | "1" |  Actions to occur after accessory declaration
+| [First WiFi Connection](#device-actions) | "2" | Actions to occur after first WiFi connection
+| [WiFi Reconnection](#device-actions) | "3" | Actions to occur on a WiFi reconnection
+| [WiFi Disconnection](#device-actions) | "4" | Actions to occur on a WiFi disconnection
+| [WiFi Disconnection After Retry](#device-actions) | "5" | Actions to occur after about 5 minutes without a WiFi reconnection
 | New WiFi Channel | "6" | Actions to occur when WiFi channel has changed
 | New IP Address | "7" | Actions to occur when IP address has changed
 <!-- markdownlint-enable MD013 -->
 
-See [Actions](Accessory-Configuration#Actions) for details on the actions that
+See [Actions](accessory-configuration#actions) for details on the actions that
 can be defined for each of the above events.
 
-Additional device actions can be declared to use with [Timetable Actions](#Timetable-Actions), up to action `"50"`.
+Additional device actions can be declared to use with [Timetable Actions](#timetable-actions), up to action `"50"`.
 
 ### Device Action Example
 
