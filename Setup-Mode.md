@@ -41,10 +41,10 @@ Different setup pages are:
 
 To enter setup mode, you must quickly toggle any action switch/button 8 times
 (physical or from Home App). You can secure this method by
-[declaring a time](General-Configuration#Enter-Setup-Mode-Timer) after device
+[declaring a time](general-configuration#enter-setup-mode-timer) after device
 boot to perform it.
 
-Additionally, you can declare a [physical method to enter setup mode](General-Configuration#Buttons-to-Invoke-Setup-Mode).
+Additionally, you can declare a [physical method to enter setup mode](general-configuration#buttons-to-invoke-setup-mode).
 
 **If the device's configured WiFi network is unavailable** when entering setup mode
 it will switch to AP mode and you will need to connect directly to it via the
@@ -111,7 +111,7 @@ connection until it becomes available again.
 # Inputting Configuration
 
 Device configuration is set by inputting a MEPLHAA script into the
-Setup Mode page. See the section on [Configuration](Configuration) for details
+Setup Mode page. See the section on [Configuration](configuration) for details
 on how to create the script.
 
 ![Basic Setup Mode image](https://raw.githubusercontent.com/RavenSystem/ravensystem-media/master/Configured_Setup_Mode_Page.jpg)
@@ -143,7 +143,7 @@ Setting this option will reset the HomeKit ID and all pairings used by the devic
 When making changes to a device that requires the HomeKit ID to be reset follow
 this procedure:
 
-1. [Enter Setup Mode](#Entering-Setup-Mode) on the device
+1. [Enter Setup Mode](#entering-setup-mode) on the device
 2. Remove your device from the Home App
 3. Select `Reset HomeKit ID`
 4. Select `Save`
@@ -198,7 +198,7 @@ To change SPI flash mode, you must use setup mode from any HAA Installer (OTA MA
 
 **IMPORTANT:** If you select an unsupported mode, device will be bricked and it will need to be flashed again with wires.
 
-Check out [SPI Flash Modes Database](Flash-Modes-Database) to see if your device and flash ID is listed.
+Check out [SPI Flash Modes Database](flash-modes-database) to see if your device and flash ID is listed.
 
 | Flash Mode
 |:------------
@@ -227,7 +227,7 @@ In order to use your own web server the `Custom server for updates` and `Port`
 fields need to be filled in with details of the URL to retrieve the files from.
 You also have the option of selecting a secure connection.
 
-When using [Firmware Update](#Firmware-Update), the device will attempt to retrieve its firmware updates from the Update Server
+When using [Firmware Update](#firmware-update), the device will attempt to retrieve its firmware updates from the Update Server
 if specified or GitHub if these fields are left blank.
 
 Firmware can also be downgraded by placing an older copy of the files on your
