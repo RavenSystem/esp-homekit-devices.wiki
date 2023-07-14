@@ -3,40 +3,40 @@ This section is optional, and default values will be used if you don't use it.
 <!-- markdownlint-disable MD013 -->
 | Option | Key | Default | Type | Description
 |--------|:----:|:------:|------| -----------
-| [Invoke setup mode](#Buttons-to-invoke-setup-mode) | `"b"` | none | array | Inputs that can be used to enter setup mode
-| [Boot delay](#Boot-delay) | `"v"` | `0` | float | Set delay in seconds at boot
-| [Initial delay](#Initial-delay) | `"cd"` | `0` | float | Set delay in seconds before first service creation
-| [HomeKit Device Category](#HomeKit-Device-Category) | `"ct"` | none | integer | Customized device category
-| [Gratuitous ARP Period](#Gratuitous-ARP-Period) | `"e"` | `285` | float | Set a custom Gratuitous ARP packet period
-| [Binary Input Filter](#Binary-Input-Filter) | `"f"` | `10` | integer | Binary input debounce filter
-| [Binary Input Continuous Mode](#Binary-Input-Continuous-Mode) | `"c"` | `0` | integer | Binary input continuous mode setting
-| [HomeKit Clients](#HomeKit-Clients) | `"h"` | `12` | integer | Maximum number of simultaneous HomeKit Clients
-| [Invert Status LED](#Invert-status-LED-signal) | `"i"` | `1` | integer | Invert status LED GPIO and open-drain options
-| [I2C Bus](#I2C-Bus) | `"ic"` | none | array | I2C bus declaration
-| [MCP23017 Interface](#MCP23017-Interface) | `"mc"` | none | array | MCP23017 GPIO Expansion interface
-| [GPIOs Configuration Array](#GPIOs-Configuration-Array) | `"io"` | none | array | Array to declare all GPIO behaviors
-| [NTP Server](#NTP-Server) | `"ntp"` | Gateway IP Address | string | NTP Server to get current date and time
-| [Timezone](#Timezone) | `"tz"` | `"UTC0"` | string | Timezone to set internal clock
-| [Timetable Actions](#Timetable-Actions) | `"tt"` | none | array | Actions that occur when configured time and date
-| [Status LED GPIO](#Status-LED) | `"l"` | none | integer | GPIO pin for status LED
-| [Setup mode timeout](#Setup-Mode-Timer) | `"m"` | `0` | integer | Time after boot setup mode can be invoked
-| [Hostname](#Custom-Hostname) | `"n"` | `"HAA-XXXXXX"` | string | Set a custom hostname in DHCP option
-| [Log output](#Log-output) | `"o"` | `0` | integer | UART and network log output type
-| [Log server](#Log-server) | `"ot"` | `"255.255.255.255:45678"` | string | Host and port to send UDP network logs
-| [Ping Action Period](#Ping-Action-Period) | `"pt"` | `5` | float | Time between ping actions
-| [Ping Gateway Watchdog](#Ping-Gateway-Watchdog) | `"w"` | disabled | integer | Network watchdog action
-| [Software PWM Frequency](#Software-PWM-Frequency) | `"q"` | `305` | integer | Set a custom software PWM frequency
-| [Hardware PWM Frequency](#Hardware-PWM-Frequency) | `"y"` | `[5000,5000,...]` | array | Set custom hardware PWM frequencies
-| [Zero Cross GPIO](#Zero-Cross-GPIO) | `"zc"` | none | array | Configure Zero-Cross GPIO
-| [HAA Setup Service](#HAA-Setup-Service) | `"s"` | `1` | integer | Set accessory number where HAA Setup Service will be
-| [UART Configuration](#UART-Configuration) | `"r"` | none | array | UART configuration settings
-| [IR Configuration](#Infra-red-Configuration) | `"t"`<br>`"j"`<br>`"x"`<br>`"p"` | none | integer<br>integer<br>integer<br>string | Infra-red configuration settings
-| [Serial Number Prefix](#Serial-Number-Prefix) | `"sn"` | `XXXXXX-<Acc#>` | string | Customise serial number provided to HomeKit on pairing
-| [WiFi Sleep Mode](#WiFi-Sleep-Mode) | `"d"` | `1` | integer | Select WiFi Sleep mode for power save (Only ESP32 models)
-| [WiFi Bandwidth 40MHz](#WiFi-Bandwidth-40MHz) | `"dt"` | `0` | integer | Enable Wifi bandwidth 40MHz (Only ESP32 models)
-| [mDNS TTL](#HomeKit-mDNS-TTL) | `"ttl"` | `[4500,2250]` | array | mDNS configuration
-| [Unsecure HomeKit Rest API](#Enable-Unsecure-HomeKit-rest-API) | `"u"` | `0` | integer | Enable / Disable HomeKit unencrypted Rest API
-| [Setup Mode Toggle Count](#Setup-Mode-Toggle-Count) | `"z"` | `8` | integer | Count of times I/O must be toggled to enter setup mode
+| [Invoke setup mode](#buttons-to-invoke-setup-mode) | `"b"` | none | array | Inputs that can be used to enter setup mode
+| [Boot delay](#boot-delay) | `"v"` | `0` | float | Set delay in seconds at boot
+| [Initial delay](#initial-delay) | `"cd"` | `0` | float | Set delay in seconds before first service creation
+| [HomeKit Device Category](#homekit-device-category) | `"ct"` | none | integer | Customized device category
+| [Gratuitous ARP Period](#gratuitous-arp-period) | `"e"` | `285` | float | Set a custom Gratuitous ARP packet period
+| [Binary Input Filter](#binary-input-filter) | `"f"` | `10` | integer | Binary input debounce filter
+| [Binary Input Continuous Mode](#binary-input-continuous-mode) | `"c"` | `0` | integer | Binary input continuous mode setting
+| [HomeKit Clients](#homekit-clients) | `"h"` | `12` | integer | Maximum number of simultaneous HomeKit Clients
+| [Invert Status LED](#invert-status-led-signal) | `"i"` | `1` | integer | Invert status LED GPIO and open-drain options
+| [I2C Bus](#i2c-bus) | `"ic"` | none | array | I2C bus declaration
+| [MCP23017 Interface](#mcp23017-interface) | `"mc"` | none | array | MCP23017 GPIO Expansion interface
+| [GPIOs Configuration Array](#gpios-configuration-array) | `"io"` | none | array | Array to declare all GPIO behaviors
+| [NTP Server](#ntp-server) | `"ntp"` | Gateway IP Address | string | NTP Server to get current date and time
+| [Timezone](#timezone) | `"tz"` | `"UTC0"` | string | Timezone to set internal clock
+| [Timetable Actions](#timetable-actions) | `"tt"` | none | array | Actions that occur when configured time and date
+| [Status LED GPIO](#status-led) | `"l"` | none | integer | GPIO pin for status LED
+| [Setup mode timeout](#setup-mode-timer) | `"m"` | `0` | integer | Time after boot setup mode can be invoked
+| [Hostname](#custom-hostname) | `"n"` | `"HAA-XXXXXX"` | string | Set a custom hostname in DHCP option
+| [Log output](#log-output) | `"o"` | `0` | integer | UART and network log output type
+| [Log server](#log-server) | `"ot"` | `"255.255.255.255:45678"` | string | Host and port to send UDP network logs
+| [Ping Action Period](#ping-action-period) | `"pt"` | `5` | float | Time between ping actions
+| [Ping Gateway Watchdog](#ping-gateway-watchdog) | `"w"` | disabled | integer | Network watchdog action
+| [Software PWM Frequency](#software-pwm-frequency) | `"q"` | `305` | integer | Set a custom software PWM frequency
+| [Hardware PWM Frequency](#hardware-pwm-frequency) | `"y"` | `[5000,5000,...]` | array | Set custom hardware PWM frequencies
+| [Zero Cross GPIO](#zero-cross-gpio) | `"zc"` | none | array | Configure Zero-Cross GPIO
+| [HAA Setup Service](#haa-setup-service) | `"s"` | `1` | integer | Set accessory number where HAA Setup Service will be
+| [UART Configuration](#uart-configuration) | `"r"` | none | array | UART configuration settings
+| [IR Configuration](#infra-red-configuration) | `"t"`<br>`"j"`<br>`"x"`<br>`"p"` | none | integer<br>integer<br>integer<br>string | Infra-red configuration settings
+| [Serial Number Prefix](#cerial-number-prefix) | `"sn"` | `XXXXXX-<Acc#>` | string | Customise serial number provided to HomeKit on pairing
+| [WiFi Sleep Mode](#wifi-sleep-mode) | `"d"` | `1` | integer | Select WiFi Sleep mode for power save (Only ESP32 models)
+| [WiFi Bandwidth 40MHz](#wifi-bandwidth-40mhz) | `"dt"` | `0` | integer | Enable Wifi bandwidth 40MHz (Only ESP32 models)
+| [mDNS TTL](#homekit-mdns-ttl) | `"ttl"` | `[4500,2250]` | array | mDNS configuration
+| [Unsecure HomeKit Rest API](#enable-unsecure-homekit-rest-api) | `"u"` | `0` | integer | Enable / Disable HomeKit unencrypted Rest API
+| [Setup Mode Toggle Count](#setup-mode-toggle-count) | `"z"` | `8` | integer | Count of times I/O must be toggled to enter setup mode
 <!-- markdownlint-enable MD013 -->
 
 Each of the above configuration options are described below, along with their
@@ -662,7 +662,9 @@ When this option is added to the general configuration the device will monitor
 the network by performing an ICMP ping to the gateway every second.
 If the configurable number of consecutive ping failures occur then the device
 will start the connection process again.
-This feature is disabled by default.
+
+This feature is disabled by default. If enable, default [Gratuitous ARP](#gratuitous-arp-period) will be disabled. 
+To enable [Gratuitous ARP](#gratuitous-arp-period), it must be declare explicitly.
 
 **NOTE:** If a value of 0 is used (`"w":0`) then the device will attempt to
 reconnect after the first ping failure.
