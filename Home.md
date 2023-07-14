@@ -84,7 +84,7 @@ To open a new issue, is important to provide all possible information about it:
 - MEPLHAA Script.
 - HAA version.
 - iOS/iPadOS version.
-- A .txt file with logs. Read [how to capture logs from your device](https://github.com/RavenSystem/esp-homekit-devices/wiki/Build-instructions#capture-logs)
+- A .txt file with logs. Read [how to capture logs from your device](build-instructions#capture-logs)
 - Screen-shots or videos showing issue.
 
 If a new issue is opened without those standards, it will be ignored, moved to discussions, or deleted, depending on my mood at the moment.
