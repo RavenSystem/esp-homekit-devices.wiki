@@ -6,8 +6,8 @@ The MEPLHAA script has two sections:
 
 | Section | Key | Description |
 |---------|:-----:|-------------|
-| [Config](General-Configuration) | `"c"` | Section containing all the objects & name / value pairs for configuration of the device |
-| [Accessories](Accessory-Configuration) | `"a"` | Section containing all the accessory objects controlled by the device |
+| [Config](general-configuration) | `"c"` | Section containing all the objects & name / value pairs for configuration of the device |
+| [Accessories](accessory-configuration) | `"a"` | Section containing all the accessory objects controlled by the device |
 
 ## MEPLHAA Layout
 
@@ -24,7 +24,7 @@ The MEPLHAA script is made of up two distinct sections:
 }
 ```
 
-Refer to the [Config](General-Configuration) and [Accessories](Accessory-Configuration)
+Refer to the [Config](general-configuration) and [Accessories](accessory-configuration)
 for details on the options available for each of these sections.
 
 _**MEPLHAA script can be written in multiple lines, but it is highly recommended to use
@@ -33,16 +33,16 @@ device memory.**_
 
 **NOTE: _If you make changes in your MEPLHAA script that involve accessory types,
 number of used accessories or change the order of them, you must check
-[Reset HomeKit ID](Setup-Mode#Reset-HomeKit-ID) from within setup mode
+[Reset HomeKit ID](setup-mode#reset-homeKit-id) from within setup mode
 and remove your device from HomeKit; and then you must pair it again._**
 
-**[See here some examples and templates](HAA-Templates)**
+**[See here some examples and templates](haa-templates)**
 
 Also, you can use the deprecated tool [Maximilian Beck](https://github.com/glumb) developed:
 
 **[MEPLHAA Configurator Tool (Deprecated)](https://github.com/glumb/haa-configurator)**
 
 Not all keys are mandatory, and default values will be applied when optional
-keys are not present. You can use a [JSON validator](https://duckduckgo.com/?q=json+validator)
+keys are not present. You can use a [JSON validator](https://codebeautify.org/jsonvalidator)
 to check your MEPLHAA script.
 
