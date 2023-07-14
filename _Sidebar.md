@@ -1,4 +1,4 @@
-[Home](Home)
+[Home](home)
 
 **Development**<br>
 [Releases](https://github.com/RavenSystem/esp-homekit-devices/releases)<br>
