@@ -2,49 +2,49 @@
 
 **Development**<br>
 [Releases](https://github.com/RavenSystem/esp-homekit-devices/releases)<br>
-[Build Instructions](Build-Instructions)<br>
+[Build Instructions](build-instructions)<br>
 
 **Home Accessory Architect**<br>
-[Home Accessory](Home-Accessory-Architect)<br>
-[Installation](Installation)<br>
-[Setup Mode](Setup-Mode)<br>
-[HAA Home Manager App](HAA-Home-Manager)<br>
+[Home Accessory](home-accessory-architect)<br>
+[Installation](installation)<br>
+[Setup Mode](setup-mode)<br>
+[HAA Home Manager App](haa-home-manager)<br>
 
 **Configuration**<br>
-[About](Configuration)<br>
-[General](General-Configuration)<br>
-| [GPIOs Configuration](GPIOs-Configuration)<br>
-[Accessory](Accessory-Configuration)<br>
-| [Actions](Accessory-Configuration#Actions)<br>
+[About](configuration)<br>
+[General](general-configuration)<br>
+| [GPIOs Configuration](gpios-configuration)<br>
+[Accessory](accessory-configuration)<br>
+| [Actions](accessory-configuration#actions)<br>
 
-**Service [Types](Service-Types)**<br>
-[Air Quality](Air-Quality)<br>
-[Battery](Battery)<br>
-[Data History](Data-History)<br>
-[Fan](Fan)<br>
-[Free Monitor](Free-Monitor)<br>
-[Garage Door](Garage-Door)<br>
-[HAA iAirZoning](HAA-iAirZoning)<br>
-[Heater Cooler](HeaterCooler)<br>
-[Humidifier](Humidifier)<br>
-[Light Sensor](Light-Sensor)<br>
-[Lightbulb](Lightbulb)<br>
-[Lock Mechanism](Lock-Mechanism)<br>
-[Sensors](Sensors)<br>
-[Power Measure](Power-Measure)<br>
-[Security System](Security-System)<br>
-[Stateless Button & Doorbell](Stateless-Button)<br>
-[Switch & Outlet](Switches)<br>
-[Temperature & Humidity](Temperature-and-Humidity-Sensors)<br>
-[TV Service](TV-Service)<br>
-[Water Valve](Water-Valve)<br>
-[Window Covering](Window-Covering)<br>
+**Service [Types](service-types)**<br>
+[Air Quality](air-quality)<br>
+[Battery](battery)<br>
+[Data History](data-history)<br>
+[Fan](fan)<br>
+[Free Monitor](free-monitor)<br>
+[Garage Door](garage-door)<br>
+[HAA iAirZoning](haa-iairzoning)<br>
+[Heater Cooler](heatercooler)<br>
+[Humidifier](humidifier)<br>
+[Light Sensor](light-sensor)<br>
+[Lightbulb](lightbulb)<br>
+[Lock Mechanism](lock-mechanism)<br>
+[Sensors](sensors)<br>
+[Power Measure](power-measure)<br>
+[Security System](security-system)<br>
+[Stateless Button & Doorbell](stateless-button)<br>
+[Switch & Outlet](switches)<br>
+[Temperature & Humidity](temperature-and-humidity-sensors)<br>
+[TV](tv-service)<br>
+[Water Valve](water-valve)<br>
+[Window Covering](window-covering)<br>
 
 **Other**<br>
-[Migration HAA V12 Merlin](Migration-Guide-for-HAA-V12-Merlin)<br>
-[Devices Database](Devices-Database)<br>
-[Infra-red](HAA-Infra-Red)<br>
+[Migration HAA V12 Merlin](migration-guide-for-haa-v12-merlin)<br>
+[Devices Database](devices-database)<br>
+[Infra-red](haa-infra-red)<br>
 
-[Examples](HAA-Templates)<br>
-[RavenCore v1](RavenCore-v1)<br>
-[TODO List](TODO-List)
+[Examples](haa-templates)<br>
+[RavenCore v1](ravencore-v1)<br>
+[TODO List](todo-list)
