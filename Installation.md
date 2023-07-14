@@ -13,7 +13,7 @@ To use HAA firmware, it is necessary a [compatible chip](https://www.espressif.c
 | [ESP32 S2](https://www.espressif.com/en/products/socs/esp32-s2)  | 2MB | fullhaaboot_esp32_s2.bin
 | [ESP32 S3](https://www.espressif.com/en/products/socs/esp32-s3)  | 2MB | fullhaaboot_esp32_s3.bin
 
-In order to install it, [ESPTool](https://github.com/espressif/esptool) must be installed in your system. [Installation on macOS](https://github.com/RavenSystem/esp-homekit-devices/wiki/Install-ESPTool-on-macOS)
+In order to install it, [ESPTool](https://github.com/espressif/esptool) must be installed in your system. [Installation on macOS](install-esptool-on-macos)
 
 # Installing HAA
 
@@ -53,7 +53,7 @@ http://192.168.4.1:4567
 ```
 
 A setup web page appears showing you all configuration options. Configure them 
-as your needs and click Save. Remember to configure [SPI Flash mode](Setup-Mode#Flash). 
+as your needs and click Save. Remember to configure [SPI Flash mode](setup-mode#flash). 
 
 5. To finish initial setup, click Save button and wait about 10 minutes until
 process finish (While installation is working, device doesn't show anything,
@@ -62,7 +62,7 @@ HomeKit ecosystem using Home App; if there is not script, device will boot in se
 
 **_Note:_** _If installation fails, you must start all process again from step 2._
 
-Accessing [Setup mode](Setup-Mode), you will be able to change configuration or even update 
+Accessing [Setup mode](setup-mode), you will be able to change configuration or even update 
 firmware OTA.
 
 For security reasons, HAA OTA Installer can only install oficial signed firmwares to prevent 
@@ -142,7 +142,7 @@ If you are using a [Third-Party Installation Tool](#third-party-installation-too
 |:-------------|:----------
 | Baudrate     | 115200
 | Flash Size   | 1MB (8Mbit)
-| Flash Mode   | DOUT (See [SPI Flash Modes Database](Flash-Modes-Database))
+| Flash Mode   | DOUT (See [SPI Flash Modes Database](flash-modes-database))
 | SPI Speed    | 40MHz
 | Crystal Freq.| 26M
 | File         | fullhaaboot.bin at `0x0`
@@ -153,7 +153,7 @@ If you are using a [Third-Party Installation Tool](#third-party-installation-too
 |:-------------|:----------
 | Baudrate     | 460800
 | Flash Size   | 2MB (16Mbit)
-| Flash Mode   | DIO is the most common
+| Flash Mode   | DIO is the most common (See [SPI Flash Modes Database](flash-modes-database))
 | SPI Speed    | 40MHz or 80MHz
 | Crystal Freq.| 
 | File         | fullhaaboot_esp32... type at `0x0`
@@ -161,7 +161,7 @@ If you are using a [Third-Party Installation Tool](#third-party-installation-too
 # HomeKit setup
 
 Once you configure your MEPLHAA script in Home Accessory Architect firmware using
-its [Setup Mode](Home-Accessory-Architect#setup-mode), you will can pair your
+its [Setup Mode](home-accessory-architect#setup-mode), you will can pair your
 device with HomeKit.
 
 In your iOS device, open Home App and follow normal steps to add a new accessory.
