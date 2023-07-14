@@ -1,4 +1,4 @@
-A battery service with "low battery" threshold. Battery level must be set using [Free Monitor](https://github.com/RavenSystem/esp-homekit-devices/wiki/Free-Monitor) or [Service Notifications](#Service-Notifications).
+A battery service with "low battery" threshold. Battery level must be set using [Free Monitor](free-monitor) or [Service Notifications](#service-notifications).
 
 This service was implemented in firmware version `1.8.0`
 <!-- FIXME: Remove this line after December 2022 -->
@@ -14,12 +14,12 @@ The following configuration is available:
 <!-- markdownlint-disable MD013 -->
 | Section | Key | Description |
 |---------|:-----:|-------------|
-| [Low Battery Threshold](#Low-Battery-Threshold) | `"l"` | Sets low battery threshold value
-| [Actions](#Actions) | `"0"`, `"1"` | The actions performed by the service
-| [Wildcard Actions](#Wildcard-Actions) | `"y[n]"` | Perform an action when an service reaches a target value
-| [Service Notifications](#Service-Notifications) | `"m"` | Notifications sent by another service
-| [Initial Lock State](#Initial-Lock-State) | `"ks"` | Lock state at boot
-| [Service Characteristics](#Service-Characteristics) ||
+| [Low Battery Threshold](#low-battery-threshold) | `"l"` | Sets low battery threshold value
+| [Actions](#actions) | `"0"`, `"1"` | The actions performed by the service
+| [Wildcard Actions](#wildcard-actions) | `"y[n]"` | Perform an action when an service reaches a target value
+| [Service Notifications](#service-notifications) | `"m"` | Notifications sent by another service
+| [Initial Lock State](#initial-lock-state) | `"ks"` | Lock state at boot
+| [Service Characteristics](#service-characteristics) ||
 <!-- markdownlint-enable MD013 -->
 
 Example of a switch with a Battery Service taking values from a Free Monitor Service using ADC pin. Low battery threshold is set to 25%:
@@ -74,7 +74,7 @@ The list of Service Notifications `"m"` values supported are:
 | `-100` to `-1` | Increase battery level
 | `-200` to `-101` | Decrease battery level (-100)
 
-See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
+See the general [Service Notifications](accessory-configuration#service-notifications)
 section for details of how to configure these notifications.
 
 # Wildcard Actions
@@ -86,7 +86,7 @@ The supported list is:
 |:------:|:-----|
 | `"y0"` | Trigger action when service reaches a specific battery level
 
-Refer to [Wildcard Actions](Accessory-Configuration#Wildcard-Actions) for
+Refer to [Wildcard Actions](accessory-configuration#wildcard-actions) for
 more detail.
 
 # Initial Lock State
