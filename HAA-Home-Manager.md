@@ -18,8 +18,6 @@ And even access to some extra features of other HomeKit accessories manufacturer
 
 Using this App, you are able to manage all accessory types that can be build with HAA firmware, and even others from different manufacturers.
 
-https://github.com/RavenSystem/esp-homekit-devices/wiki/Accessory-Types
-
 Requirements:
 - HAA Manager app only works with HomeKit compatible accessories. (TV accessory is not supported).
 - Last HAA firmware version is needed to access to all App features.
