@@ -12,7 +12,7 @@ HomeKit characteristics will be considered (Those that work with stock Apple
 Home App), and custom HomeKit characteristics that use third-party Apps will
 be rejected.
 
-In addition to this firmware, you can obtain [**HAA Home Manager**](HAA-Home-Manager), the perfect App companion
+In addition to this firmware, you can obtain [**HAA Home Manager**](haa-home-manager), the perfect App companion
 to manage your HAA devices, with batch updates, enable setup mode, and other extra features: 
 
 <p align="center"><a href="https://apps.apple.com/app/id1556105121"><img src="https://raw.githubusercontent.com/RavenSystem/ravensystem-media/master/badge-app-store.png"></a></p>
@@ -35,7 +35,7 @@ And don't forget to subscribe to YouTube Channel:
 <!-- markdownlint-enable MD001 -->
 <!-- markdownlint-enable MD013 -->
 
-## [Home Accessory Architect Firmware (RavenCore v2)](Home-Accessory-Architect)
+## [Home Accessory Architect Firmware (RavenCore v2)](home-accessory-architect)
 
 [![downloads](https://img.shields.io/github/downloads/RavenSystem/haa/total.svg)](Home-Accessory-Architect)
 
@@ -47,7 +47,7 @@ Documentation was originally written by [@WizBangCrash](https://github.com/WizBa
 
 ## Community MEPLHAA Scripts
 
-There are many MEPLHAA scripts in [Wiki Database](https://github.com/RavenSystem/esp-homekit-devices/wiki/Devices-Database), but users can submit their own MEPLHAA Scripts here: [MEPLHAA Scripts Collection](https://github.com/RavenSystem/esp-homekit-devices/discussions/categories/json-collection)
+There are many MEPLHAA scripts in [Wiki Database](devices-database), but users can submit their own MEPLHAA Scripts here: [MEPLHAA Scripts Collection](https://github.com/RavenSystem/esp-homekit-devices/discussions/categories/json-collection)
 
 ## Helping and Supporting
 
