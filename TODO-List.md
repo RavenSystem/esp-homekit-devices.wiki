@@ -2,7 +2,9 @@
 
 #### Possible future features:
 
-- ESP32 compatibility.
+- Only ESP32 variants:
+  - HTTPS requests.
+  - MQTT/MQTTS requests.
 
 #### Features that will never be supported:
 
