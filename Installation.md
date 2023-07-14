@@ -161,7 +161,7 @@ If you are using a [Third-Party Installation Tool](#third-party-installation-too
 # HomeKit setup
 
 Once you configure your MEPLHAA script in Home Accessory Architect firmware using
-its [Setup Mode](home-accessory-architect#setup-mode), you will can pair your
+its [Setup Mode](setup-mode), you will can pair your
 device with HomeKit.
 
 In your iOS device, open Home App and follow normal steps to add a new accessory.
