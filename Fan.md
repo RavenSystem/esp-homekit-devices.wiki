@@ -26,7 +26,7 @@ The following configuration is available for fans:
 | [Service Characteristics](#Service-Characteristics) ||
 <!-- markdownlint-enable MD013 -->
 
-# Example of a Sonoff iFan04 script:
+## Example of a Sonoff iFan04 script:
 <!-- markdownlint-disable MD013 -->
 ```json
 {
