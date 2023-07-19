@@ -8,6 +8,8 @@ Setup mode is used to configure the device and you can perform the following, de
 - [Installer Setup](#installer-setup)
 - [Firmware Update](#firmware-update)
 - [Auto OTA Updates](#auto-ota-updates)
+- [WiFi AP](#wifi-ap)
+- [WiFi AP Password](#wifi-ap-password)
 - [WiFi mode](#wifi-mode)
 - [Flash](#spi-flash-mode)
 - [IR/RF Capture GPIO](#irrf-capture-gpio) 
@@ -83,6 +85,22 @@ of the available networks and enter the network password when requested.
 If your SSID is hidden then you can enter its details manually by clicking on the
 `Enter SSID manually` button. You will then be prompted to enter an SSID and a
 password. Make sure you enter both correctly.
+
+# WiFi AP
+
+This option applies only for Setup Mode from HAA Main (White background). For others, WiFi AP can not be disabled.
+
+Enables or disables HAA WiFi Access Point when device is in setup mode.
+
+If device is in setup mode, and it connects to network, HAA WiFi AP will be turned off for security. If you want to keep it enabled, you must set a password.
+
+# WiFi AP Password
+
+This option applies only for Setup Mode from HAA Main (White background). For others, WiFi AP can not have a password.
+
+Set a password to protect HAA WiFi AP. To remove it, disable WiFi AP. 
+
+When a password is defined, HAA WiFi AP will not be disabled when device connects to network.
 
 # Wifi mode
 
