@@ -102,9 +102,9 @@ Set a password to protect HAA WiFi AP. To remove it, disable WiFi AP.
 
 When a password is defined, HAA WiFi AP will not be disabled when device connects to network.
 
-# Wifi mode
+# WiFi mode
 
-Depending of your network, you can select a Wifi mode connection:
+Depending of your network, you can select a WiFi mode connection:
 
 - **Normal**: Device will connect to first available SSID found.
 - **Forced BSSID**: Device will connect only to configured SSID and BSSID, ignoring other 
