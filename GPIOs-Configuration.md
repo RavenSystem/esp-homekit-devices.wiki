@@ -55,8 +55,6 @@ enabling an internal pull-up or pull-down resistor.
 
 Used to set a GPIO disable. This sets GPIO in a high impedance state without any function.
 
-In ESP8266, all user GPIOs (except 9 an 10) are set in this state.
-
 In ESP32 chips, disabled GPIOs must be declared explicitly.
 
 ### Mode `1`. Input:
@@ -64,6 +62,8 @@ In ESP32 chips, disabled GPIOs must be declared explicitly.
 `[ [ gpios ], mode, pull-up/down ]`
 
 Used to set a GPIO as input, needed for some drivers. This mode is not the proper to use with buttons, switches, or any other binary sensor. For those, use mode `6`.
+
+In ESP8266, all user GPIOs (except 9 an 10) are set as INPUT at boot because disabling them can cause some hardware issues.
 
 ### Modes `2`, `3`, `4` and `5`. Output options:
 
