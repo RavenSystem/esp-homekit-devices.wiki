@@ -49,7 +49,7 @@ boot to perform it.
 Additionally, you can declare a [physical method to enter setup mode](general-configuration#buttons-to-invoke-setup-mode).
 
 **If the device's configured WiFi network is unavailable** when entering setup mode
-it will switch to AP mode and you will need to connect directly to it via the
+it will switch to AP mode if it is enabled and you will need to connect directly to it via the
 generated SSID e.g. `HAA-XXXXXX` (where XXXXXX are the last six characters of
 its Ethernet MAC address), and then open URL in a web browser:
 
@@ -85,6 +85,8 @@ of the available networks and enter the network password when requested.
 If your SSID is hidden then you can enter its details manually by clicking on the
 `Enter SSID manually` button. You will then be prompted to enter an SSID and a
 password. Make sure you enter both correctly.
+
+If you change WiFi Network, HAA WiFi AP will be enabled automatically, and its password will be removed.
 
 # WiFi AP
 
