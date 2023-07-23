@@ -10,7 +10,8 @@ Setup mode is used to configure the device and you can perform the following, de
 - [Auto OTA Updates](#auto-ota-updates)
 - [WiFi AP](#wifi-ap)
 - [WiFi AP Password](#wifi-ap-password)
-- [WiFi mode](#wifi-mode)
+- [WiFi Mode](#wifi-mode)
+- [Current](#current-configured-wifi)
 - [Flash](#spi-flash-mode)
 - [IR/RF Capture GPIO](#irrf-capture-gpio) 
 - [Change WiFi Network](#change-wifi-network)
@@ -104,7 +105,7 @@ Set a password to protect HAA WiFi AP. To remove it, disable WiFi AP.
 
 When a password is defined, HAA WiFi AP will not be disabled when device connects to network.
 
-# WiFi mode
+# WiFi Mode
 
 Depending of your network, you can select a WiFi mode connection:
 
@@ -123,10 +124,16 @@ HAA will be unresponsive over Wifi about 2 seconds when it is performing a Wifi 
 - **Roaming at boot**: device will scan for Wifi networks at boot connecting to BSSID with best RSSI; 
 and when it disconnects, it will connect only to BSSID that found at boot.
 
+If you change WiFi Mode, HAA WiFi AP will be enabled automatically, and its password will be removed.
+
 ## Reconnecting to WiFi Network
 
 If the WiFi network becomes unreachable, the device will continually retry its
 connection until it becomes available again.
+
+# Current Configured WiFi
+
+This shows current SSID and BSSID configured on device. If there is not any WiFi network configured, it will show NONE.
 
 # Inputting Configuration
 
