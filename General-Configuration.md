@@ -248,10 +248,10 @@ Only for ESP32 models.
 | Key | Value | Description |
 |:----:|:-----:|:---|
 | `"y"` | `[ freq_0, freq_1, ... ]` | Array of frequencies for each PWM timer
-| |`1` to `10000` | **5000 Hz (_default_)**
+| |`1` to `29000` | **5000 Hz (_default_)**
 
 This option enables the setting of custom hardware PWM frequencies in Hz for each PWM timer. The value can
-be set from 1 to 10000. The default is 5000 Hz.
+be set from 1Hz to 29KHz. The default is 5KHz.
 
 A custom PWM frequency is predominantly used when controlling lighting. Setting `"y"` 
 to lower values may result in lights blinking very fast.
