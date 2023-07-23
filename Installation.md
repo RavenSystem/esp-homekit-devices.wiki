@@ -13,6 +13,8 @@ To use HAA firmware, it is necessary a [compatible chip](https://www.espressif.c
 | [ESP32 S2](https://www.espressif.com/en/products/socs/esp32-s2)  | 2MB | fullhaaboot_esp32_s2.bin
 | [ESP32 S3](https://www.espressif.com/en/products/socs/esp32-s3)  | 2MB | fullhaaboot_esp32_s3.bin
 
+[ESP Chips Comparative Table](esp-chips)
+
 In order to install it, [ESPTool](https://github.com/espressif/esptool) must be installed in your system. [Installation on macOS](install-esptool-on-macos)
 
 # Installing HAA
