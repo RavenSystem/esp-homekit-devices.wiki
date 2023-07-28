@@ -175,4 +175,4 @@ becomes `"c" : "aAkAiAhAaDbAaDaA"`
 Using the technique above any IR device can be captured and translated into
 an HAA IR `Protocol` and set of IR commands.
 
-[HAA IR ToolKit](https://github.com/GarzaCon/HAA-IR-Toolkit)
+[HAA IR ToolKit](https://ravensystem.github.io/haairtoolkit/)
