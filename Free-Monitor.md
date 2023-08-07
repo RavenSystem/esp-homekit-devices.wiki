@@ -149,9 +149,9 @@ If `Source Number` doesn't need a `Characteristic number`, use a value of `0`. A
 
 ## 10 and 11: ADC
 
-Raw values come from Analog Pin (ADC). Those raw values are from `0` to `1023` for ESP8266, and from `0` to `4095` for ESP32. 
+Raw values come from Analog Pin (ADC). Those raw values are from `0` to `1023`. 
 
-Inverted ADC means that raw value will be `1023 - ADC` for ESP8266 and `4095 - ADC` for ESP32.
+Inverted ADC means that raw value will be `1023 - ADC`.
 
 For ESP32 chips, remember to declare GPIO as ADC into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration), and declare it into `"g":[ GPIO ]` Free Monitor service key.
 
