@@ -121,11 +121,15 @@ feel free to contact them in their GitHub repositories.
 - Shelly Devices OTA Version:
   - Connect to Shelly Wifi hotspot, configure your Wifi network, and search its IP address.
   - Install Tasmota using:
-    - [mgos-to-tasmota](https://github.com/arendst/mgos-to-tasmota)
+    - ESP8266 [mgos-to-tasmota](https://github.com/arendst/mgos-to-tasmota)
+    - ESP32 [mgos32-to-tasmota32](https://github.com/tasmota/mgos32-to-tasmota32)
   - Connect to Tasmota Wifi hotspot, and configure your Wifi network.
   - Install HAA from Tasmota.
 - Tasmota to HAA: Open device IP address in a web browser, go to `Firmware Upgrade` -> `Upgrade by file upload`, and use this file:
-  - [tasmota2haa.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa.bin.gz) (Keep it compressed)
+  - ESP8266 [tasmota2haa.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa.bin.gz) (Keep it compressed)
+  - ESP32:
+    - You need 2 files: `haaboot_esp32...bin` and `otaboot_esp32...bin` from [HAA releases](https://github.com/RavenSystem/haa/releases/latest). Open device IP address in a web browser, go to `Firmware Upgrade -> Upgrade by file upload`, and use first `otaboot_esp32...bin`. If Tasmota firmware is loaded again after reboot, use `otaboot_esp32...bin` instead.
+    - If Tasmota runs in SafeBoot mode, open device IP address in a web browser, go to Firmware Upgrade -> Upgrade by file upload, and use `haaboot_esp32...bin` file from [HAA releases](https://github.com/RavenSystem/haa/releases/latest). When you do a fresh install of HAA using OTA, remember to do a complete power cycle to reboot all additional hardware of device.
 
 **IMPORTANT:** Revert to original firmware using OTA is NOT possible from HAA due to its sign security system and the lack of reflash boot sector feature. A wired connection is needed.
 
