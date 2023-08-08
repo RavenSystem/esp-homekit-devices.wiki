@@ -16,11 +16,11 @@ The following configuration is available:
 <!-- markdownlint-disable MD013 -->
 | Section | Key | Description |
 |---------|:-----:|-------------|
-| [Configuration Data](#Configuration-Data) | `"h"` | Information to configure the service
-| [Polling Time](#Polling-Time) | `"j"` | How often the characteristic value is read
-| [Read on Clock Ready](#Read-on-Clock-Ready) | `"x"` | Read value when HAA clock is ready
-| [Service Notifications](#Service-Notifications) | `"m"` | Notifications sent from another service
-| [Initial Lock State](#Initial-Lock-State) | `"ks"` | Lock state at boot
+| [Configuration Data](#configuration-data) | `"h"` | Information to configure the service
+| [Polling Time](#polling-time) | `"j"` | How often the characteristic value is read
+| [Read on Clock Ready](#read-on-clock-ready) | `"x"` | Read value when HAA clock is ready
+| [Service Notifications](#service-notifications) | `"m"` | Notifications sent from another service
+| [Initial Lock State](#initial-lock-state) | `"ks"` | Lock state at boot
 <!-- markdownlint-enable MD013 -->
 
 # Example
@@ -54,7 +54,7 @@ This array is used to define configuration of service.
 - Characteristic: Index number of characteristic to register. See each service to know them.
 - Blocks: Number of blocks used to store data in DRAM. Each block can store 100 registers, and used about 1KB of DRAM.
 
-Characteristics marked with **\*** will not be saved with each change. However, they must be read using [Polling Time](#Polling-Time) or [Service Notifications](#Service-Notifications).
+Characteristics marked with **\*** will not be saved with each change. However, they must be read using [Polling Time](#polling-time) or [Service Notifications](#service-notifications).
 
 When all blocks are full, oldest values will be overwritten with news.
 
@@ -86,7 +86,7 @@ The list of Service Notifications `"m"` values supported are:
 | :--:|:-----:|:------------|
 | `"v"` | `0` | **Save current characteristic value (_default_)**
 
-See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
+See the general [Service Notifications](accessory-configuration#service-notifications)
 section for details of how to configure these notifications.
 
 # Initial Lock State
