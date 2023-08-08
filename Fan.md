@@ -12,18 +12,18 @@ The following configuration is available for fans:
 <!-- markdownlint-disable MD013 -->
 | Section | Key | Description |
 |---------|:-----:|-------------|
-| [Actions](#Actions) | `"0"`, `"1"`, etc. | The actions performed by the service
-| [Binary Inputs](#Binary-Inputs) | `"b"` | GPIOs that invoke specific actions
-| [Inching Time](Accessory-Configuration#Inching-Time) | `"i"` | Time period before returning service to previous state
-| [State & Status Inputs](#State-and-Status-Inputs) | `"f[n]"` & `"g[n]"` | Inputs that manage service state
-| [ICMP Ping Inputs](#ICMP-Ping-Inputs) | `"q[n]"` & `"p[n]"` | Ping inputs that manage service state
-| [Wildcard Actions](#Wildcard-Actions) | `"y[n]"` | Perform an action when an service reaches a target value
-| [Service Notifications](#Service-Notifications) | `"m"` | Notifications sent by another service
-| [Initial Lock State](#Initial-Lock-State) | `"ks"` | Lock state at boot
-| [Initial State](#Initial-State) | `"s"` | State a switch service enters on boot
-| [Total Speed Steps](#Total-of-Speed-Steps) | `"e"` | Available Speed Steps
-| [Actions on Boot](Accessory-Configuration#Execution-of-Actions-on-Boot) | `"xa"` | Enable / Disable execution of service actions on boot
-| [Service Characteristics](#Service-Characteristics) ||
+| [Actions](#actions) | `"0"`, `"1"`, etc. | The actions performed by the service
+| [Binary Inputs](#binary-inputs) | `"b"` | GPIOs that invoke specific actions
+| [Inching Time](accessory-configuration#inching-time) | `"i"` | Time period before returning service to previous state
+| [State & Status Inputs](#state-and-status-inputs) | `"f[n]"` & `"g[n]"` | Inputs that manage service state
+| [ICMP Ping Inputs](#icmp-ping-inputs) | `"q[n]"` & `"p[n]"` | Ping inputs that manage service state
+| [Wildcard Actions](#wildcard-sctions) | `"y[n]"` | Perform an action when an service reaches a target value
+| [Service Notifications](#service-notifications) | `"m"` | Notifications sent by another service
+| [Initial Lock State](#initial-lock-state) | `"ks"` | Lock state at boot
+| [Initial State](#initial-state) | `"s"` | State a switch service enters on boot
+| [Total Speed Steps](#total-of-speed-steps) | `"e"` | Available Speed Steps
+| [Actions on Boot](accessory-configuration#execution-of-actions-on-boot) | `"xa"` | Enable / Disable execution of service actions on boot
+| [Service Characteristics](#service-characteristics) ||
 <!-- markdownlint-enable MD013 -->
 
 ### Example of a Sonoff iFan03 script:
@@ -63,11 +63,11 @@ fan control GPIO lines to adjust its speed.
 <!-- markdownlint-disable MD013 -->
 | Key | Action | Description |
 |:----:|:-------|:------------|
-| `"0"` | Off | The default action after boot unless the [Initial State](#Initial-State) has been set
+| `"0"` | Off | The default action after boot unless the [Initial State](#initial-state) has been set
 | `"1"` | On |
 <!-- markdownlint-enable MD013 -->
 
-A fan has two actions. The [Binary Outputs](Accessory-Configuration#Binary-Outputs)
+A fan has two actions. The [Binary Outputs](accessory-configuration#binary-outputs)
 `"r": [ ]` for each should be configured to attain the desired state.
 
 # Total of Speed Steps
@@ -104,14 +104,14 @@ The list of Service Notifications `"m"` values supported are:
 | `-200` to `-101` | Decrease fan target speed (-100)
 | `-201` | Reset inching timer
 
-See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
+See the general [Service Notifications](accessory-configuration#service-notifications)
 section for details of how to configure these notifications.
 
 # Binary Inputs
 
 Binary Inputs `"b"` are supported by this service.
 
-See [Binary Inputs](Accessory-Configuration#Binary-Inputs) for
+See [Binary Inputs](accessory-configuration#binary-inputs) for
 details on how to define this mandatory option.
 
 # State and Status Inputs
@@ -127,7 +127,7 @@ The supported list is:
 | `"g0"` | Set service state to _Off_
 | `"g1"` | Set service state to _On_
 
-Refer to [State Inputs](Accessory-Configuration#Fixed-State-Inputs) for
+Refer to [State Inputs](accessory-configuration#fixed-state-inputs) for
 more detail and examples.
 
 # ICMP Ping Inputs
@@ -143,7 +143,7 @@ The supported list is:
 | `"q0"` | Set service state to _Off_
 | `"q1"` | Set service state to _On_
 
-Refer to [ICMP Ping Inputs](Accessory-Configuration#ICMP-Ping-Inputs) for
+Refer to [ICMP Ping Inputs](accessory-configuration#icmp-ping-inputs) for
 more detail.
 
 # Wildcard Actions
@@ -155,11 +155,11 @@ The supported list is:
 |:------:|:-----|
 | `"y0"` | Trigger action when accessory reaches a specific fan speed
 
-Wildcard actions cam be mapped to each of the [Speed Steps](#Speed-Step).
+Wildcard actions cam be mapped to each of the [Speed Steps](#speed-step).
 For example, if a Total of `3` Speed Steps have been defined (`"e":3`) then wildcard actions
 can be set for `1`, `2` and `3`.
 
-Refer to [Wildcard Actions](Accessory-Configuration#Wildcard-Actions) for
+Refer to [Wildcard Actions](accessory-configuration#wildcard-actions) for
 more detail.
 
 # Initial Lock State
@@ -176,7 +176,7 @@ The Initial Lock State about Service and Physical controls.
 # Initial State
 
 The Initial State key is supported by this service.
-Refer to [Initial State](Accessory-Configuration#Initial-State) for details
+Refer to [Initial State](accessory-configuration#initial-state) for details
 of the available values.
 
 # Service Characteristics
