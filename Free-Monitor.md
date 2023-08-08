@@ -16,24 +16,24 @@ The following configuration is available:
 <!-- markdownlint-disable MD013 -->
 | Section | Key | Description |
 |---------|:-----:|-------------|
-| [Free Monitor Type](#Free-Monitor-Type) | `"n"` | Type of source
-| [Target HomeKit Characteristic](#Target-HomeKit-Characteristic) | `"tg"` | Characteristic of other service that receives Free Monitor value
-| [GPIO](#GPIO) | `"g"` | Declarations used by Pulse Type or ADC
-| [I2C Data](#I2C-Data) | `"ic"` | Declarations to connect to target I2C device
-| [I2C Initial Commands](#I2C-Initial-Commands) | `"in"` | Declarations used by I2C to init connected hardware
-| [I2C Trigger Command](#I2C-Trigger-Command) | `"it"` | Declarations used by I2C to configure trigger command
-| [I2C Value Offset](#I2C-Value-Offset) | `"io"` | Offset added to read value
-| [Buffer Limits](#Buffer-Limits) | `"bl"` | Length limits of receive data
-| [Patterns](#Patterns) | `"pt"` | Pattern filters
-| [Data Format](#Data-Format) | `"dt"` | Byte format of read value
-| [Value Factor](#Factor-and-Offset) | `"ff"` | Value factor adjustment
-| [Value Offset](#Factor-and-Offset) | `"fo"` | Value offset adjustment
-| [Value Limits](#Value-Limits) | `"l"` | Array to set lower and upper limits
-| [Polling Time](#Polling-Time) | `"j"` | Frequency value is read
-| [Service Notifications](#Service-Notifications) | `"m"` | Notifications received from another service
-| [Initial Lock State](#Initial-Lock-State) | `"ks"` | Lock state at boot
-| [Wildcard Actions](#Wildcard-Actions) | `"y[n]"` | Perform an action when service reaches a target value
-| [Service Characteristics](#Service-Characteristics) ||
+| [Free Monitor Type](#free-monitor-type) | `"n"` | Type of source
+| [Target HomeKit Characteristic](#target-homeKit-characteristic) | `"tg"` | Characteristic of other service that receives Free Monitor value
+| [GPIO](#gpio) | `"g"` | Declarations used by Pulse Type or ADC
+| [I2C Data](#i2c-data) | `"ic"` | Declarations to connect to target I2C device
+| [I2C Initial Commands](#i2c-initial-commands) | `"in"` | Declarations used by I2C to init connected hardware
+| [I2C Trigger Command](#i2c-trigger-command) | `"it"` | Declarations used by I2C to configure trigger command
+| [I2C Value Offset](#i2c-value-offset) | `"io"` | Offset added to read value
+| [Buffer Limits](#buffer-limits) | `"bl"` | Length limits of receive data
+| [Patterns](#patterns) | `"pt"` | Pattern filters
+| [Data Format](#data-format) | `"dt"` | Byte format of read value
+| [Value Factor](#factor-and-offset) | `"ff"` | Value factor adjustment
+| [Value Offset](#factor-and-offset) | `"fo"` | Value offset adjustment
+| [Value Limits](#value-limits) | `"l"` | Array to set lower and upper limits
+| [Polling Time](#polling-iime) | `"j"` | Frequency value is read
+| [Service Notifications](#service-notifications) | `"m"` | Notifications received from another service
+| [Initial Lock State](#initial-lock-state) | `"ks"` | Lock state at boot
+| [Wildcard Actions](#wildcard-actions) | `"y[n]"` | Perform an action when service reaches a target value
+| [Service Characteristics](#service-characteristics) ||
 
 # Free Monitor Type
 
@@ -41,32 +41,32 @@ This service can get data from different source types. This key indicates that t
 
 |  Key  | Value | Description |
 | :----:|:-----:|:------------|
-| `"n"` |  `1`  | [Free](#1-Free) **(_default_)**
-|       |  `2`  | [Pulse Frequency](#2-Pulse-Frequency)
-|       |  `3`  | [Pulse Width](#3-Pulse-Width)
-|       |  `5`  | [Math Operations](#5-Math-Operations)
-|       |  `10` | [ADC](#10-and-11-ADC)
-|       |  `11` | [Inverted ADC](#10-and-11-ADC)
-|       |  `15` | [Network request with text response](#15-16-and-17-Network-Requests)
-|       |  `16` | [Network request with text response and patterns filter](#15-16-and-17-Network-Requests)
-|       |  `17` | [Network request with binary response and patterns filter](#15-16-and-17-Network-Requests)
-|       |  `20` | [I2C](#20-and-21-I2C)
-|       |  `21` | [I2C with Trigger](#20-and-21-I2C)
+| `"n"` |  `1`  | [Free](#1-free) **(_default_)**
+|       |  `2`  | [Pulse Frequency](#2-pulse-frequency)
+|       |  `3`  | [Pulse Width](#3-pulse-width)
+|       |  `5`  | [Math Operations](#5-math-operations)
+|       |  `10` | [ADC](#10-and-11-adc)
+|       |  `11` | [Inverted ADC](#10-and-11-adc)
+|       |  `15` | [Network request with text response](#15-16-and-17-network-requests)
+|       |  `16` | [Network request with text response and patterns filter](#15-16-and-17-network-requests)
+|       |  `17` | [Network request with binary response and patterns filter](#15-16-and-17-network-requests)
+|       |  `20` | [I2C](#20-and-21-i2c)
+|       |  `21` | [I2C with Trigger](#20-and-21-i2c)
 |       |  `23` | [UART Receiver with binary response](#23-24-and-25-uart-receiver)
 |       |  `24` | [UART Receiver with binary response and patterns filter](#23-24-and-25-uart-receiver)
 |       |  `25` | TO-DO [UART Receiver with text response and patterns filter](#23-24-and-25-uart-receiver)
 
 ## 1: Free
 
-Default type. This does not read values from any source. Raw values are sent from other services using [Service Notifications](#Service-Notifications).
+Default type. This does not read values from any source. Raw values are sent from other services using [Service Notifications](#service-notifications).
 
 ## 2: Pulse Frequency
 
-Raw value is the frequency, in Hertz, that selected GPIO changes the defined state. That change can be from LOW to HIGH, from HIGH to LOW, or both. See [GPIO](#GPIO).
+Raw value is the frequency, in Hertz, that selected GPIO changes the defined state. That change can be from LOW to HIGH, from HIGH to LOW, or both. See [GPIO](#gpio).
 
 ## 3: Pulse Width
 
-Raw value is the duration, in microseconds, of a received pulse, direct or inverted. An optional GPIO can be declared to send a pulse of 20us before read raw value. See [GPIO](#GPIO).
+Raw value is the duration, in microseconds, of a received pulse, direct or inverted. An optional GPIO can be declared to send a pulse of 20us before read raw value. See [GPIO](#gpio).
 
 Example of a Occupancy Sensor service with Free Monitor reading values from a HC-SR04 Ultrasonic sensor using trigger with GPIO 4 and Echo with GPIO 5 and a threshold of 300cm:
 ```json
@@ -190,11 +190,11 @@ For ESP32 chips, remember to declare GPIO as ADC into `"io":[...]` array. See [G
 
 ## 15, 16 and 17: Network Requests
 
-This service can send a network request and read the network response. To request, action `0` must be used with an array of [Network Request Actions](https://github.com/RavenSystem/esp-homekit-devices/wiki/Accessory-Configuration#send-network-request-actions).
+This service can send a network request and read the network response. To request, action `0` must be used with an array of [Network Request Actions](accessory-configuration#send-network-request-actions).
 
 Response of types `15` and `16` will be processed as text, allowing signed and decimals values. Read raw value will begin at first numeric character found into the received payload.
 
-Response of type `17` will be processed as bytes, and [Data Format](#Data-Format) is mandatory.
+Response of type `17` will be processed as bytes, and [Data Format](#data-format) is mandatory.
 
 When patterns filter is used, value will be search after filter.
 
@@ -204,30 +204,30 @@ When several network requests are declared, raw value will be last valid value r
 
 It is possible to get raw values from I2C devices. It is necessary to know how I2C device works and what register addresses are needed.
 
-Declaration of [Free Monitor Type](#Free-Monitor-Type) is not necessary when this type is used.
+Declaration of [Free Monitor Type](#free-monitor-type) is not necessary when this type is used.
 
 Requirements are:
-- [I2C Bus declaration](https://github.com/RavenSystem/esp-homekit-devices/wiki/General-Configuration#I2C-Bus) in [General Configuration](https://github.com/RavenSystem/esp-homekit-devices/wiki/General-Configuration).
-- [I2C Data](#I2C-Data)
-- [Data Format](#Data-Format)
+- [I2C Bus declaration](general-configuration#i2c-bus) in [General Configuration](general-configuration).
+- [I2C Data](#i2c-data)
+- [Data Format](#data-format)
 
 Optional:
-- [I2C Initial Commands](#I2C-Initial-Commands)
-- [I2C Value Offset](#I2C-Value-Offset)
+- [I2C Initial Commands](#i2c-initial-commands)
+- [I2C Value Offset](#i2c-value-offset)
 
 I2C with Trigger:
 This mode will send the specified I2C command to device, and will wait specified time, before read value from I2C bus. It needs additional declarations:
-- [I2C Trigger Command](#I2C-Trigger-Command)
+- [I2C Trigger Command](#i2c-trigger-command)
 
 ## 23, 24 and 25: UART Receiver
 
-Read data from selected UART. Data is defined by [Data Format](#Data-Format) array.
+Read data from selected UART. Data is defined by [Data Format](#data-format) array.
 
 In ESP8266 chips, only `UART0` is available (`UART1` has not RX).
 
 In ESP32 chips, used UART must be selected with `"u":` key. Default is `"u":0`.
 
-In order to work with these types, [UART Configuration](https://github.com/RavenSystem/esp-homekit-devices/wiki/General-Configuration#UART-Configuration) is required; and [UART Receiver Lengths](https://github.com/RavenSystem/esp-homekit-devices/wiki/General-Configuration#UART-Receiver-Lengths) is available.
+In order to work with these types, [UART Configuration](general-configuration#uart-configuration) is required; and [UART Receiver Lengths](general-configuration#uart-receiver-lengths) is available.
 
 # Target HomeKit Characteristic
 
@@ -240,7 +240,7 @@ Final value can be copied to any characteristic of any service declared before t
 - `Service` is the target service index. Absolute index or relative index (negative) can be used.
 - `Characteristic` is the target Data History Charateristic.
 
-Value of target characteristic will be overwritten, but no actions will be triggered. Only [HeaterCooler](https://github.com/RavenSystem/esp-homekit-devices/wiki/HeaterCooler) and [Humidifier](https://github.com/RavenSystem/esp-homekit-devices/wiki/Humidifier) will be evaluated. To use actions with other target services, you must use directly Free Monitor [Wildcard Actions](#Wildcard-Actions).
+Value of target characteristic will be overwritten, but no actions will be triggered. Only [HeaterCooler](heatercooler), [Humidifier](humidifier) and [Battery](battery) will be evaluated. To use actions with other target services, you must use directly Free Monitor [Wildcard Actions](#wildcard-actions).
 
 # GPIO
 
@@ -250,15 +250,15 @@ Array that contains GPIO and pulse type, used by Free Monitor Pulse Type. GPIO 1
 "g" : [ GPIO, Type ]
 ```
 
-Remember to declare GPIO as Input into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
+Remember to declare GPIO as Input into `"io":[...]` array. See [GPIOs Configuration](gpios-configuration)
 
-Optionally, an extra GPIO can be declared to send a trigger pulse when [Pulse Width](#3-Pulse-Width) is used. If `trigger GPIO` is inverted, a value of 100 must be added to GPIO number. Example: Inverted GPIO `4` will be `104`.
+Optionally, an extra GPIO can be declared to send a trigger pulse when [Pulse Width](#3-pulse-width) is used. If `trigger GPIO` is inverted, a value of 100 must be added to GPIO number. Example: Inverted GPIO `4` will be `104`.
 
 ```
 "g" : [ GPIO, Type, Trigger GPIO ]
 ```
 
-Remember to declare Trigger GPIO as Output into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
+Remember to declare Trigger GPIO as Output into `"io":[...]` array. See [GPIOs Configuration](gpios-configuration)
 
 | Type | Description |
 |:-----:|:------------|
@@ -281,7 +281,7 @@ All values must be in numeric decimal format:
 "ic" : [ bus, device address, register byte 1, register byte 2, ... ]
 ```
 
-- `bus`: HAA I2C bus. Can be `0` or `1`. See [I2C Bus declaration](https://github.com/RavenSystem/esp-homekit-devices/wiki/General-Configuration#I2C-Bus) in [General Configuration](https://github.com/RavenSystem/esp-homekit-devices/wiki/General-Configuration).
+- `bus`: HAA I2C bus. Can be `0` or `1`. See [I2C Bus declaration](general-configuration#i2c-bus) in [General Configuration](general-configuration).
 - `device address`: I2C address used by device, from `0` to `127`. Many I2C devices have options to customize it.
 - `register bytes`: These are the register bytes used to read the target value. Each register byte is a number from `0` to `255`. If there is not register bytes needed, declare only `bus` and `device address`.
 
@@ -324,7 +324,7 @@ Number of bytes to forward before read raw value bytes.
 | `"io"` | `0` | Set I2C offset to 0 **(_default_)**
 || `0` to `127` | Set I2C offset to specified value in bytes
 
-Raw value, declared in [Data Format](#Data-Format), will begin before offset is applied to read I2C bus data.
+Raw value, declared in [Data Format](#data-format), will begin before offset is applied to read I2C bus data.
 
 # Buffer Limits
 
@@ -455,7 +455,7 @@ The supported list is:
 |:------:|:-----|
 | `"y0"` | Trigger action when service reaches a specific value
 
-Refer to [Wildcard Actions](Accessory-Configuration#Wildcard-Actions) for
+Refer to [Wildcard Actions](accessory-configuration#wildcard-actions) for
 more detail.
 
 # Service Characteristics
