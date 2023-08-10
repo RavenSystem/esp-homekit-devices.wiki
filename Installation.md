@@ -137,7 +137,7 @@ feel free to contact them in their GitHub repositories.
 
 If you are using a [Third-Party Installation Tool](#third-party-installation-tools), it is important that you use these parameters in order to flash device right:
 
-- ESP8266 chips:
+- ESP8266:
 
 | Parameter    | Value
 |:-------------|:----------
@@ -148,7 +148,7 @@ If you are using a [Third-Party Installation Tool](#third-party-installation-too
 | Crystal Freq.| 26M
 | File         | fullhaaboot.bin at `0x0`
 
-- ESP32 chips:
+- ESP32, ESP32-C and ESP32-S:
 
 | Parameter    | Value
 |:-------------|:----------
