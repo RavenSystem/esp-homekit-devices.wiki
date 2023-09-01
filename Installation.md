@@ -144,8 +144,8 @@ If you are using a [Third-Party Installation Tool](#third-party-installation-too
 | Baudrate     | 115200
 | Flash Size   | 1MB (8Mbit)
 | Flash Mode   | DOUT (See [SPI Flash Modes Database](flash-modes-database))
-| SPI Speed    | 40MHz
-| Crystal Freq.| 26M
+| SPI Speed    | 40MHz or 80MHz
+| Crystal Freq.| 26MHz
 | File         | fullhaaboot.bin at `0x0`
 
 - ESP32, ESP32-C and ESP32-S:
@@ -155,8 +155,8 @@ If you are using a [Third-Party Installation Tool](#third-party-installation-too
 | Baudrate     | 460800
 | Flash Size   | 2MB (16Mbit)
 | Flash Mode   | DIO is the most common (See [SPI Flash Modes Database](flash-modes-database))
-| SPI Speed    | 40MHz or 80MHz
-| Crystal Freq.| 40M
+| SPI Speed    | 80MHz or 40MHz
+| Crystal Freq.| 40MHz or 26MHz
 | File         | fullhaaboot_esp32... type at `0x0`
 
 # HomeKit setup
