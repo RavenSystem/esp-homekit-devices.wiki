@@ -144,7 +144,7 @@ If you are using a [Third-Party Installation Tool](#third-party-installation-too
 | Baudrate     | 115200
 | Flash Size   | 1MB (8Mbit)
 | Flash Mode   | DOUT (See [SPI Flash Modes Database](flash-modes-database))
-| SPI Speed    | 40MHz or 80MHz
+| SPI Speed    | 80MHz or 40MHz
 | Crystal Freq.| 26MHz
 | File         | fullhaaboot.bin at `0x0`
 
