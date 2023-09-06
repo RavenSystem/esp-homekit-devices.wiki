@@ -43,11 +43,18 @@ enabling an internal pull-up or pull-down resistor.
 
 |  Pull-up/down  | Description
 |:--------------:|:----------------
-|  `-1`  | Don't apply any pull-up/down setting to GPIO and leave it as SDK init.
+|  `-1`  | Don't apply any pull-up/down setting to GPIO and leave it as SDK init
+| `-11`  | ** Same as `-1`, but enabling glitch filter
 |   `0`  | Floating. Disable internal pull-up and pull-down resistors. __(default)__
 |   `1`  | Enable internal pull-up resistor
 |   `2`  | * Enable internal pull-down resistor
 |   `3`  | * Enable internal pull-up and pull-down resistors
+|  `10`  | ** Same as `0`, but enabling glitch filter
+|  `11`  | ** Same as `1`, but enabling glitch filter.
+|  `12`  | ** Same as `2`, but enabling glitch filter.
+|  `13`  | ** Same as `3`, but enabling glitch filter.
+
+** Glitch filter is only available for ESP32-C and ESP32-S.
 
 ### Mode `0`. Disable:
 
