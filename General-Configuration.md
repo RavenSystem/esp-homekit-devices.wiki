@@ -13,7 +13,7 @@ This section is optional, and default values will be used if you don't use it.
 | [HomeKit Clients](#homekit-clients) | `"h"` | `12` | integer | Maximum number of simultaneous HomeKit Clients
 | [Invert Status LED](#invert-status-led-signal) | `"i"` | `1` | integer | Invert status LED GPIO and open-drain options
 | [I2C Bus](#i2c-bus) | `"ic"` | none | array | I2C bus declaration
-| [MCP23017 Interface](#mcp23017-interface) | `"mc"` | none | array | MCP23017 GPIO Expansion interface
+| [I/O Expanders](#io-expanders) | `"mc"` | none | array | I/O GPIO Expansion interfaces
 | [GPIOs Configuration Array](#gpios-configuration-array) | `"io"` | none | array | Array to declare all GPIO behaviors
 | [NTP Server](#ntp-server) | `"ntp"` | Gateway IP Address | string | NTP Server to get current date and time
 | [Timezone](#timezone) | `"tz"` | `"UTC0"` | string | Timezone to set internal clock
@@ -316,11 +316,15 @@ Example:
 "ic" : [ [ 3, 2, 80, 1, 1 ], [ 13, 14, 500 ] ]
 ```
 
-## MCP23017 Interface
+## IO Expanders
 
-MCP23017 interfaces must declare in configuration section using `"mc"` key. 
-It is an array that contains all connected MCP23017 interfaces. You can connect 
-up to 16 MCP interfaces (8 per I2C bus), having up to 256 extra GPIOs for binary 
+IO Expansion interfaces are used to add extra GPIOs for inputs and outputs. They must declare in configuration section using `"mc"` key. It is an array that contains all connected MCP23017 interfaces.
+
+MCP23017 and Shift Registers are supported:
+
+### MCP23017 Interface
+
+You can connect up to 16 MCP23017 interfaces (8 per I2C bus), having up to 256 extra GPIOs for binary 
 inputs and outputs.
 
 Each MCP23017 interface must be declared with an array:
@@ -351,16 +355,21 @@ use `00000010` in decimal: `2`.
     - `258` : INPUT without internal pull-up resistor. Use this if channel is not used.
     - `259` : INPUT without internal pull-up resistor, inverted logic.
 
-MCP23017 with digital input and output actions:
+### OUTPUT Shift Register
 
-Use `"r":[ pin, value ]` with MCP23017 index and GPIO number. For example: GPIO 4 of channel B of first declared MCP23017 will be `112`.
 
-To call a GPIO from a MCP23017 interface, you must use normal `"r":[ pin, value ]` array. 
-ESP8266 GPIOs are from 0 to 16, but MCP23017 GPIOs are used in this format: `XYY`
-  - X: is the index of MCP interface in MEPLHAA script.
-  - YY: is the number of GPIO, from 00 to 15. Channel A GPIOs are from 00 to 07; and channel B, from 08 to 15.
+### INPUT Shift Register
 
-For example, to set to HIGH GPIO 4 of third declared MCP interface:
+
+
+Use `"r":[ pin, value ]` with I/O expander index and GPIO number. For example: GPIO 12 of first declared IO expander will be `112`.
+
+To call a GPIO from a expansion interface, you must use normal `"r":[ pin, value ]` array. 
+ESP8266 GPIOs are from 0 to 16, but expander GPIOs are used in this format: `XYY`
+  - X: is the index of expansion interface in MEPLHAA script.
+  - YY: is the number of GPIO. (For MCP23017, Channel A GPIOs are from 00 to 07; and channel B, from 08 to 15).
+
+For example, to set to HIGH GPIO 4 of third declared expansion interface:
 ```json
 "r" : [ [ 304 , 1 ] ]
 ```
