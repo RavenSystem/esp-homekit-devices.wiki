@@ -54,7 +54,9 @@ enabling an internal pull-up or pull-down resistor.
 |  `12`  | ** Same as `2`, but enabling glitch filter.
 |  `13`  | ** Same as `3`, but enabling glitch filter.
 
-** **Glitch filter is only available for ESP32-C and ESP32-S.** They feature hardware filters to remove unwanted glitch pulses from the **INPUT GPIO**, which can help reduce false triggering of the interrupt and prevent a noise being routed to the peripheral side. Each GPIO can be configured with a glitch filter, which can be used to filter out pulses shorter than two sample clock cycles.
+#### Glitch Filter
+
+** Glitch filter is only available for ESP32-C and ESP32-S. They feature hardware filters to remove unwanted glitch pulses from the **INPUT GPIO**, which can help reduce false triggering of the interrupt and prevent a noise being routed to the peripheral side. Each GPIO can be configured with a glitch filter, which can be used to filter out pulses shorter than two sample clock cycles.
 
 ### Mode `0`. Disable:
 
