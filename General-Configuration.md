@@ -176,7 +176,7 @@ pressed.
 
 ## Flex Input Filter
 
-* It is only available in ESP32-C6.
+_Only available in ESP32-C6._
 
 Chip provides 8 hardware flexible input filters, whose duration is configurable. Each of them can be applied to any input GPIO. However, applying multiple filters to the same GPIO does not make difference from one.
 
