@@ -186,7 +186,7 @@ Chip provides 8 hardware flexible input filters, whose duration is configurable.
 
 - `GPIO`: Number of GPIO to apply filter.
 - `Width`: Width time in nanoseconds (Integer). 
-- `Threshold `: Threshold time in nanoseconds (Integer). 
+- `Threshold`: Threshold time in nanoseconds (Integer). 
 
 During window Width, any pulse whose width is shorter than window Threshold will be discarded. Please note that you can not set Threshold time bigger than Width time.
 
