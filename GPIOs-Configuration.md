@@ -84,7 +84,7 @@ In ESP8266, all user GPIOs (except 9 an 10) are set as INPUT at boot because dis
 
 ### Mode `6`. Input only with binary input (button/switch) support
 
-If MCP23017 interfaces are used, remember to use hundreds to select MCP23017 of GPIO. For example, GPIO 6 of first MCP23017 will be `106`.
+If expansion interfaces are used, remember to use hundreds to select expander of GPIO. For example, GPIO 6 of first I/O Expander will be `106`.
 
 `[ [ gpios ], mode, pull-up/down, button mode, button filter ]`
 
