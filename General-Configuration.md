@@ -180,12 +180,12 @@ pressed.
 | `"c"` | `0` | **Disable (_default_)**
 |  | `1` | Enable
 
-By default, Binary Input Continuous Mode is not used because HAA uses ISRs (Hardware interruptions) to detect changes in input GPIOs. But there are some GPIOs that don't allow hardware interruptions, like GPIO 16 of ESP8266. Use of MCP23017 interfaces as input are incompatible with interruptions too, and GPIOs using pulse mode. In these cases, it is needed to enable Continuous Mode to avoid use of hardware interruptions.
+By default, Binary Input Continuous Mode is not used because HAA uses ISRs (Hardware interruptions) to detect changes in input GPIOs. But there are some GPIOs that don't allow hardware interruptions, like GPIO 16 of ESP8266. Use of I/O expanders as input are incompatible with interruptions too, and GPIOs using pulse mode. In these cases, it is needed to enable Continuous Mode to avoid use of hardware interruptions.
 
 To summarize, Binary Input Continuous Mode must be enable for any of these cases:
 - Using a GPIO as input button/switch that doesn't allow ISR, like GPIO 16 of ESP8266.
 - Using a GPIO as input button/switch with pulse mode.
-- Using a channel of MCP23017 interface as inputs buttons/switches.
+- Using an expansion interface as inputs buttons/switches.
 
 ## Custom Hostname
 
@@ -318,14 +318,14 @@ Example:
 
 ## IO Expanders
 
-IO Expansion interfaces are used to add extra GPIOs for inputs and outputs. They must declare in configuration section using `"mc"` key. It is an array that contains all connected MCP23017 interfaces.
+IO Expansion interfaces are used to add extra GPIOs for inputs and outputs. They must declare in configuration section using `"mc"` key. It is an array that contains all connected expansion interfaces.
 
 MCP23017 and Shift Registers are supported:
 
 ### MCP23017 Interface
 
 You can connect up to 16 MCP23017 interfaces (8 per I2C bus), having up to 256 extra GPIOs for binary 
-inputs and outputs.
+inputs and outputs. I2C bus must be declared to use these interfaces.
 
 Each MCP23017 interface must be declared with an array:
 ```
