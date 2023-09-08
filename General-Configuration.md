@@ -8,7 +8,8 @@ This section is optional, and default values will be used if you don't use it.
 | [Initial delay](#initial-delay) | `"cd"` | `0` | float | Set delay in seconds before first service creation
 | [HomeKit Device Category](#homekit-device-category) | `"ct"` | none | integer | Customized device category
 | [Gratuitous ARP Period](#gratuitous-arp-period) | `"e"` | `285` | float | Set a custom Gratuitous ARP packet period
-| [Binary Input Filter](#binary-input-filter) | `"f"` | `10` | integer | Binary input debounce filter
+| [Binary Software Input Filter](#binary-input-filter) | `"f"` | `10` | integer | Binary input debounce filter
+| [Flex Input Filter](#flex-input-filter) | `"fl"` | none | array | Flex Input Hardware Filter
 | [Binary Input Continuous Mode](#binary-input-continuous-mode) | `"c"` | `0` | integer | Binary input continuous mode setting
 | [HomeKit Clients](#homekit-clients) | `"h"` | `12` | integer | Maximum number of simultaneous HomeKit Clients
 | [Invert Status LED](#invert-status-led-signal) | `"i"` | `1` | integer | Invert status LED GPIO and open-drain options
@@ -167,11 +168,29 @@ To understand more about defining binary inputs refer to
 |:----:|:-----:|:---|
 | "f" | 10 | **Soft debounce (_default_)**
 
-The binary input filter `"f"` can be set to any integer value between 10 (soft)
+The binary software input filter `"f"` can be set to any integer value between 10 (soft)
 and 2550 (hard) to avoid interference such as debounce from the input when a button
 pressed.
 
-**NOTE: The binary input filter value is used for all binary inputs defined in the MEPLHAA script.**
+**NOTE: The binary software input filter value is used for all binary inputs defined in the MEPLHAA script.**
+
+## Flex Input Filter
+
+* It is only available in ESP32-C6.
+
+Chip provides 8 hardware flexible input filters, whose duration is configurable. Each of them can be applied to any input GPIO. However, applying multiple filters to the same GPIO does not make difference from one.
+
+| Key | Value | Description |
+|:----:|:-----:|:---|
+| `"fl"` | `[ [ GPIO, Width, Threshold ], [ ... ] ]` | Array of flex input filters
+
+- `GPIO`: Number of GPIO to apply filter.
+- `Width`: Width time in nanoseconds (Integer). 
+- `Threshold `: Threshold time in nanoseconds (Integer). 
+
+During window Width, any pulse whose width is shorter than window Threshold will be discarded. Please note that you can not set Threshold time bigger than Width time.
+
+Please note, the glitch filter and flex filter are independent. You can enable both of them for the same GPIO.
 
 ## Binary Input Continuous Mode
 
