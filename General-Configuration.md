@@ -376,10 +376,31 @@ use `00000010` in decimal: `2`.
 
 ### OUTPUT Shift Register
 
+You can connect one shift register, or a daisy-chained group of them, for each 3 GPIOs (or 2 if shift register does not use latch pin). Each shift register can manage up to 100 OUTPUTs (from 0 to 99).
+
+To declare a shift register as OUTPUT, declare it as:
+
+```[ Clock GPIO + 100, Data GPIO, Latch GPIO, Length, Initial values 1, Initial values 2, ... ]```
+
+- `Clock GPIO + 100`: Signal clock. If you want to use GPIO 5, this will be `105`.
+- `Data GPIO`: Pin to send bit states to shift register.
+- `Latch GPIO`: Pin to send order to activate sent data. If `Latch GPIO` is not needed, set this as `-1`.
+- `Length`: Numbers of bits/outputs of shift register of daisy-chained group. Maximum value is `100` (from 0 to 99).
+- `Initial values`: Each default value is a 8 bits number that correspondes to initial output states. Default value is `0`.
 
 ### INPUT Shift Register
 
+You can connect one shift register, or a daisy-chained group of them, for each 2 GPIOs. Each shift register can manage up to 100 INPUTs (from 0 to 99).
 
+To declare a shift register as OUTPUT, declare it as:
+
+```[ Clock GPIO + 100, Data GPIO, -2, Length ]```
+
+- `Clock GPIO + 100`: Signal clock. If you want to use GPIO 5, this will be `105`.
+- `Data GPIO`: Pin to send bit states to shift register.
+- `Length`: Numbers of bits/outputs of shift register of daisy-chained group. Maximum value is `100` (from 0 to 99).
+
+### Usage of IO Expander
 
 Use `"r":[ pin, value ]` with I/O expander index and GPIO number. For example: GPIO 12 of first declared IO expander will be `112`.
 
