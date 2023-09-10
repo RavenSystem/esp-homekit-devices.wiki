@@ -374,13 +374,17 @@ use `00000010` in decimal: `2`.
     - `258` : INPUT without internal pull-up resistor. Use this if channel is not used.
     - `259` : INPUT without internal pull-up resistor, inverted logic.
 
+Remember to activate [Binary Input Continuous Mode](#binary-input-continuous-mode) in order to work with INPUTs.
+
 ### OUTPUT Shift Register
 
 You can connect one shift register, or a daisy-chained group of them, for each 3 GPIOs (or 2 if shift register does not use latch pin). Each shift register can manage up to 100 OUTPUTs (from 0 to 99).
 
 To declare a shift register as OUTPUT, declare it as:
 
-```[ Clock GPIO + 100, Data GPIO, Latch GPIO, Length, Initial values 1, Initial values 2, ... ]```
+```json
+[ Clock GPIO + 100, Data GPIO, Latch GPIO, Length, Initial values 1, Initial values 2, ... ]
+```
 
 - `Clock GPIO + 100`: Signal clock. If you want to use GPIO 5, this will be `105`.
 - `Data GPIO`: Pin to send bit states to shift register.
@@ -392,9 +396,13 @@ To declare a shift register as OUTPUT, declare it as:
 
 You can connect one shift register, or a daisy-chained group of them, for each 2 GPIOs. Each shift register can manage up to 100 INPUTs (from 0 to 99).
 
-To declare a shift register as OUTPUT, declare it as:
+Remember to activate [Binary Input Continuous Mode](#binary-input-continuous-mode) in order to work with INPUTs.
 
-```[ Clock GPIO + 100, Data GPIO, -2, Length ]```
+To declare a shift register as INPUT, declare it as:
+
+```json
+[ Clock GPIO + 100, Data GPIO, -2, Length ]
+```
 
 - `Clock GPIO + 100`: Signal clock. If you want to use GPIO 5, this will be `105`.
 - `Data GPIO`: Pin to send bit states to shift register.
