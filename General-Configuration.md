@@ -385,9 +385,9 @@ To declare a shift register as OUTPUT, declare it as:
 [ Clock GPIO + 100, Data GPIO, Latch GPIO, Length, Initial values 1, Initial values 2, ... ]
 ```
 
-- `Clock GPIO + 100`: Signal clock. If you want to use GPIO 5, this will be `105`.
-- `Data GPIO`: Pin to send bit states to shift register.
-- `Latch GPIO`: Pin to send order to activate sent data. If `Latch GPIO` is not needed, set this as `-1`.
+- `Clock GPIO + 100`: Signal clock. If you want to use GPIO 5, this will be `105`. By default, it is declared as OUTPUT.
+- `Data GPIO`: Pin to send bit states to shift register. By default, it is declared as OUTPUT.
+- `Latch GPIO`: Pin to send order to activate sent data. If `Latch GPIO` is not needed, set this as `-1`. By default, it is declared as OUTPUT.
 - `Length`: Numbers of bits/outputs of shift register of daisy-chained group. Maximum value is `100` (from 0 to 99).
 - `Initial values`: Each default value is a 8 bits number that correspondes to initial output states. Default value is `0`.
 
@@ -402,9 +402,11 @@ To declare a shift register as INPUT, declare it as:
 [ Clock GPIO + 100, Data GPIO, -2, Length ]
 ```
 
-- `Clock GPIO + 100`: Signal clock. If you want to use GPIO 5, this will be `105`.
-- `Data GPIO`: Pin to send bit states to shift register.
+- `Clock GPIO + 100`: Signal clock. If you want to use GPIO 5, this will be `105`. By default, it is declared as OUTPUT.
+- `Data GPIO`: Pin to read bit states to shift register. By default, it is declared as INPUT, floating.
 - `Length`: Numbers of bits/outputs of shift register of daisy-chained group. Maximum value is `100` (from 0 to 99).
+
+_It is possible to override shift registers default GPIOs type declarations in `"io":[ ... ]` [GPIOs Configuration Array](#gpios-configuration-array)._
 
 ### Usage of IO Expander
 
