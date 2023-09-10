@@ -144,6 +144,8 @@ If Service number is 0 or a negative value, it is a Special Data Source, and thi
 |      `-8`     | Use current date YEAR as Read value
 |      `-9`     | Use current date DAYLIGHT SAVING (0 or 1) as Read value
 |     `-10`     | Use an integer random number as Read value, from `0` to given `Characteristic number`
+|     `-11`     | Use device uptime, in seconds, as Read value
+|     `-12`     | Use WiFi RSSI as Read value (Only ESP32, ESP32-C and ESP32-S)
 
 If `Source Number` doesn't need a `Characteristic number`, use a value of `0`. Anyways, this value is useless and it will be ignored.
 
