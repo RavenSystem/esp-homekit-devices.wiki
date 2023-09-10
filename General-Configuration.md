@@ -381,8 +381,7 @@ Remember to activate [Binary Input Continuous Mode](#binary-input-continuous-mod
 You can connect one shift register, or a daisy-chained group of them, for each 3 GPIOs (or 2 if shift register does not use latch pin). Each shift register can manage up to 100 OUTPUTs (from 0 to 99).
 
 To declare a shift register as OUTPUT, declare it as:
-
-```json
+```
 [ Clock GPIO + 100, Data GPIO, Latch GPIO, Length, Initial values 1, Initial values 2, ... ]
 ```
 
@@ -399,8 +398,7 @@ You can connect one shift register, or a daisy-chained group of them, for each 2
 Remember to activate [Binary Input Continuous Mode](#binary-input-continuous-mode) in order to work with INPUTs.
 
 To declare a shift register as INPUT, declare it as:
-
-```json
+```
 [ Clock GPIO + 100, Data GPIO, -2, Length ]
 ```
 
