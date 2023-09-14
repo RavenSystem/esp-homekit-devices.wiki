@@ -175,6 +175,7 @@ The list of notifications `"m"` supported by a window covering are as follows:
 
 | Value | Notification |
 |:-----:|:------------|
+| `-3` | Toggle current window covering mode between open/stop/close
 | `-2` | Obstruction removed
 | `-1` | Obstruction detected
 | `0` to `100` | Set window covering to specified open percentage
@@ -205,6 +206,7 @@ The supported list is:
 | `"f4"` | Toggle between opening and stop
 | `"f5"` | Indicates that there is no obstruction
 | `"f6"` | Indicates that there is an obstruction
+| `"f7"` | Toggle current window covering mode between open/stop/close
 
 Refer to [State Inputs](Accessory-Configuration#State-Inputs) for
 more detail and examples.
