@@ -221,6 +221,8 @@ I2C with Trigger:
 This mode will send the specified I2C command to device, and will wait specified time, before read value from I2C bus. It needs additional declarations:
 - [I2C Trigger Command](#i2c-trigger-command)
 
+If several Free Monitor services use same I2C and address (Accessing same I2C device), tasks overlapping can occur. Check HAA logs for tasks overlapping, and use [Service delay](https://github.com/RavenSystem/esp-homekit-devices/wiki/accessory-configuration#delay-after-creation) to avoid tasks concurrences.
+
 ## 23, 24 and 25: UART Receiver
 
 Read data from selected UART. Data is defined by [Data Format](#data-format) array.
