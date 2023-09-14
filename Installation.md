@@ -7,12 +7,12 @@ To use HAA firmware, it is necessary a [compatible chip](https://www.espressif.c
 | [ESP8266](https://www.espressif.com/en/products/socs/esp8266)    | 1MB | fullhaaboot.bin
 | [ESP32](https://www.espressif.com/en/products/socs/esp32)        | 2MB | fullhaaboot_esp32.bin
 | [ESP32 1-Core](https://www.espressif.com/en/products/socs/esp32) | 2MB | fullhaaboot_esp32_1.bin
-| [ESP32 C2](https://www.espressif.com/en/products/socs/esp32-c2)  | 2MB | fullhaaboot_esp32_c2.bin
-| [ESP32 C2 (Crystal 26MHz)](https://www.espressif.com/en/products/socs/esp32-c2)  | 2MB | fullhaaboot_esp32_c2_26.bin
-| [ESP32 C3](https://www.espressif.com/en/products/socs/esp32-c3)  | 2MB | fullhaaboot_esp32_c3.bin
-| [ESP32 C6](https://www.espressif.com/en/products/socs/esp32-c6)  | 2MB | fullhaaboot_esp32_c6.bin
-| [ESP32 S2](https://www.espressif.com/en/products/socs/esp32-s2)  | 2MB | fullhaaboot_esp32_s2.bin
-| [ESP32 S3](https://www.espressif.com/en/products/socs/esp32-s3)  | 2MB | fullhaaboot_esp32_s3.bin
+| [ESP32 C2](https://www.espressif.com/en/products/socs/esp32-c2)  | 2MB | fullhaaboot_esp32c2.bin
+| [ESP32 C2 (Crystal 26MHz)](https://www.espressif.com/en/products/socs/esp32-c2)  | 2MB | fullhaaboot_esp32c2_26.bin
+| [ESP32 C3](https://www.espressif.com/en/products/socs/esp32-c3)  | 2MB | fullhaaboot_esp32c3.bin
+| [ESP32 C6](https://www.espressif.com/en/products/socs/esp32-c6)  | 2MB | fullhaaboot_esp32c6.bin
+| [ESP32 S2](https://www.espressif.com/en/products/socs/esp32-s2)  | 2MB | fullhaaboot_esp32s2.bin
+| [ESP32 S3](https://www.espressif.com/en/products/socs/esp32-s3)  | 2MB | fullhaaboot_esp32s3.bin
 
 [ESP Chips Comparative Table](esp-chips)
 
