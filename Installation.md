@@ -157,7 +157,7 @@ If you are using a [Third-Party Installation Tool](#third-party-installation-too
 | Flash Size   | 2MB (16Mbit)
 | Flash Mode   | DIO is the most common (See [SPI Flash Modes Database](flash-modes-database))
 | SPI Speed    | 80MHz or 40MHz
-| Crystal Freq.| 40MHz or 26MHz
+| Crystal Freq.| 40MHz or 26MHz (See [Requisites](#requisites))
 | File         | fullhaaboot_esp32... type at `0x0`
 
 # HomeKit setup
