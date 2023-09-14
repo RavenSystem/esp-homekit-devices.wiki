@@ -438,6 +438,7 @@ to get date and time information from a NTP server.
 | Key | Value | Description |
 |:----:|:-----:|:---|
 | "ntp" | Gateway IP Address | **Gateway IP address provided by DHCP server (_default_)**
+|  | `"0"` | Disable NTP entirely. This will disable TimeTable Actions too.
 |  | Any | String with desired NTP server (IP Address or FQDN)
 <!-- markdownlint-enable MD013 -->
 
