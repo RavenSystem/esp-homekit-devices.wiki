@@ -97,10 +97,7 @@ Example of a Occupancy Sensor service with Free Monitor reading values from a HC
 
 Raw value is the PWM duty cycle (from 0 to 100%) detected in the declared GPIO. Resolution of reads is in microseconds.
 
-Used GPIO is declared as:
-```
-"g": [ GPIO ]
-```
+Remember to declare GPIO as INPUT into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration), and declare it into `"g":[ GPIO ]` Free Monitor service key.
 
 Example of a Occupancy Sensor service with Free Monitor reading values from a PWM signal connected to GPIO 5:
 ```json
