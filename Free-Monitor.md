@@ -44,6 +44,7 @@ This service can get data from different source types. This key indicates that t
 | `"n"` |  `1`  | [Free](#1-free) **(_default_)**
 |       |  `2`  | [Pulse Frequency](#2-pulse-frequency)
 |       |  `3`  | [Pulse Width](#3-pulse-width)
+|       |  `4`  | [PWM Duty](#4-pwm-duty)
 |       |  `5`  | [Math Operations](#5-math-operations)
 |       |  `10` | [ADC](#10-and-11-adc)
 |       |  `11` | [Inverted ADC](#10-and-11-adc)
@@ -86,6 +87,38 @@ Example of a Occupancy Sensor service with Free Monitor reading values from a HC
       {
         "v": 300,
         "0": {"m": [[-1]]}
+      }
+    ]}
+  ]}
+]}
+```
+
+## 4: PWM Duty
+
+Raw value is the PWM duty cycle (from 0 to 100%) detected in the declared GPIO. Resolution of reads is in microseconds.
+
+Used GPIO is declared as:
+```
+"g": [ GPIO ]
+```
+
+Example of a Occupancy Sensor service with Free Monitor reading values from a PWM signal connected to GPIO 5:
+```json
+{"c":{"io": [ [ [ 5 ], 1 ] ] }
+ "a":[{
+  "t": 6,
+  "es": [{
+    "t": 80,
+    "n": 4,
+    "g": [ 5 ],
+    "j": 1,
+    "y0": [{
+        "v": 0,
+        "0": {"m": [[-1]]}
+      },
+      {
+        "v": 60,
+        "0": {"m": [[-1, 1]]}
       }
     ]}
   ]}
