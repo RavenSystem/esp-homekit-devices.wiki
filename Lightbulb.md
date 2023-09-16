@@ -138,8 +138,6 @@ The rules for setting these channels with a PWM Lightbulb type are as follows:
 
 Mixing up this order will result in anomalous colors, so first verify these are correct.
 
-Adding a multiple of `100` to GPIO number will change GPIO behavior (Note that NRZ has a different setup).
-
 | Value to add | Description
 |:------------:|:-----------
 | `0`          | Normal
@@ -157,8 +155,6 @@ NRZ Protocol type uses declaration as follow:
 
 Different NRZ Lightbulbs can be declared using same GPIO but different LED ranges.
 
-Adding a value of `100` to NRZ GPIO number will declare GPIO as open-drain.
-
 # NRZ Protocol
 
 Note: NRZ is NOT supported by ESP32-C2 chips.
@@ -166,7 +162,7 @@ Note: NRZ is NOT supported by ESP32-C2 chips.
 When NRZ Lightbulb type is selected, a NRZ Protocol must be defined. This protocol uses different times of pulses to 
 manage an array of LEDs. By default, NRZ Protocol uses WS2812b at 800MHz times, but any other protocol times can be used.
 
-Remember to declare used GPIOs as Output into `"io":[...]` array. See [GPIOs Configuration](GPIOs-Configuration)
+Used GPIOs must not be into `"io":[...]` array.
 
 Times are available in datasheet of each LED type. Needed vales are `T0H`, `T1H` and `T0L`, and must be in us (microseconds).
 
@@ -194,7 +190,6 @@ A WS2812B 800MHz RGB LED strip with a total of 20 LEDs attached to GPIO 5:
 
 ```json
 {
-  "c":{ "io":[[[5],2]] },
   "a":[{
     "t":30,
     "ty":8,
@@ -207,7 +202,6 @@ A SK6812 RGBW LED strip configured in 3 segments (5, 10 and 5 LEDs) attached to 
 
 ```json
 {
-  "c":{ "io":[[[5],2]] },
   "a":[{
     "t":30,
     "ty":8,
