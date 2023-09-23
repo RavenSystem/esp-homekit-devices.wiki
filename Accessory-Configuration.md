@@ -22,7 +22,7 @@ keys available for that specific service type.
 | [ICMP Ping State](#icmp-ping-inputs) | `"p[n]"` | Change the state on a ping result
 | [ICMP Ping Status](#icmp-ping-inputs) | `"q[n]"` | Change the status on ping result
 | [Wildcard Actions](#wildcard-actions) | `"y[n]"` | Perform an action when a service reaches a target value
-| [HomeKit Visibility](#homkit-visibility) | `"h"` | Determines whether service is visible to HomeKit
+| [HomeKit Visibility](#homekit-visibility) | `"h"` | Determines whether service is visible to HomeKit
 | [Serial Number Prefix](general-configuration#aerial-number-prefix) | `"sn"` | Customise serial number provided to HomeKit accessory
 
 <!-- Input Actions used to be called State Inputs -->
@@ -1408,7 +1408,7 @@ https://youtu.be/XodmGL_dHRw
 |  | `1` | Service is available and visible in HomeKit **(_default_)**
 |  | `2` | Service is hidden in Apple Home App, but is showed in [**HAA Home Manager**](haa-home-manager) and compatible Apps. It must be used with Services into [Extra Services](#extra-services) array.
 
-If this option is set to `0` the service will become outside from HomeKit
+If this option is set to `0` the service will become outside from HomeKit, using very low DRAM and CPU resources, 
 but will still function as a service.
 Its hardware will be fully functional, as well as its status. All actions will
 function as normal too.
