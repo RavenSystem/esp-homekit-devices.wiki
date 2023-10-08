@@ -29,7 +29,7 @@ The following configuration is available:
 | [Value Factor](#factor-and-offset) | `"ff"` | Value factor adjustment
 | [Value Offset](#factor-and-offset) | `"fo"` | Value offset adjustment
 | [Value Limits](#value-limits) | `"l"` | Array to set lower and upper limits
-| [Polling Time](#polling-iime) | `"j"` | Frequency value is read
+| [Polling Time](#polling-time) | `"j"` | Frequency value is read
 | [Service Notifications](#service-notifications) | `"m"` | Notifications received from another service
 | [Initial Lock State](#initial-lock-state) | `"ks"` | Lock state at boot
 | [Wildcard Actions](#wildcard-actions) | `"y[n]"` | Perform an action when service reaches a target value
