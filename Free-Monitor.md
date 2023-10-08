@@ -176,6 +176,8 @@ If Service number is 0 or a negative value, it is a Special Data Source, and thi
 |     `-10`     | Use an integer random number as Read value, from `0` to given `Characteristic number`
 |     `-11`     | Use device uptime, in seconds, as Read value
 |     `-12`     | Use WiFi RSSI as Read value (Only ESP32, ESP32-C and ESP32-S)
+|     `-13`     | Use IP address of connected HomeKit controller when only there is one. If not, `-1` will be used. read value will be `3º byte * 1000 + 4º byte`. Ex: 192.168.1.20: `1 * 1000 + 20 = 1020`.
+|     `-14`     | Use number of connected HomeKit controller (iPhones, iPads, HomePods...) as Read Value. A value of `-1`  indicates that HomeKit Server has not been started.
 
 If `Source Number` doesn't need a `Characteristic number`, use a value of `0`. Anyways, this value is useless and it will be ignored.
 
