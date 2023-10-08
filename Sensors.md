@@ -80,13 +80,13 @@ The [Digital Outputs](Accessory-Configuration#Digital-Outputs)
 
 # Extra Characteristics
 
+This option allow to add Level and Peak Level characteristics for Monoxide and Dioxide Carbon Sensors. Their values must be assigned using other services, like Free Monitor.
+
 | Key | Value | Description
 |:---:|:-----:|:-----------
 |`"dt"`| `0`  | **None (_Default_)**
 | | `1` | Level characteristic
 | | `2` | Level and Peak Level characteristics
-
-This option allow to add Level and Peak Level characteristics for Monoxide and Dioxide Carbon Sensors. Their values must be assigned using other services, like Free Monitor.
 
 # Service Notifications
 
