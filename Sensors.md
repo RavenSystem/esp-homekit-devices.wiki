@@ -23,6 +23,7 @@ The following configuration is available for sensors:
 | [Binary Inputs](#Binary-Inputs) | `"b"` | GPIOs that invoke specific actions
 | [Inching Time](Accessory-Configuration#Inching-Time) | `"i"` | Time period before returning service to previous state
 | [State & Status Inputs](#State-and-Status-Inputs) | `"f[n]"` & `"g[n]"` | Inputs that manage service state
+| [Extra Characteristics](#extra-characteristics) | `"dt"` | Extra characteristics for Monoxide and Dioxide Carbon Sensors
 | [Service Notifications](#Service-Notifications) | `"m"` | Notifications to send to another service
 | [Initial Lock State](#Initial-Lock-State) | `"ks"` | Lock state at boot
 | [Actions on Boot](Accessory-Configuration#Execution-of-Actions-on-Boot) | `"xa"` | Enable / Disable execution of service actions on boot
@@ -76,6 +77,16 @@ A sensor has two actions.
 
 The [Digital Outputs](Accessory-Configuration#Digital-Outputs)
 `"r": [{}]` for each should be configured to attain the desired state.
+
+# Extra Characteristics
+
+| Key | Value | Description
+|:---:|:-----:|:-----------
+|`"dt"`| `0`  | None **(Default)**
+| | `1` | Level characteristic
+| | `2` | Level and Peak Level characteristics
+
+This option allow to add Level and Peak Level characteristics for Monoxide and Dioxide Carbon Sensors. Their values must be assigned using other services, like Free Monitor.
 
 # Service Notifications
 
@@ -142,3 +153,5 @@ more detail.
 | Characteristic | Description |
 |:------:|:-----|
 | `0` | Sensor State
+| `1` | * Level
+| `2` | * Peak Level
