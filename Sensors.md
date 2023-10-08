@@ -82,7 +82,7 @@ The [Digital Outputs](Accessory-Configuration#Digital-Outputs)
 
 | Key | Value | Description
 |:---:|:-----:|:-----------
-|`"dt"`| `0`  | None **(Default)**
+|`"dt"`| `0`  | **None (_Default_)**
 | | `1` | Level characteristic
 | | `2` | Level and Peak Level characteristics
 
