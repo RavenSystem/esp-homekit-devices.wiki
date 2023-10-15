@@ -129,7 +129,7 @@ feel free to contact them in their GitHub repositories.
 - Tasmota to HAA: Open device IP address in a web browser, go to `Firmware Upgrade` -> `Upgrade by file upload`, and use this file:
   - ESP8266 [tasmota2haa.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa.bin.gz) (Keep it compressed)
   - ESP32:
-    - You need 2 files: `haaboot_esp32...bin` and `otaboot_esp32...bin` from [HAA releases](https://github.com/RavenSystem/haa/releases/latest). Open device IP address in a web browser, go to `Firmware Upgrade -> Upgrade by file upload`, and use first `otaboot_esp32...bin`. If Tasmota firmware is loaded again after reboot, use `otaboot_esp32...bin` instead.
+    - You need 2 files: `haaboot_esp32...bin` and `otamain_esp32...bin` from [HAA releases](https://github.com/RavenSystem/haa/releases/latest). Open device IP address in a web browser, go to `Firmware Upgrade -> Upgrade by file upload`, and use first `haaboot_esp32...bin`. If Tasmota firmware is loaded again after reboot, use `otamain_esp32...bin` instead.
     - If Tasmota runs in SafeBoot mode, open device IP address in a web browser, go to `Firmware Upgrade -> Upgrade by file upload`, and use `haaboot_esp32...bin` file. When you do a fresh install of HAA using OTA, remember to do a complete power cycle to reboot all additional hardware of device.
 
 **IMPORTANT:** Revert to original firmware using OTA is NOT possible from HAA due to its sign security system and the lack of reflash boot sector feature. A wired connection is needed.
