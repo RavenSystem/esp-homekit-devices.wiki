@@ -110,7 +110,7 @@ pressed.
 
 |  Button filter  | Description
 |:---------------:|:----------------
-|        `5`      | Default GPIO filter value __(default)__
+|        `4`      | Default GPIO filter value __(default)__
 |   `1` to `255`  | Set filter value to avoid bounces and interferences. `1` is the softer value.
 
 Note: pulse detection, inputs from MCP23017 and GPIOs without ISR (hardware interruption), like GPIO 16 from ESP8266, need [Binary Input Continuous Mode](general-configuration#binary-input-continuous-mode) enabled with `"c":1` key into [General Configuration](general-configuration#binary-input-continuous-mode).
