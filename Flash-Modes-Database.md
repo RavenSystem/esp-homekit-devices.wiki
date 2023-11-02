@@ -12,6 +12,7 @@ Depending of fastest compatible SPI mode, available modes are:
 | Device             | Flash ID | Fastest Mode
 |:-------------------|:---------|:------------
 | ESP32-WROOM-32D    | 204016   | DIO
+| Shelly Plus 1PM    | 204016   | DIO
 
 ## ESP8266
 
