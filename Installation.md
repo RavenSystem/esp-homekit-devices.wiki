@@ -123,7 +123,7 @@ feel free to contact them in their GitHub repositories.
   - Connect to Shelly Wifi hotspot, configure your Wifi network, and search its IP address.
   - Install Tasmota using:
     - ESP8266 [mgos-to-tasmota](https://github.com/arendst/mgos-to-tasmota)
-    - ESP32 [mgos32-to-tasmota32](https://github.com/tasmota/mgos32-to-tasmota32)
+    - ESP32 & ESP32C3 [mgos32-to-tasmota32](https://github.com/tasmota/mgos32-to-tasmota32)
   - Connect to Tasmota Wifi hotspot, and configure your Wifi network.
   - Install HAA from Tasmota.
 - Tasmota to HAA: Open device IP address in a web browser, go to `Firmware Upgrade` -> `Upgrade by file upload`, and use this file:
