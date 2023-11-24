@@ -86,7 +86,7 @@ nc -kulnw0 45678
 ```
 
 **NOTE:** Network logs can impact system stability. If you want to use network logs for
-a long time, buffered options are recommended (6, 7 and 8), but they take more RAM memory.
+a long time, buffered options are recommended (8, 9, 10 and 11), but they take more RAM memory.
 
 ## Log server
 
