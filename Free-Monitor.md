@@ -480,7 +480,7 @@ The Initial Lock State about Service.
 
 | Key  | Value | Notification |
 | :---:|:-----:|:------------|
-| `"ks"` | `0` | Service locked
+| `"ks"` | `0` | Service and execution of actions locked
 | | `1` | Service unlocked. Execution of actions locked
 | | `2` | Service locked. Execution of actions unlocked
 | | `3` | **All unlocked (_default_)**
