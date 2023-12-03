@@ -481,7 +481,10 @@ The Initial Lock State about Service.
 | Key  | Value | Notification |
 | :---:|:-----:|:------------|
 | `"ks"` | `0` | Service locked
-| | `1` | Service unlocked **(_default_)**
+| | `1` | Service unlocked. Execution of actions locked
+| | `2` | Service locked. Execution of actions unlocked
+| | `3` | **All unlocked (_default_)**
+
 
 # Wildcard Actions
 
