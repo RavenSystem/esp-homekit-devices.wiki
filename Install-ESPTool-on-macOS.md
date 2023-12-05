@@ -1,7 +1,7 @@
 Open a Terminal, and launch following command to install Python3 from Apple:
 
 ```shell
-python3 quit
+python3 quit;
 ```
 
 If system asks about install Developer Tools, do it.
