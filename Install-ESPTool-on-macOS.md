@@ -19,7 +19,7 @@ python3 -m esptool
 
 ### Optional
 
-Alternatively, you can add Python binaries directory to `PATH`:
+Alternatively, but not needed, you can add Python binaries directory to `PATH`:
 ```shell
 ~/Library/Python/3.9/bin
 ```
