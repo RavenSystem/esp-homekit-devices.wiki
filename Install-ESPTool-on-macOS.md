@@ -17,6 +17,8 @@ In order to launch `esptool.py`, exec directly with this:
 python3 -m esptool
 ```
 
+### Optional
+
 Alternatively, you can add Python binaries directory to `PATH`:
 ```shell
 ~/Library/Python/3.9/bin
