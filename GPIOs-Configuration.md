@@ -104,7 +104,7 @@ GPIO signal to trigger low and high 50 times per second. In this cases, input wi
 |       `2`     | Normal input with pulse detection. Not available with MCP23017
 |       `3`     | Inverted with pulse detection. Not available with MCP23017
 
-The binary input filter `"f"` can be set to any integer value between `1` (soft)
+The button filter can be set to any integer value between `1` (soft)
 and `255` (hard) to avoid interference such as debounce from the input when a button
 pressed.
 
