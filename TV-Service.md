@@ -121,25 +121,25 @@ The list of Service Notifications `"m"` values supported by a TV Service are:
 
 | Value | Notification |
 |:-----:|:------------|
-|    `0` | **Turn OFF (_default_)**
-|    `1` | Turn ON
-|   `-1` | Set status to ON
-|   `-2` | Set status to OFF
-|  `"6"` | Arrow up
-|  `"7"` | Arrow down
-|  `"8"` | Arrow left
-|  `"9"` | Arrow right
-| `"10"` | Select / OK
-| `"11"` | Back
-| `"13"` | Play / Pause
-| `"17"` | Info
-| `"20"` | No mute
-| `"21"` | Mute
-| `"22"` | Volume up
-| `"23"` | Volume down
-| `"30"` | Show TV Settings
-| `"50"` | Power mode
-| `"100 + N"` | Change to INPUT N. First declared INPUT is `1`
+|  `0` | **Turn OFF (_default_)**
+|  `1` | Turn ON
+| `-1` | Set status to ON
+| `-2` | Set status to OFF
+|  `6` | Arrow up
+|  `7` | Arrow down
+|  `8` | Arrow left
+|  `9` | Arrow right
+| `10` | Select / OK
+| `11` | Back
+| `13` | Play / Pause
+| `17` | Info
+| `20` | No mute
+| `21` | Mute
+| `22` | Volume up
+| `23` | Volume down
+| `30` | Show TV Settings
+| `50` | Power mode
+| `100 + N` | Change to INPUT N. First declared INPUT is `1`
 
 See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
 section for details of how to configure these notifications.
