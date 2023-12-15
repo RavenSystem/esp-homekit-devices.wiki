@@ -303,10 +303,6 @@ Remember to declare Trigger GPIO as Output into `"io":[...]` array. See [GPIOs C
 | `2` | HIGH to LOW
 | `3` | Both
 
-| Pull-up | Description |
-|:-----:|:------------|
-| `0` | Disable internal pull-up resistor
-| `1` | Enable internal pull-up resistor
 
 # I2C Data
 
