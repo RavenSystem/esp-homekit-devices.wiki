@@ -88,7 +88,7 @@ In ESP8266, all user GPIOs (except 9 an 10) are set as INPUT at boot because dis
 
 If expansion interfaces are used, remember to use hundreds to select expander of GPIO. For example, GPIO 6 of first I/O Expander will be `106`.
 
-`[ [ gpios ], mode, pull-up/down, button mode, button filter, interrupt pulse mode ]`
+`[ [ gpios ], mode, pull-up/down, button mode, button filter, max us time between pulses ]`
 
 With some peripherals and hardware the actual GPIO signal may need to be inverted
 to ensure the correct action is performed when the GPIO changes state. This is
@@ -115,13 +115,12 @@ pressed.
 
 Note: pulse detection, inputs from MCP23017 and GPIOs without ISR (hardware interruption), like GPIO 16 from ESP8266, need [Binary Input Continuous Mode](general-configuration#binary-input-continuous-mode) enabled with `"c":1` key into [General Configuration](general-configuration#binary-input-continuous-mode).
 
-Interrupt type when pulse mode is used. There is not any default value, then declaration is mandatory when pulse mode is used.
+max us time between pulses: Maximum duration in us (microseconds) between pulses in pulse mode. Default is `0`.
 
-| Interrupt pulse mode | Description
+| Time us | Description
 |:-------------:|:----------------
-|       `1`     | LOW to HIGH
-|       `2`     | HIGH to LOW
-|       `3`     | Both
+|       `0`     | Default
+| `0` - `65535` | Time is us
 
 ### Modes `7` and `8`. Software PWM options
 
