@@ -129,8 +129,8 @@ enabled for sending readings to an influx databas, showing data in [**HAA Home M
 |:------:|:------|:------------|
 | "n" | 0 | **HLW8012/BL0937 with Sel1 GPIO LOW to read current (_default)**
 |  | 1 | HLW8012/BL0937 with Sel1 GPIO HIGH to read current
-|  | 2 | ADE7953 Channel A
-|  | 3 | ADE7953 Channel B
+|  | 2 | ADE7953 I2C Channel A
+|  | 3 | ADE7953 I2C Channel B
 |  | 4 | Virtual Service with calculated consumption based on power
 |  | 5 | Virtual Service
 <!-- markdownlint-enable MD013 -->
@@ -143,7 +143,7 @@ This array is used to define configuration of desired chip.
 | Chip | Value | Description |
 |:------:|:------|:------------|
 | HLW8012/BL0937 | `"dt" : [ CF, CF1, Sel ]` | GPIOs needed. If Only CF if used you can use `"dt": [ CF ]`
-| ADE7953 | `"dt" : [ I2C Bus, Chip Address (decimal) ]` | I2C Bus declaration is needed
+|   ADE7953 I2C  | `"dt" : [ I2C Bus, Chip Address (decimal) ]` | I2C Bus declaration is needed
 <!-- markdownlint-enable MD013 -->
 
 Remember to declare used `CF` and `CF1` GPIOs as Input into `"io":[...]` array, and `Sel` GPIO as Output. See [GPIOs Configuration](GPIOs-Configuration)
