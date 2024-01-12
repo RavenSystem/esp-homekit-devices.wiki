@@ -185,6 +185,21 @@ Mongoose installations.
 
 HomeKit ID and pairings will not be removed.
 
+### Step by step to reset settings:
+
+Follow these steps to reset settings keeping current configuration.
+
+1. Enter in setup mode web.
+2. Copy and save current MEPLHAA Script in a safe place.
+3. Erase MEPLHAA Script field and leave it blank.
+4. Enable `Reset Settings`.
+5. Click on `Save` button.
+6. Connect to generated HAA WiFi AP.
+7. Enter in setup mode web at http://192.168.4.1:4567
+8. Configure WiFi network.
+9. Put your same saved MEPLHAA cript.
+10. Click on `Save` button.
+
 # Remove WiFi Settings
 
 You can remove any currently saved WiFi settings by enabling the
