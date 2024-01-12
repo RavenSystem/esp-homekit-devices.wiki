@@ -187,7 +187,7 @@ HomeKit ID and pairings will not be removed.
 
 ### Step by step to reset settings:
 
-Follow these steps to reset settings keeping current configuration.
+Follow these steps to reset settings keeping current configuration:
 
 1. Enter in setup mode web.
 2. Copy and save current MEPLHAA Script in a safe place.
