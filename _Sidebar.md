@@ -1,9 +1,5 @@
 [Home](home)
 
-**Development**<br>
-[Releases](https://github.com/RavenSystem/esp-homekit-devices/releases)<br>
-[Build Instructions](build-instructions)<br>
-
 **Home Accessory Architect**<br>
 [Home Accessory](home-accessory-architect)<br>
 [Installation](installation)<br>
