@@ -37,9 +37,9 @@
 [Window Covering](window-covering)<br>
 
 **Other**<br>
-[Migration HAA V12 Merlin](migration-guide-for-haa-v12-merlin)<br>
 [Devices Database](devices-database)<br>
 [Infra-red](haa-infra-red)<br>
+[Migration HAA V12 Merlin](migration-guide-for-haa-v12-merlin)<br>
 
 [Examples](haa-templates)<br>
 [RavenCore v1](ravencore-v1)<br>
