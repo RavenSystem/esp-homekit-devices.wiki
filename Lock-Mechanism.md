@@ -53,7 +53,7 @@ A lock mechanism has the following actions.
 | `"1"` | LOCK | Lock the mechanism
 
 The [Digital Outputs](Accessory-Configuration#Digital-Outputs)
-`"r": [{}]` for each should be configured to attain the desired state.
+`"r": [[]]` for each should be configured to attain the desired state.
 
 # Service Notifications
 
