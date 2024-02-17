@@ -49,7 +49,7 @@ A lock mechanism has the following actions.
 
 | Key | Action | Description |
 |:------:|:------|:------------|
-| `"0"` | UNLOCK | **Unlock the mechanism (_default_)**
+| `"0"` | UNLOCK | Unlock the mechanism
 | `"1"` | LOCK | Lock the mechanism
 
 The [Digital Outputs](Accessory-Configuration#Digital-Outputs)
