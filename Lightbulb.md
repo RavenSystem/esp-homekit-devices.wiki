@@ -136,14 +136,7 @@ The rules for setting these channels with a PWM Lightbulb type are as follows:
 
 **NOTE: A two colour light is a light with 2 channels to enable a colour temperature**
 
-Mixing up this order will result in anomalous colors, so first verify these are correct.
-
-| Value to add | Description
-|:------------:|:-----------
-| `0`          | Normal
-| `100`        | Inverted
-| `200`        | Normal and open-drain
-| `300`        | Inverted and open-drain
+Mixing up this order will result in anomalous colors, so first verify these are correct. 
 
 NRZ Protocol type uses declaration as follow:
 
