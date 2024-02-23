@@ -150,13 +150,12 @@ service object.
 
 | Key | Value | Description |
 |:----:|:-----:|:------------|
-| `"m"` | `15` | **Percentage margin (_default_)**
+| `"m"` | `10` | **Percentage margin (_default_)**
 |  | `0` to `100` | Integer value specifying percentage
 
 This option specifies the additional working time when a cover is set to fully open
 or fully closed to recalibrate its position. For example, if opening working time is 18 seconds, and
-margin is 15% (meaning 15% of 18s = 2.7s), when cover is set to fully open, stop action will exec after 2.7s cover is fully open to
-ensure that it is at target position.
+margin is 10% (meaning 10% of 18s = 1.8s), when cover is set to fully open, stop action will exec after 1.8s cover is fully open to ensure that it is at target position.
 It is an integer (no decimals) specifying the percentage.
 
 # Virtual Stop
