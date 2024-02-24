@@ -152,11 +152,11 @@ Information about number of users that have been paired with device using HomeKi
 
 # Add Extra Pairing
 
-When device is paired with HomeKit, enabling this option will allow to pair device again with other HomeKit user. Device will can be managed by all paired users.
+When device is paired with HomeKit, enabling this option will allow to pair device again with other HomeKit user or controller, like Home Assistant. Device will can be managed by all paired controllers.
 
 # Remove All Extra Pairings
 
-This will remove all paired users added after initial pairing.
+This will remove all paired users and controllers added after initial pairing.
 
 # Reset HomeKit ID
 
@@ -164,8 +164,7 @@ When you make edits to your MEPLHAA script that involve changes to the
 accessory type or number of used accessories you will have to remove & re-add
 your device from HomeKit and the Home App.
 
-Setting this option will reset the HomeKit ID and all pairings used by the device when you press
-`Save`.
+Setting this option will reset the HomeKit ID and all pairings used by the device when you press `Save`.
 
 When making changes to a device that requires the HomeKit ID to be reset follow
 this procedure:
