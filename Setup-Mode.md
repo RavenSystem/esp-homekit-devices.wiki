@@ -152,7 +152,7 @@ Information about number of users that have been paired with device using HomeKi
 
 # Add Extra Pairing
 
-When device is paired with HomeKit, enabling this option will allow to pair device again with other HomeKit user or controller, like Home Assistant. Device will can be managed by all paired controllers.
+When device is paired with HomeKit, enabling this option will allow to pair device again with other HomeKit user or controller, like Home Assistant. Device will can be managed by all paired controllers. When extra pairing is used for the first time, a reboot is needed to avoid undesired pairs removed.
 
 # Remove All Extra Pairings
 
