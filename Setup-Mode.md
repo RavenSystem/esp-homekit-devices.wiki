@@ -42,14 +42,19 @@ Different setup pages are:
 
 # Entering Setup Mode
 
-To enter setup mode, you must quickly toggle any action switch/button 8 times
-(physical or from Home App). You can secure this method by
-[declaring a time](general-configuration#enter-setup-mode-timer) after device
-boot to perform it.
+To enter setup mode, there are different ways:
 
-Additionally, you can declare a [physical method to enter setup mode](general-configuration#buttons-to-invoke-setup-mode).
+- **[HAA Home Manager App](haa-home-manager)**: from the Setup Service of the HAA device, toggling Setup; but this way needs the device added to Apple Home.
 
-**If the device's configured WiFi network is unavailable** when entering setup mode
+- **Service physical controls or from Apple Home App**: you must quickly toggle any action switch/button 8 times. You can secure this method by [declaring a time](general-configuration#enter-setup-mode-timer) after device boot to perform it.
+
+- **Physical controls from script config section**: Additionally, you can declare a [physical method to enter setup mode](general-configuration#buttons-to-invoke-setup-mode).
+
+- **System action "1"**: You can declare a [system action](accessory-configuration#system-actions) to enter setup mode in any [HAA service](service-types).
+
+- **Emergency Setup Mode**: If a device has its power cut or freezes within 2 seconds of boot, next time it boots, it will go directly to setup mode. This method is always available and is independent from script or Apple Home.
+
+**If the device's configured WiFi network is unavailable** and [WiFi AP](#wifi-ap) is enabled, when entering setup mode
 it will switch to AP mode if it is enabled and you will need to connect directly to it via the
 generated SSID e.g. `HAA-XXXXXX` (where XXXXXX are the last six characters of
 its Ethernet MAC address), and then open URL in a web browser:
@@ -57,9 +62,6 @@ its Ethernet MAC address), and then open URL in a web browser:
 ```shell
 http://192.168.4.1:4567
 ```
-
-**Emergency Setup Mode:** If a device has its power cut or freezes within 2
-seconds of boot, next time it boots it will go directly to setup mode.
 
 # Device Connection
 
