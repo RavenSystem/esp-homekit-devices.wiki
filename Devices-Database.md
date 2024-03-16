@@ -1,3 +1,5 @@
+This is a little list with some supported devices and common scritps:
+
 |Vendor|Model|Chip|Functions|GPIOs and notes| MEPLHAA script |
 |:-----|:----|:--:|:--------|:--------------|:---------------|
 |Bawoo|RGBW Lightbulb|ESP8266|Color lightbulb||`{"c":{"io":[[[14,12,13],7],[[4],7,0,0,2]]},"a":[{"t":30,"g":[14,12,13,4],"fa":[1,1,1,4],"mp":0.85}]}`|
@@ -36,7 +38,7 @@
 |Moes|WiFi Smart Lightswitch (DS-102)|ESP8266|Lightswitch|0: Red LED<br>3: Button<br>13: Relay<br>14: Blue LED|`{"c":{"io":[[[13,14,0],2],[[3],6]],"l":0,"b":[[3,5]]},"a":[{"0":{"r":[[13],[14]]},"1":{"r":[[13,1],[14,1]]},"b":[[3]]}]}`|
 |Neo CoolCam|NAS-WR01W|ESP8266|Outlet||`{"c":{"io":[[[14,13,12],2],[[0],6],[[4,5],1]],"l":13,"b":[[0,5]]},"a":[{"t":2,"0":{"r":[[14]]},"1":{"r":[[14,1]]},"b":[[0]],"es":[{"t":75,"dt":[4,5,12],"vf":0.13334,"cf":0.01295,"pf":1.5312}]}]}`|
 |Shelly|Shelly Plus 1|ESP32_1|Switch with external toggle|Auto power off when 75°C are reached|`{"c":{"io":[[[26,0],2],[[25],6,1],[[4],6,0,1],[[32],10,0,3]],"l":0,"b":[[25,5]]},"a":[{"0":{"r":[[26]]},"1":{"r":[[26,1]]},"b":[[4],[4,0]],"es":[{"t":22,"h":2,"n":5,"g":32,"j":10,"y0":[{"v":75,"r":1,"0":{"m":[[1]]}}]}]}]}`|
-|Shelly|Shelly Plus 1|ESP32_1|Garage Door|Working 18 seconds, with stop-step. Dry relay connected to action garage door button. Auto power off when 75°C are reached|`{"c":{"io":[[[26,0],2],[[25],6,1],[[4],6,0,1],[[32],10,0,3]],"l":0,"b":[[25,5]]},"a":[{"t":40,"d":18,"0":{"r":[[26,1,0.5]]},"1":{"a":0},"2":{"r":[[26,0,1.5],[26,1,0.5],[26,1,2]]},"3":{"a":2},"b":[[4]],"es":[{"t":22,"h":2,"n":5,"g":32,"j":10,"y0":[{"v":75,"r":1,"0":{"m":[[1,2]]}}]}]}]}`|
+|Shelly|Shelly Plus 1|ESP32_1|Garage Door|Working 18 seconds, with stop-step. Dry relay connected to action garage door button|`{"c":{"io":[[[26,0],2],[[25],6,1],[[4],6,0,1],[[32],10,0,3]],"l":0,"b":[[25,5]]},"a":[{"t":40,"d":18,"0":{"r":[[26,1,0.5]]},"1":{"a":0},"2":{"r":[[26,0,1.5],[26,1,0.5],[26,1,2]]},"3":{"a":2},"b":[[4]],"es":[{"t":22,"h":2,"n":5,"g":32,"j":10}]}]}`|
 |Shelly|Shelly Plus 1|ESP32_1|Portal lock||`{"c":{"io":[[[26,0],2],[[25],6,1],[[4],6,0,1],[[32],10,0,3]],"l":0,"b":[[25,5]]},"a":[{"t":4,"i":3,"1":{"r":[[26]]},"0":{"r":[[26,1,1]]},"b":[[4]],"es":[{"t":22,"h":2,"n":5,"g":32,"j":10}]}]}`|
 |Shelly|Shelly Plus 1|ESP32_1|Doorbell|Doorbell button connected to SW. Chime connected to relay|`{"c":{"io":[[[26,0],2],[[25],6,1],[[4],6,0,1],[[32],10,0,3]],"l":0,"b":[[25,5]]},"a":[{"t":13,"f0":[[4]],"f1":[[4,2]],"f2":[[4,3]],"0":{"r":[[26,1,1]]},"es":[{"t":22,"h":2,"n":5,"g":32,"j":10}]}]}`|
 |Shelly|Shelly Plus 1 Mini|ESP32C3|Switch with external toggle, and internal temperature monitoring from HAA Manager|Auto power off when 75°C are reached|`{"c":{"io":[[[7,0],2],[[1],6,1],[[10],6,0,1],[[3],10,0,3]],"l":0,"b":[[1,5]]},"a":[{"0":{"r":[[7]]},"1":{"r":[[7,1]]},"b":[[10],[10,0],[1]],"es":[{"t":22,"h":2,"n":5,"g":3,"j":10,"y0":[{"v":75,"r":1,"0":{"m":[[1]]}}]}]}]}`|
