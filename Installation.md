@@ -56,7 +56,7 @@ http://192.168.4.1:4567
 ```
 
 A setup web page appears showing you all configuration options. Configure them 
-as your needs and click Save. Remember to configure [SPI Flash mode](setup-mode#flash). 
+as your needs and click Save. Remember to configure [SPI Flash mode](setup-mode#spi-flash-mode). 
 
 5. To finish initial setup, click Save button and wait about 10 minutes until
 process finish (While installation is working, device doesn't show anything,
