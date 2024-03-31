@@ -16,7 +16,7 @@ to manage your HAA devices, with batch updates, enable setup mode, and other ext
 
 <p align="center"><a href="https://apps.apple.com/app/id1556105121"><img src="https://raw.githubusercontent.com/RavenSystem/ravensystem-media/master/haamanager_app.png"></a></p>
 
-And if you want to measure the performance of your Apple Home, you can get [**Home Bench App**](home-bench), the only App that performs speed tests directly over accessories using Apple HomeKit API: 
+If you want to measure the performance of your Apple Home, you can get [**Home Bench App**](home-bench), the only App that performs speed tests directly over accessories using Apple HomeKit API: 
 
 <p align="center"><a href="https://apps.apple.com/app/id6473729247"><img src="https://raw.githubusercontent.com/RavenSystem/ravensystem-media/master/homebench_app.png"></a></p>
 
