@@ -14,7 +14,7 @@ be rejected.
 In addition to this firmware, you can obtain [**HAA Home Manager**](haa-home-manager), the perfect App companion
 to manage your HAA devices, with batch updates, enable setup mode, and other extra features: 
 
-<p align="center"><a href="https://apps.apple.com/app/id1556105121"><img src="https://raw.githubusercontent.com/RavenSystem/ravensystem-media/master/badge-app-store.png"></a></p>
+<p align="center"><a href="https://apps.apple.com/app/id1556105121"><img src="https://raw.githubusercontent.com/RavenSystem/ravensystem-media/master/haamanager_app.png"></a></p>
 
 And don't forget to subscribe to YouTube Channel:
 
