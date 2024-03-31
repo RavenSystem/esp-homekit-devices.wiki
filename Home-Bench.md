@@ -1,6 +1,6 @@
 <p align="center"><a href="https://apps.apple.com/app/id6473729247"><img src="https://raw.githubusercontent.com/RavenSystem/ravensystem-media/master/badge-app-store.png"></a></p>
 
-The best way yet to measure your Home (HomeKit and Matter) accessories benchmark performance
+The best way yet to measure your Home (HomeKit and Matter) accessories benchmark performance.
 
 Home Bench is not a simple ping to connected devices. It is a complex benchmark that measures your Apple Home accessories' performance using Apple HomeKit API.
 
