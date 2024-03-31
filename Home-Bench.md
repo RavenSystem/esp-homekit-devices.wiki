@@ -2,7 +2,9 @@
 
 The best way yet to measure your Home (HomeKit and Matter) accessories benchmark performance
 
-Home Bench is not a simple ping to connected devices. It is a complex benchmark that measures your Apple Home accessories' performance using Apple HomeKit API. WiFi, Threads and Bluetooth Home devices will be tested. Is your network capable of manage all of them? Is there any accessory with a poor response or low speed? Check how they perform with a quickly test over your HomeKit and Matter accessories.
+Home Bench is not a simple ping to connected devices. It is a complex benchmark that measures your Apple Home accessories' performance using Apple HomeKit API.
+
+WiFi, Threads and Bluetooth Home devices will be tested. Is your network capable of manage all of them? Is there any accessory with a poor response or low speed? Check how they perform with a quickly test over your HomeKit and Matter accessories.
 
 Get results in an easy-to-understand overall score, and test the response time of all your accessories with a detailed view.
 
