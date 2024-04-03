@@ -126,7 +126,7 @@ feel free to contact them in their GitHub repositories.
   - Install Tasmota using [mgos-to-tasmota](https://github.com/arendst/mgos-to-tasmota)
   - Connect to Tasmota Wifi hotspot, and configure your Wifi network.
   - Install HAA from Tasmota.
-- Tasmota to HAA: Open device IP address in a web browser, go to `Firmware Upgrade` -> `Upgrade by file upload`, and use this file:
+- **Tasmota to HAA**: Open device IP address in a web browser, go to `Firmware Upgrade` -> `Upgrade by file upload`, and use this file:
   - ESP8266 [tasmota2haa.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa.bin.gz) (Keep it compressed)
   - ESP32, ESP32C & ESP32S:
     - You need 2 files: `haaboot_esp32...bin` and `otamain_esp32...bin` from [HAA releases](https://github.com/RavenSystem/haa/releases/latest). Open device IP address in a web browser, go to `Firmware Upgrade -> Upgrade by file upload`, and use first `haaboot_esp32...bin`. If Tasmota firmware is loaded again after reboot, use `otamain_esp32...bin` instead.
