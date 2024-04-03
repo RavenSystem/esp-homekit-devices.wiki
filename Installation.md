@@ -119,9 +119,9 @@ feel free to contact them in their GitHub repositories.
 - [NodeMCU PyFlasher](https://github.com/marcelstoer/nodemcu-pyflasher)
 - [Tuya-Convert OTA Version](https://github.com/ct-Open-Source/tuya-convert/wiki)
 - [Sonoff DIY mode](https://github.com/RavenSystem/esp-homekit-devices/issues/1434#issuecomment-849478261)
-- Shelly New Plus, Mini and Pro Devices (ESP32 & ESP32-C) OTA Version:
+- **Shelly New Plus, Mini and Pro Devices** (ESP32 & ESP32-C) OTA Version:
   - Install directly HAA using [mgos32toHAA](https://github.com/RavenSystem/mgos32toHAA)
-- Shelly Old Devices (ESP8266) OTA Version:
+- **Shelly Old Devices** (ESP8266) OTA Version:
   - Connect to Shelly Wifi hotspot, configure your Wifi network, and search its IP address.
   - Install Tasmota using [mgos-to-tasmota](https://github.com/arendst/mgos-to-tasmota)
   - Connect to Tasmota Wifi hotspot, and configure your Wifi network.
