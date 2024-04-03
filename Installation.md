@@ -114,17 +114,16 @@ about how to configure custom server to use BETA versions channel.
 Following software can be use to install HAA firmware. They are developed and
 supported by their respective authors. If you have any suggestion or issue,
 feel free to contact them in their GitHub repositories.
-- [NodeMCU PyFlasher](https://github.com/marcelstoer/nodemcu-pyflasher)
 - [Official Flash Tools for MS Windows](https://www.espressif.com/en/support/download/other-tools)
-- [Tuya-Convert OTA Version](https://github.com/ct-Open-Source/tuya-convert/wiki)
 - [vglucas' HomeKitFlasher Tool (MS Windows)](https://github.com/vglucas/HomeKitFlasher)
+- [NodeMCU PyFlasher](https://github.com/marcelstoer/nodemcu-pyflasher)
+- [Tuya-Convert OTA Version](https://github.com/ct-Open-Source/tuya-convert/wiki)
 - [Sonoff DIY mode](https://github.com/RavenSystem/esp-homekit-devices/issues/1434#issuecomment-849478261)
-- Shelly Devices OTA Version:
+- Shelly New Plus, Mini and Pro Devices (ESP32 & ESP32-C) OTA Version:
+  - Install directly HAA using [mgos32toHAA](https://github.com/RavenSystem/mgos32toHAA)
+- Shelly Old Devices (ESP8266) OTA Version:
   - Connect to Shelly Wifi hotspot, configure your Wifi network, and search its IP address.
-  - Install Tasmota using:
-    - ESP8266 [mgos-to-tasmota](https://github.com/arendst/mgos-to-tasmota)
-    - ESP32 & ESP32C3 [mgos32-to-tasmota32](https://github.com/tasmota/mgos32-to-tasmota32)
-      - [Video](https://youtu.be/tXkaTqY86cc)
+  - Install Tasmota using [mgos-to-tasmota](https://github.com/arendst/mgos-to-tasmota)
   - Connect to Tasmota Wifi hotspot, and configure your Wifi network.
   - Install HAA from Tasmota.
 - Tasmota to HAA: Open device IP address in a web browser, go to `Firmware Upgrade` -> `Upgrade by file upload`, and use this file:
