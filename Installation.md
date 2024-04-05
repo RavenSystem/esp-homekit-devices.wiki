@@ -121,6 +121,7 @@ feel free to contact them in their GitHub repositories.
 - [Sonoff DIY mode](https://github.com/RavenSystem/esp-homekit-devices/issues/1434#issuecomment-849478261)
 - **Shelly New Plus, Mini and Pro Devices** (ESP32 & ESP32-C) OTA Version:
   - Install directly HAA using [mgos32toHAA](https://github.com/RavenSystem/mgos32toHAA)
+    - [Video with all details](https://www.youtube.com/watch?v=06YHkRkwJE4)
 - **Shelly Old Devices** (ESP8266) OTA Version:
   - Connect to Shelly Wifi hotspot, configure your Wifi network, and search its IP address.
   - Install Tasmota using [mgos-to-tasmota](https://github.com/arendst/mgos-to-tasmota)
