@@ -123,10 +123,7 @@ feel free to contact them in their GitHub repositories.
   - Install directly HAA using [mgos32toHAA](https://github.com/RavenSystem/mgos32toHAA)
     - [Video with all details](https://www.youtube.com/watch?v=06YHkRkwJE4)
 - **Shelly Old Devices** (ESP8266) OTA Version:
-  - Connect to Shelly Wifi hotspot, configure your Wifi network, and search its IP address.
-  - Install Tasmota using [mgos-to-tasmota](https://github.com/arendst/mgos-to-tasmota)
-  - Connect to Tasmota Wifi hotspot, and configure your Wifi network.
-  - Install HAA from Tasmota.
+  - Install directly HAA using [mgostoHAA](https://github.com/RavenSystem/mgostoHAA)
 - **Tasmota to HAA**: Open device IP address in a web browser, go to `Firmware Upgrade` -> `Upgrade by file upload`, and use this file:
   - ESP8266 [tasmota2haa.bin.gz](https://github.com/RavenSystem/haa/releases/latest/download/tasmota2haa.bin.gz) (Keep it compressed)
   - ESP32, ESP32C & ESP32S:
