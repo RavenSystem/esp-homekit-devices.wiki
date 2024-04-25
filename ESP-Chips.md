@@ -1,3 +1,5 @@
+## Chips
+
 |   Chip   |          CPU         |  Speed  | Cores |  RAM  | Pins | GPIOs |     WiFi      |
 |:--------:|:---------------------|:-------:|:-----:|:-----:|:----:|:-----:|:-------------:|
 | [ESP8266](https://www.espressif.com/sites/default/files/documentation/esp8266-technical_reference_en.pdf)  | Tensilica L106       |   80MHz |   1   | 160KB |  32  |   13  | 802.11n 20MHz |
@@ -9,3 +11,16 @@
 | [ESP32-C6](https://docs.espressif.com/projects/esp-idf/en/stable/esp32c6/hw-reference/index.html) | RISC-V               |  160MHz |   1   | 512KB | 32 / 40 | [18 / 26](https://docs.espressif.com/projects/esp-idf/en/stable/esp32c6/api-reference/peripherals/gpio.html) | 802.11ax 40MHz |
 
 [Official Espressif Technical Documents](https://www.espressif.com/en/support/documents/technical-documents)
+
+
+## Common GPIO Functions
+
+|   Chip   | Boot | TX  | RX  | USB- | USB+ |
+|:--------:|:----:|:---:|:---:|:-----:|:-----:|
+| ESP8266  |  0 |  1 |  3 |    |    |
+|  ESP32   |  0 |  1 |  3 |    |    |
+| ESP32-S2 |  0 | 43 | 44 | 19 | 20 |
+| ESP32-S3 |  0 | 43 | 44 |   |   |
+| ESP32-C2 |  9 | 20 | 19 |   |   |
+| ESP32-C3 |  9 | 21 | 20 |   |   |
+| ESP32-C6 |  9 | 16 | 17 |   |   |
