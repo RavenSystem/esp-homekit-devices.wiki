@@ -15,12 +15,14 @@
 
 ## Common GPIO Functions
 
-|   Chip   | Boot | TX  | RX  | USB- | USB+ |
-|:--------:|:----:|:---:|:---:|:-----:|:-----:|
+These GPIOs are normally connected in development boards:
+
+|   Chip   | Boot | UART0 TX  | UART0 RX  | USB- | USB+ |
+|:--------:|:----:|:---------:|:---------:|:----:|:----:|
 | ESP8266  |  0 |  1 |  3 |    |    |
 |  ESP32   |  0 |  1 |  3 |    |    |
 | ESP32-S2 |  0 | 43 | 44 | 19 | 20 |
-| ESP32-S3 |  0 | 43 | 44 |   |   |
-| ESP32-C2 |  9 | 20 | 19 |   |   |
-| ESP32-C3 |  9 | 21 | 20 |   |   |
-| ESP32-C6 |  9 | 16 | 17 |   |   |
+| ESP32-S3 |  0 | 43 | 44 | 19 | 20 |
+| ESP32-C2 |  9 | 20 | 19 |    |    |
+| ESP32-C3 |  9 | 21 | 20 | 18 | 19 |
+| ESP32-C6 |  9 | 16 | 17 | 12 | 13 |
