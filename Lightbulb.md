@@ -152,10 +152,10 @@ Different NRZ Lightbulbs can be declared using same GPIO but different LED range
 
 There are some hardware limitations of number of GPIOs that can be used as NRZ output, depending of used SoC. For ESP32, ESP32C AND ESP32S, Check official datasheets to know more details about RMT peripherical:
 
-|  Chip   | Max GPIOs |
-|:-------:|:---------:|
-| ESP8266 | No limit (RavenSystem's Software driver) |
-| ESP32   | 8
+|  Chip   | Max GPIOs
+|:-------:|:---------
+| ESP8266 | No limit (RavenSystem's Software driver)
+|  ESP32  | 8
 | ESP32S2 | 4
 | ESP32S3 | 4
 | ESP32C2 | 0 (NRZ is **not** supported)
