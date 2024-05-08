@@ -150,7 +150,7 @@ Different NRZ Lightbulbs can be declared using same GPIO but different LED range
 
 # NRZ Protocol
 
-There are some hardware limitations of number of GPIOs that can be used as NRZ output, depending of used SoC. For ESP32, ESP32C AND ESP32S, Check official datasheets to know more details about RMT peripherical:
+There are some hardware limitations of number of GPIOs that can be used as NRZ output, depending of used SoC. For ESP32, ESP32C AND ESP32S, check official datasheets to know more details about RMT peripheral, used by HAA NRZ:
 
 |  Chip   | Max Different GPIOs
 |:-------:|:---------
