@@ -9,7 +9,7 @@ apply the next [brightness step](#Automatic-Dimmer-Step), with a
 To activate it, ensure that light is on. Then, toggle twice switch or double
 press button. To stop, press it again once.
 
-**To use PWM, hardware must be PWM controlled. Max total PWM channels are 8.**
+**To use PWM, hardware must be PWM controlled.**
 
 | Type | Service Type |
 |:----:|:------------|
