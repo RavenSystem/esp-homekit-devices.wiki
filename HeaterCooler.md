@@ -31,7 +31,7 @@ The following configuration is available:
 | [Deadband Temperature](#Deadband-Temperature) | `"d"` | Deadband/Hysteresis of HeaterCooler
 | [Deadband Temperature Force Idle](#Deadband-Temperature-Force-Idle) | `"df"` | Deadband/Hysteresis of HeaterCooler to exec Force Idle Actions
 | [Deadband Temperature Soft On](#Deadband-Temperature-Soft-On) | `"ds"` | Deadband/Hysteresis of HeaterCooler to exec Soft On Actions
-| [Deadband Offset](#Deadband-Offset) | `"d"` | Deadband/Hysteresis offset of HeaterCooler
+| [Deadband Offset](#Deadband-Offset) | `"o"` | Deadband/Hysteresis offset of HeaterCooler
 | [Delay time to process](#Delay-time-to-process) | `"dl"` | Time in seconds to wait for process HeaterCooler logic
 | [HAA iAirZoning Index](#HAA-iAirZoning-Index) | `"ia"` | Number of HAA iAirZoning Service that manages this HeaterCooler
 | [Service Characteristics](#Service-Characteristics) ||
