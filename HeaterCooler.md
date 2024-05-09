@@ -31,6 +31,7 @@ The following configuration is available:
 | [Deadband Temperature](#Deadband-Temperature) | `"d"` | Deadband/Hysteresis of HeaterCooler
 | [Deadband Temperature Force Idle](#Deadband-Temperature-Force-Idle) | `"df"` | Deadband/Hysteresis of HeaterCooler to exec Force Idle Actions
 | [Deadband Temperature Soft On](#Deadband-Temperature-Soft-On) | `"ds"` | Deadband/Hysteresis of HeaterCooler to exec Soft On Actions
+| [Deadband Offset](#Deadband-Offset) | `"d"` | Deadband/Hysteresis offset of HeaterCooler
 | [Delay time to process](#Delay-time-to-process) | `"dl"` | Time in seconds to wait for process HeaterCooler logic
 | [HAA iAirZoning Index](#HAA-iAirZoning-Index) | `"ia"` | Number of HAA iAirZoning Service that manages this HeaterCooler
 | [Service Characteristics](#Service-Characteristics) ||
@@ -69,23 +70,23 @@ The initial state has been set to "last state before restart" (`"s":5`).
 
 # Actions
 
-| Key | Action | Description |
+|  Key  | Action | Description |
 |:------:|:------|:------------|
-| "0"  | All OFF | Turns off all components of the HeaterCooler
-| "1"  | HeaterCooler ON, Heating OFF | Turn on HeaterCooler but heating is in idle-mode
-| "2"  | HeaterCooler ON, Cooling OFF | Turn on HeaterCooler but cooling is in idle-mode
-| "3"  | HeaterCooler ON, Heating ON | HeaterCooler is active and heating
-| "4"  | HeaterCooler ON, Cooling ON | HeaterCooler is active and cooling
-| "5"  | Sensor Error | Action to perform when there is a sensor error
-| "6"  | `"f3"` triggered | Change target temperature by +0.5°C
-| "7"  | `"f4"` triggered | Change target temperature by -0.5°C
-| "8"  | HeaterCooler ON, Heating Force OFF | Turn on HeaterCooler but heating is in force idle-mode
-| "9"  | HeaterCooler ON, Cooling Force OFF | Turn on HeaterCooler but cooling is in force idle-mode
-| "10" | HeaterCooler ON, Heating Soft ON | HeaterCooler is active and heating in soft mode
-| "11" | HeaterCooler ON, Cooling Soft ON | HeaterCooler is active and cooling in soft mode
-| "12" | Close gate | Close gate when it is managed by a [HAA iAirZoning](HAA-iAirZoning) service
-| "13" | Open gate | Open gate when it is managed by a [HAA iAirZoning](HAA-iAirZoning) service
-| "14" | HeaterCooler ON | Execs only when prior state was total OFF
+| `"0"`  | All OFF | Turns off all components of the HeaterCooler
+| `"1"`  | HeaterCooler ON, Heating OFF | Turn on HeaterCooler but heating is in idle-mode
+| `"2"`  | HeaterCooler ON, Cooling OFF | Turn on HeaterCooler but cooling is in idle-mode
+| `"3"`  | HeaterCooler ON, Heating ON | HeaterCooler is active and heating
+| `"4"`  | HeaterCooler ON, Cooling ON | HeaterCooler is active and cooling
+| `"5"`  | Sensor Error | Action to perform when there is a sensor error
+| `"6"`  | `"f3"` triggered | Change target temperature by +0.5°C
+| `"7"`  | `"f4"` triggered | Change target temperature by -0.5°C
+| `"8"`  | HeaterCooler ON, Heating Force OFF | Turn on HeaterCooler but heating is in force idle-mode
+| `"9"`  | HeaterCooler ON, Cooling Force OFF | Turn on HeaterCooler but cooling is in force idle-mode
+| `"10"` | HeaterCooler ON, Heating Soft ON | HeaterCooler is active and heating in soft mode
+| `"11"` | HeaterCooler ON, Cooling Soft ON | HeaterCooler is active and cooling in soft mode
+| `"12"` | Close gate | Close gate when it is managed by a [HAA iAirZoning](HAA-iAirZoning) service
+| `"13"` | Open gate | Open gate when it is managed by a [HAA iAirZoning](HAA-iAirZoning) service
+| `"14"` | HeaterCooler ON | Execs only when prior state was total OFF
 
 Multiple actions are supported by a HeaterCooler. The [Binary Outputs](Accessory-Configuration#Binary-Outputs)
 `"r": [ ]` for each should be configured to attain the desired state.
@@ -96,7 +97,7 @@ Sensor GPIO is defined by the `"g"` key contained within the service object.
 
 | Key | Value | Description |
 |:----:|:-----:|:---|
-| "g" | GPIO # | GPIO line the temperature sensor is connected to
+| `"g"` | GPIO # | GPIO line the temperature sensor is connected to
 
 Home Accessory Architect only supports one-wire temperature sensors.
 This is a mandatory option that specifies the GPIO the sensor is attached to
@@ -118,8 +119,8 @@ service object.
 
 | Key | Value | Description |
 |:-----:|:----:|:------------|
-| "j" | 30 | **Sensor is polled every 30 seconds (_default_)**
-| | 0.1 to 65535 | Float specifying the number of seconds between polls
+| `"j"` | `30` | **Sensor is polled every 30 seconds (_default_)**
+| | `0.1` to `65535` | Float specifying the number of seconds between polls
 
 The HeaterCooler temperature is polled on a regular basis to read the
 latest values. These values are then posted to HomeKit. If this option is not
@@ -132,8 +133,8 @@ object.
 
 | Key | Value | Description |
 |:-----:|:----:|:------------|
-| "z" | 0.0 | **No offset is applied (_default_)**
-| | -∞ < 0.0 > +∞ | Offset is added to temperature value read
+| `"z"` | `0.0` | **No offset is applied (_default_)**
+| | `-∞` < `0.0` > `+∞` | Offset is added to temperature value read
 
 The accuracy of the temperature sensor varies and may sometimes read
 consistently higher or lower than the actual temperature. The temperature offset
@@ -151,8 +152,8 @@ object.
 
 | Key | Value | Description |
 |:-----:|:----:|:------------|
-| "k" | 0 | **No offset is applied (_default_)**
-| | -∞ < 0 > +∞ | Offset is added to humidity value read
+| `"k"` | `0` | **No offset is applied (_default_)**
+| | `-∞` < `0` > `+∞` | Offset is added to humidity value read
 
 The accuracy of the available one-wire sensors varies and may sometimes read
 consistently higher or lower than the actual humidity. The humidity offset
@@ -167,10 +168,10 @@ HeaterCooler type is defined by the `"w"` key contained within the service objec
 
 | Key | Type | Description |
 |:-----:|:----:|:------------|
-| "w" | 1 | **Heater (_default_)**
-| | 2 | Cooler
-| | 3 | Heater and Cooler
-| | 4 | Heater and Cooler without Auto mode
+| `"w"` | `1` | **Heater (_default_)**
+| | `2` | Cooler
+| | `3` | Heater and Cooler
+| | `4` | Heater and Cooler without Auto mode
 
 This option is used to select the type of HeaterCooler controlled by the
 device.
@@ -182,11 +183,11 @@ service object.
 
 | Key | Value | Description |
 |:-----:|:----:|:------------|
-| "m" | 10.00 | **Set minimum temperature to 10°C (_default_)**
-| | -∞ < 0.00 > +∞ | Minimum temperature allowed
+| `"m"` | `10.00` | **Set minimum temperature to 10°C (_default_)**
+| | `-∞` < `0.00` > `+∞` | Minimum temperature allowed
 
 This option is used to set the minimum temperature in °C you can set. The
-value is a floating point variable accurate to 2 decimal places e.g. 10.04.
+value is a floating point variable accurate to 2 decimal places e.g. `"m": 10.04`.
 
 # Maximum Temperature
 
@@ -195,11 +196,11 @@ service object.
 
 | Key | Value | Description |
 |:-----:|:----:|:------------|
-| "x" | 38.00 | **Set maximum temperature to 38°C (_default_)**
-| | -∞ < 0.00 > +∞ | Maximum temperature allowed
+| `"x"` | `38.00` | **Set maximum temperature to 38°C (_default_)**
+| | `-∞` < `0.00` > `+∞` | Maximum temperature allowed
 
 This option is used to set the maximum temperature in °C you can set. The
-value is a floating point variable accurate to 2 decimal places e.g. 10.04.
+value is a floating point variable accurate to 2 decimal places e.g. `"x": 40.02`.
 
 # Target Temperature Step
 
@@ -207,26 +208,26 @@ Target temperature step to use by HomeKit clients.
 
 | Key | Value | Description |
 |:-----:|:----:|:------------|
-| "st" | 0.1 | **Set step to 0.1°C (_default_)**
-| | 0.1 > +∞ | Step value allowed
+| `"st"` | `0.1` | **Set step to 0.1°C (_default_)**
+| | `0.1` > `+∞` | Step value allowed
 
 # Deadband Temperature
 
-Deadband temperature is defined by the `"d"` key contained within the
+Deadband/Hysteresis temperature is defined by the `"d"` key contained within the
 service object.
 
 | Key | Value | Description |
 |:-----:|:----:|:------------|
-| "d" | 0.00 | **Set temperature deadband to 0°C (_default_)**
-| | 0.00 > +∞ | Temperature deadband allowed
+| `"d"` | `0.00` | **Set temperature deadband to 0°C (_default_)**
+| | `0.00` > `+∞` | Temperature deadband allowed
 
 The `"d"` option is used to set the temperature deadband in °C to adjust how
 HeaterCooler works. The value is a floating point variable accurate to 2 decimal
-places e.g. 10.04.
+places e.g. `"d": 1.2`.
 
 ![HeaterCooler Deadband](https://raw.githubusercontent.com/RavenSystem/ravensystem-media/master/Thermostat_Deadband.svg)
 
-A HeaterCooler deadband (or hysteresis) is designed to lag the inputs
+A HeaterCooler deadband or hysteresis is designed to lag the inputs
 from the environment for the purposes of saving you energy and saving your
 air conditioner or furnace wear and tear from turning on and off frequently.
 
@@ -243,28 +244,47 @@ increase comfort. The deadband does not affect your HeaterCooler's operation whe
 in HEAT or COOL modes.
 
 Example: If you have an 8ºC deadband and you set your desired temperature to 22ºC
-in AUTO mode, your heating set point will be 18º and your cooling set point will
+in AUTO mode, your heating set point will be 18ºC and your cooling set point will
 be 26ºC.
 
 # Deadband Temperature Force Idle
 
-Deadband temperature force idle is defined by the `"df"` key contained within the
+Deadband/Hysteresis temperature force idle is defined by the `"df"` key contained within the
 service object.
 
 | Key | Value | Description |
 |:-----:|:----:|:------------|
-| "df" | 0.00 | **Set temperature deadband to 0°C (_default_)**
-| | 0.00 > +∞ | Temperature deadband allowed
+| `"df"` | `0.00` | **Set temperature deadband to 0°C (_default_)**
+| | `0.00` > `+∞` | Temperature deadband allowed
 
 # Deadband Temperature Soft On
 
-Deadband temperature soft on is defined by the `"ds"` key contained within the
+Deadband/Hysteresis temperature soft on is defined by the `"ds"` key contained within the
 service object.
 
 | Key | Value | Description |
 |:-----:|:----:|:------------|
-| "ds" | 0.00 | **Set temperature deadband to 0°C (_default_)**
-| | 0.00 > +∞ | Temperature deadband allowed
+| `"ds"` | `0.00` | **Set temperature deadband to 0°C (_default_)**
+| | `0.00` > `+∞` | Temperature deadband allowed
+
+# Deadband Offset
+
+Deadband/Hysteresis offset is defined by the `"o"` key contained within the
+service object.
+
+This value moves all declared deadbands to customize the HeaterCooler logic. 
+A positive value will move all deadbands in the direction of the target temperature, 
+meaning that deadbands will move to a higher temperature for heaters and to a lower temperature 
+for coolers. A negative deadband offset has the opposite effect.
+
+| Key | Value | Description |
+|:-----:|:----:|:------------|
+| `"o"` | `0.00` | **No offset is applied (_default_)**
+| | `-∞` < `0.00` > `+∞` | Offset is applied to all deadband values
+
+The `"o"` option is used to set the temperature deadband offset in °C to adjust how
+HeaterCooler works. The value is a floating point variable accurate to 2 decimal
+places e.g. `"o": -1.2`.
 
 # Delay time to process
 
@@ -272,8 +292,8 @@ Time to wait until HeaterCooler data in processed. It is used to avoid conflicts
 
 | Key | Value | Description |
 |:-----:|:----:|:------------|
-| "dl" | 3.0 | **Set delay time to 4 seconds (_default_)**
-| | 0.15 > +∞ | Delay time allowed in seconds
+| `"dl"` | `3.0` | **Set delay time to 4 seconds (_default_)**
+| | `0.15` > `+∞` | Delay time allowed in seconds
 
 # HAA iAirZoning Index
 
@@ -281,7 +301,7 @@ This service can be part of a [HAA iAirZoning](HAA-iAirZoning) service, working 
 
 | Key  | Description |
 |:----:|:------------|
-| "ai" |  Index of HAA iAirZoning service that manages this HeaterCooler
+| `"ai"` |  Index of HAA iAirZoning service that manages this HeaterCooler
 
 # Service Notifications
 
@@ -289,13 +309,13 @@ The list of notifications `"m"` supported by this service are as follows:
 
 | Value | Notification |
 |:-----:|:------------|
-| 0.02  | HeaterCooler OFF
-| 0.03  | HeaterCooler ON
-| 0.04  | Cooler mode
-| 0.05  | Heater mode
-| 0.06  | Auto mode
-| XX.Y0 | Set heater temperature to XX.Yº
-| XX.Y1 | Set cooler temperature to XX.Yº
+| `0.02`  | HeaterCooler OFF
+| `0.03`  | HeaterCooler ON
+| `0.04`  | Cooler mode
+| `0.05`  | Heater mode
+| `0.06`  | Auto mode
+| `XX.Y0` | Set heater temperature to XX.Yº
+| `XX.Y1` | Set cooler temperature to XX.Yº
 
 See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
 section for details of how to configure these notifications.
@@ -312,15 +332,15 @@ details on how to define this mandatory option.
 State inputs `"f[n]"` & Status Inputs `"g[n]"` are supported by this service.
 The supported list is:
 
-| Key | Required State |
-|:------:|:-----|
-| "f0" | HeaterCooler `OFF`
-| "f1" | HeaterCooler `ON`
-| "f3" | Change target temperature by +0.5°C
-| "f4" | Change target temperature by -0.5°C
-| "f5" | Cooler mode `ON`
-| "f6" | Heater mode `ON`
-| "f7" | Auto mode `ON`
+|  Key   | Required State
+|:------:|:-----------
+| `"f0"` | HeaterCooler `OFF`
+| `"f1"` | HeaterCooler `ON`
+| `"f3"` | Change target temperature by +0.5°C
+| `"f4"` | Change target temperature by -0.5°C
+| `"f5"` | Cooler mode `ON`
+| `"f6"` | Heater mode `ON`
+| `"f7"` | Auto mode `ON`
 
 **NOTE: Fixed states `"f5"`, `"f6"` & `"f7"` are only available when HeaterCooler
 type `3` is selected (`"w": 3`)**
@@ -339,12 +359,12 @@ more detail.
 Wildcard Actions `"y[n]"` are supported by this service.
 The supported list is:
 
-| Key | Action |
-|:------:|:-----|
-| "y0" | Trigger action when service reaches a specific temperature
-| "y1" | Trigger action when service reaches a specific humidity
-| "y2" | Trigger action when heater target temperature reaches a specific value
-| "y3" | Trigger action when cooler target temperature reaches a specific value
+|  Key   | Action
+|:------:|:-----
+| `"y0"` | Trigger action when service reaches a specific temperature
+| `"y1"` | Trigger action when service reaches a specific humidity
+| `"y2"` | Trigger action when heater target temperature reaches a specific value
+| `"y3"` | Trigger action when cooler target temperature reaches a specific value
 
 Refer to [Wildcard Actions](Accessory-Configuration#Wildcard-Actions) for
 more detail.
@@ -353,12 +373,12 @@ more detail.
 
 The Initial Lock State about Service and Physical controls.
 
-| Key  | Value | Notification |
-| :---:|:-----:|:------------|
-| "ks" | 0 | All locked
-| | 1 | Service unlocked. Physical controls locked
-| | 2 | Service locked. Physical controls unlocked
-| | 3 | **All unlocked (_default_)**
+| Key  | Value | Notification
+| :---:|:-----:|:------------
+| `"ks"` | `0` | All locked
+| | `1` | Service unlocked. Physical controls locked
+| | `2` | Service locked. Physical controls unlocked
+| | `3` | **All unlocked (_default_)**
 
 # Initial State
 
@@ -370,8 +390,8 @@ of the available values.
 
 Initial mode is defined by the `"e"` key contained within the service object.
 
-| Key | State | Description |
-|:----:|:-----:|:------------|
+| Key | State | Description
+|:----:|:-----:|:------------
 | `"e"` | `0` | Auto
 | | `1` | Heat
 | | `2` | Cool
@@ -379,12 +399,12 @@ Initial mode is defined by the `"e"` key contained within the service object.
 
 # Service Characteristics
 
-| Characteristic | Description |
-|:------:|:-----|
-| 0 | * Current Temperature
-| 1 | * Current Humidity
-| 2 | On / Off
-| 3 | Current Heater/Cooler State
-| 4 | Target Heater/Cooler State
-| 5 | Heater target temperature
-| 6 | Cooler target temperature
+| Characteristic | Description
+|:------:|:-----
+| `0` | * Current Temperature
+| `1` | * Current Humidity
+| `2` | On / Off
+| `3` | Current Heater/Cooler State
+| `4` | Target Heater/Cooler State
+| `5` | Heater target temperature
+| `6` | Cooler target temperature
