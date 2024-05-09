@@ -28,6 +28,7 @@ The following configuration is available:
 | [Deadband Humidity](#Deadband-Humidity) | `"d"` | Deadband/Hysteresis of humidifier
 | [Deadband Humidity Force Idle](#Deadband-Humidity-Force-Idle) | `"df"` | Deadband/Hysteresis of humidifier to exec Force Idle Actions
 | [Deadband Humidity Soft On](#Deadband-Humidity-Soft-On) | `"ds"` | Deadband/Hysteresis of humidifier to exec Soft On Actions
+| [Deadband Offset](#Deadband-Offset) | `"o"` | Deadband/Hysteresis offset of Humidifier
 | [Delay time to process](#Delay-time-to-process) | `"dl"` | Time in seconds to wait for process humidifier logic
 | [Service Characteristics](#Service-Characteristics) ||
 <!-- markdownlint-enable MD013 -->
@@ -183,6 +184,24 @@ service object.
 |:-----:|:----:|:------------|
 | `"ds"` | `0` | **Set humidity deadband to 0% (_default_)**
 | | `0` to `+∞` | Humidity deadband allowed
+
+# Deadband Offset
+
+Deadband/Hysteresis offset is defined by the `"o"` key contained within the
+service object.
+
+This value moves all declared deadbands to customize the Humidifier logic. 
+A positive value will move all deadbands in the direction of the target humidity, 
+meaning that deadbands will move to a higher humidity for humidifiers and to a lower humidity 
+for dehumidifiers. A negative deadband offset has the opposite effect.
+
+| Key | Value | Description |
+|:-----:|:----:|:------------|
+| `"o"` | `0` | **No offset is applied (_default_)**
+| | `-∞` < `0` > `+∞` | Offset is applied to all deadband values
+
+The `"o"` option is used to set the humidity deadband offset to adjust how
+Humidifier works. The value is an integer variable, e.g. `"o": -4`.
 
 # Delay time to process
 
