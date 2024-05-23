@@ -143,6 +143,16 @@ as follows:
 
 This option specifies a percentage. It is an integer between 0 and 100.
 
+### How to find the right correction value?
+
+It is a trial and error procedure:
+
+- Close window cover.
+- Open it at 50% in Apple Home.
+  - If real window cover position is **under 50%**, use a **higher** correction `"f":` value.
+  - If real window cover position is **above 50%**, use a **lower** correction `"f":` value.
+- Remember to close window cover before enter setup to change the correction value.
+
 # Margin
 
 Margin is defined by the `"m"` key contained within the
