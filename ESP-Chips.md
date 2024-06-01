@@ -10,6 +10,8 @@
 | [ESP32-C3](https://docs.espressif.com/projects/esp-idf/en/stable/esp32c3/hw-reference/index.html) | RISC-V               |  160MHz |   1   | 400KB |  32  | [18](https://docs.espressif.com/projects/esp-idf/en/stable/esp32c3/api-reference/peripherals/gpio.html) | 802.11n 40MHz |
 | [ESP32-C6](https://docs.espressif.com/projects/esp-idf/en/stable/esp32c6/hw-reference/index.html) | RISC-V               |  160MHz |   1   | 512KB | 32 / 40 | [18 / 26](https://docs.espressif.com/projects/esp-idf/en/stable/esp32c6/api-reference/peripherals/gpio.html) | 802.11ax 40MHz |
 
+[Espressif SoC Overview](https://www.espressif.com/en/products/socs)
+
 [Official Espressif Technical Documents](https://www.espressif.com/en/support/documents/technical-documents)
 
 
