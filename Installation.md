@@ -97,7 +97,7 @@ Tuning custom server options, it is possible to install a specified version of H
 
 - Custom server for updates: `github.com/RavenSystem/haa/releases/download/<version>`
 - Port: `443`
-- Secure connection: `Checked`
+- HTTPS: `Checked`
 
 Where `<version>` is number in format `a.b.c`
 
