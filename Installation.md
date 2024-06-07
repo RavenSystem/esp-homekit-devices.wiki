@@ -80,7 +80,7 @@ run your own HTTP web server to store and apply HAA updates Over-The-Air and avo
 external connections.
 
 To do it, you must access to web UI Setup and set following info:
-- Custom server for updates: Hostname or IP address of your server, followed of path. Ex: mynas/haa_updates
+- Update Server: Hostname or IP address of your server, followed of path. Ex: mynas/haa_updates
 Last lash must **not** be pressent.
 - Port: Port used by server. Default: 443.
 - HTTPS: If checked, server must use HTTPS with SSL or TLS protocol. Default: yes.
@@ -95,7 +95,7 @@ https://github.com/RavenSystem/haa/releases
 
 Tuning custom server options, it is possible to install a specified version of HAA.
 
-- Custom server for updates: `github.com/RavenSystem/haa/releases/download/<version>`
+- Update Server: `github.com/RavenSystem/haa/releases/download/<version>`
 - Port: `443`
 - HTTPS: `Checked`
 
