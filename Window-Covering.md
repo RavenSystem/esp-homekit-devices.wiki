@@ -160,7 +160,7 @@ service object.
 
 | Key | Value | Description |
 |:----:|:-----:|:------------|
-| `"m"` | `10` | **Percentage margin (_default_)**
+| `"m"` | `5` | **Percentage margin (_default_)**
 |  | `0` to `100` | Integer value specifying percentage
 
 This option specifies the additional working time when a cover is set to fully open
