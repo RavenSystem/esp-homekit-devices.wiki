@@ -163,9 +163,12 @@ service object.
 | `"m"` | `5` | **Percentage margin (_default_)**
 |  | `0` to `100` | Integer value specifying percentage
 
-This option specifies the additional working time when a cover is set to fully open
-or fully closed to recalibrate its position. For example, if opening working time is 18 seconds, and
+This option specifies the additional working time used by the AI algorithm when a cover is set to fully open
+or fully closed to help recalibrating its position. For example, if opening working time is 18 seconds, and
 margin is 10% (meaning 10% of 18s = 1.8s), when cover is set to fully open, stop action will exec after 1.8s cover is fully open to ensure that it is at target position.
+
+This extra time must mot be used into normal working time. When margin is used, opening and closing times must be right and precises, not shorter.
+
 It is an integer (no decimals) specifying the percentage.
 
 # Virtual Stop
