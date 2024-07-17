@@ -10,4 +10,4 @@
 
 - Non-HomeKit smart home protocols.
 - Cameras.
-- Displays.
+- Displays managed directly by HAA.
