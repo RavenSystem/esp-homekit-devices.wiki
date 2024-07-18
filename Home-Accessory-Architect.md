@@ -4,8 +4,6 @@ It is the most secure HomeKit firmware (probably), without side web access or an
 
 HAA is fully customizable with tons of options using the MEPLHAA Script.
 
-[Future features](todo-list)
-
 1. [Installation](installation)
 - [**Shelly OTA Installation**](https://github.com/RavenSystem/mgos32toHAA) [(YouTube video)](https://www.youtube.com/watch?v=06YHkRkwJE4)
 2. [Setup Mode](setup-mode)
