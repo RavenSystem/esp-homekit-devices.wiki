@@ -2,6 +2,8 @@ Home(Kit) Accessory Architect (aka HAA, aka RavenCore v2) is an advanced firmwar
 
 It is the most secure HomeKit firmware (probably), without side web access or any other backdoor.
 
+<p align="center"><img width="300" src="https://raw.githubusercontent.com/RavenSystem/ravensystem-media/master/works-with-apple-home.svg"></p>
+
 HAA is fully customizable with tons of options using the MEPLHAA Script.
 
 1. [Installation](installation)
