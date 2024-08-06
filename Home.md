@@ -71,13 +71,13 @@ about hardware...
 
 ### Here you can ask for help and share experiences with other users who use my firmwares (English, Spanish, Italian and Russian channels):
 
-[Join Official Community Chat](https://discord.com/servers/esp-homekit-devices-594630635696553994)
+[Join Official Community Chat](https://discord.com/invite/v8hyxj2)
 
-[![Discord Chat](https://img.shields.io/discord/594630635696553994?style=social)](https://discord.com/servers/esp-homekit-devices-594630635696553994)
+[![Discord Chat](https://img.shields.io/discord/594630635696553994?style=social)](https://discord.com/invite/v8hyxj2)
 
 ## Issues
 
-Issues must be used ONLY to report BUGS and collect data to solve them. Please, for questions, MEPLHAA scripts, suggestion... use [Discussions](https://github.com/RavenSystem/esp-homekit-devices/discussions) or [Discord chat](https://discord.com/servers/esp-homekit-devices-594630635696553994).
+Issues must be used ONLY to report BUGS and collect data to solve them. Please, for questions, MEPLHAA scripts, suggestion... use [Discussions](https://github.com/RavenSystem/esp-homekit-devices/discussions) or [Discord chat](https://discord.com/invite/v8hyxj2).
 
 Before opening a new issue, check if there is another of same topic.
 
