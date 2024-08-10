@@ -30,9 +30,9 @@ HAA uses 3 different firmwares with 3 different setups. Each firmware has specif
 
 | Firmware      | Setup Color | Hostname | Description
 |:--------------|:-----------:|:---------|:--------------
-| HAA MAIN      | White       | HAA-?????? or HAA-??????-Setup | Main firmware with HomeKit capabilities
-| OTA MAIN      | Blue        | HAA-??????-InstallerM | Installer of HAA MAIN and HAA BOOT
-| HAA BOOT      | Orange      | HAA-??????-InstallerB | Installer of OTA MAIN
+| HAA MAIN      | White       | `HAA-???` or `HAA-???-Setup` | Main firmware with HomeKit capabilities
+| OTA MAIN      | Blue        | `HAA-???-InstallerM` | Installer of HAA MAIN and HAA BOOT
+| HAA BOOT      | Orange      | `HAA-???-InstallerB` | Installer of OTA MAIN
 
 Different setup pages are:
 
