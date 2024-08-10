@@ -32,6 +32,7 @@ The following configuration is available:
 | [Polling Time](#polling-time) | `"j"` | Frequency value is read
 | [Service Notifications](#service-notifications) | `"m"` | Notifications received from another service
 | [Initial Lock State](#initial-lock-state) | `"ks"` | Lock state at boot
+| [Initial State](#Initial-State) | `"s"` | State an service enters on boot
 | [Wildcard Actions](#wildcard-actions) | `"y[n]"` | Perform an action when service reaches a target value
 | [Service Characteristics](#service-characteristics) ||
 
@@ -480,6 +481,20 @@ The Initial Lock State about Service.
 | | `1` | Service unlocked. Execution of actions locked
 | | `2` | Service locked. Execution of actions unlocked
 | | `3` | **All unlocked (_default_)**
+
+
+# Initial State
+
+The Initial State key is supported by this service. Free Monitor only supports `"s":5`.
+Refer to [Initial State](Accessory-Configuration#Initial-State) for details
+of the available values.
+
+Last state will be saved only when subsystem is triggered from another service, never from Free Monitor itself. 
+For example, if you want to save last value every hour (3600 seconds), you must add a service like this:
+
+```json
+{"h":0,"i":3600,"0":{"m":[[0,1]]}}
+```
 
 
 # Wildcard Actions
