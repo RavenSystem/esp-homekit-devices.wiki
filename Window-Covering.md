@@ -41,7 +41,7 @@ The following configuration is available for window coverings:
     "t": 45,
     "o": 18.3,
     "c": 14.8,
-    "f": 70,
+    "f": 40,
     "0": { "r": [ [15,1], [4] ] },
     "1": { "r": [ [15], [4,1] ] },
     "2": { "r": [ [15], [4] ] },
@@ -56,9 +56,9 @@ The following configuration is available for window coverings:
 <!-- markdownlint-enable MD013 -->
 The above example defines a Shelly 2.5 Window Covering driver with
 external switches and a status LED `"c": { "l": 0, "b": [ [2,5] ] }`.
-The opening time is defined as 18 seconds `"o": 18.3`.
-The closing time is defined as 14 seconds `"c": 14.8`.
-A non-linear correction of 70% has also been set `"f": 70`.
+The opening time is defined as 18.3 seconds `"o": 18.3`.
+The closing time is defined as 14.8 seconds `"c": 14.8`.
+A non-linear correction of 40% has also been set `"f": 40`.
 
 # Actions
 
