@@ -121,7 +121,8 @@ A variety of one-wire sensors are available and supported by HAA.
 <!-- markdownlint-disable MD013 -->
 | Key | Type | Device Type Support | Description |
 |:----:|:-----|:--------------------|-------------|
-| `"n"`  |  `1` | `22`, `23` & `24` | [DHT11](#DHT11-Sensor) Temperature and humidity sensor
+| `"n"`  |  `0` | `22`, `23` & `24` | Virtual temperature and humidity sensor, without attached hardware
+| |  `1` | `22`, `23` & `24` | [DHT11](#DHT11-Sensor) Temperature and humidity sensor
 | |  `2`  | `22`, `23` & `24` | [DHT22](#DHT22-Sensor) Type 1 **(_default_)** Temperature & humidity sensor
 | |  `3`  | `22` | [DS18B20](#DS18B20-Sensor) Temperature sensor
 | |  `4`  | `22`, `23` & `24` | [Si7021 1-Wire version](#Si7021-Sensor) Temperature and humidity sensor
