@@ -109,6 +109,13 @@ This GPIO must NOT be declared into `"io":[...]` array.
 Home Accessory Architect only supports one-wire temperature and humidity sensors.
 This is a mandatory option that specifies the GPIO the sensor is connected to.
 
+Some devices use a split 1-wire version with 2 GPIOs, like Shelly Add-on. In these cases, an array is needed to
+declare both GPIOs. For example, for Shelly Plus Add-on: `"g":[1,0]`; and for Shelly Gen1 Add-on: `"g":[3,0]`.
+
+| Key | Array Value | Description |
+|:----:|:-----:|:---|
+| `"g"` | `[ Data, Output ]` | GPIOs sensor is connected to
+
 **NOTE:** When specifying a thermistor sensor type (ADC) for ESP8266, the value of `"g"` will be
 ignored.
 
