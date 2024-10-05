@@ -72,7 +72,7 @@ Raw value is the duration, in microseconds, of a received pulse, direct or inver
 
 Example of a Occupancy Sensor service with Free Monitor reading values from a HC-SR04 Ultrasonic sensor using trigger with GPIO 4 and Echo with GPIO 5 and a threshold of 300cm:
 ```json
-{"c":{"io": [ [ [ 5 ], 1 ], [ [ 4 ], 2 ] ] }
+{"c":{"io": [ [ [ 5 ], 1 ], [ [ 4 ], 2 ] ] },
  "a":[{
   "t": 6,
   "es": [{
