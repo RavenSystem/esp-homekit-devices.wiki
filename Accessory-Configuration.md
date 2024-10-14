@@ -1344,7 +1344,7 @@ Read value from a source service characteristic and write it in a target service
 <!-- markdownlint-disable MD013 -->
 | Option | Key | Type | Description
 |--------|:----:|------| -----------
-| `[ Ss, Sc, Ts, Tc ]` | | array | Each action is an array of 4 elements.
+| `"c":[ Ss, Sc, Ts, Tc ]` | | array | Each action is an array of 4 elements.
 | [Source Service](#target-service-number) | `Ss` |  integer | Source Service index
 | Source Characteristic | `Sc`  | integer | Source Characteristic index
 | [Target Service](#target-service-number) | `Ts` |  integer | Target Service index
