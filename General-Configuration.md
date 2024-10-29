@@ -876,6 +876,8 @@ The following baudrates are supported:
 | | 4800 |
 | | 2400 |
 | | 1200 |
+| | 600 |
+| | 300 |
 
 ### Parity
 
