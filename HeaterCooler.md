@@ -316,6 +316,10 @@ The list of notifications `"m"` supported by this service are as follows:
 | `0.06`  | Auto mode
 | `XX.Y0` | Set heater temperature to XX.Yº
 | `XX.Y1` | Set cooler temperature to XX.Yº
+| `1000.0` to `1099.9` | Reduce cooler target temperature by `value - 1000.0`
+| `1100.0` to `1199.9` | Increase heater target temperature by `value - 1100.0`
+| `1200.0` to `1299.9` | Reduce cooler target temperature by `value - 1200.0`
+| `1300.0` to `1399.9` | Increase cooler target temperature by `value - 1300.0
 
 See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
 section for details of how to configure these notifications.
