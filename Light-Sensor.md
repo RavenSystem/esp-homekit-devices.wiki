@@ -46,7 +46,8 @@ Sensor type is defined by the `"n"` key contained within the service object.
 <!-- markdownlint-disable MD013 -->
 | Key | Type | Description |
 |:---:|:----:|:-------------|
-| `"n"` | `0` | ADC
+| `"n"` | `-1` | Virtual sensor
+|     | `0` | ADC (**default**)
 |     | `1` | ADC
 |     | `2` | BH1750. Requires I2C bus declaration
 <!-- markdownlint-enable MD013 -->
