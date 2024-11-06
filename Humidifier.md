@@ -225,6 +225,10 @@ The list of notifications `"m"` supported by a thermostat are as follows:
 | `-1`  | Dehumidifier mode
 | `1000` to `1100` | Set humidifier threshold humidity to `value - 1000`
 | `2000` to `2100` | Set dehumidifier threshold humidity to `value - 2000`
+| `3001` to `3100` | Reduce humidifier threshold humidity by `value - 3000`
+| `3101` to `3200` | Increase humidifier threshold humidity by `value - 3100`
+| `3201` to `3300` | Reduce dehumidifier threshold humidity by `value - 3200`
+| `3301` to `3400` | Increase dehumidifier threshold humidity by `value - 3300`
 
 See the general [Service Notifications](Accessory-Configuration#Service-Notifications)
 section for details of how to configure these notifications.
