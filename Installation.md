@@ -22,8 +22,27 @@ In order to install it, [ESPTool](https://github.com/espressif/esptool) must be 
 
 **[Alternative Third-Party Installation Tools](#third-party-installation-tools)**
 
-1. Connect your device to your FTDI adapter in flash-mode, connecting GPIO-0 to GND or holding down device button while connecting if it uses GPIO-0.
-2. Use ESPTool to flash it in your device:
+1. Connect your device to your FTDI adapter in flash-mode, connecting GPIO-0 or GPIO-9 (Depending of chip) to GND or holding down device button while connecting if it uses GPIO-0 or GPIO-9.
+
+2. If chip is unknown, use this command to know the right chip type file to flash:
+
+```shell
+python3 -m esptool flash_id
+```
+
+| Command result | File
+|:---------------|:---------------
+| `Detecting chip type... ESP8266` | [fullhaaboot.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot.bin)
+| `Detecting chip type... ESP32` and `Features: ... Dual Core ...` | [fullhaaboot_esp32.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32_1.bin)
+| `Detecting chip type... ESP32` and `Features: ... Single Core ...` | [fullhaaboot_esp32_1.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32_1.bin)
+| `Detecting chip type... ESP32-C2` and `Crystal is 40MHz` | [fullhaaboot_esp32.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32c2.bin)
+| `Detecting chip type... ESP32-C2` and `Crystal is 26MHz` | [fullhaaboot_esp32.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32c2_26.bin)
+| `Detecting chip type... ESP32-C3` | [fullhaaboot.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_es32c3.bin)
+| `Detecting chip type... ESP32-C6` | [fullhaaboot.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_es32c6.bin)
+| `Detecting chip type... ESP32-S2` | [fullhaaboot.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_es32s2.bin)
+| `Detecting chip type... ESP32-S3` | [fullhaaboot.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_es32s3.bin)
+
+3. Use ESPTool to flash it in your device:
 
 - For ESP8266 chips:
     Flash the new firmware with SPI DOUT mode (most compatible):
@@ -41,7 +60,7 @@ In order to install it, [ESPTool](https://github.com/espressif/esptool) must be 
     python3 -m esptool -b 460800 --before=default_reset --after=hard_reset write_flash -fs 2MB -fm dio 0x0 fullhaaboot_esp32....bin
     ```
 
-3. You must configure WiFi network, and you can configure your MEPLHAA Script.
+4. You must configure WiFi network, and you can configure your MEPLHAA Script.
 **At this step, Some devices need additional power to work, and must be
 connected to mains instead USB adapter.**
 To configure WiFi settings, device generates its own WiFi in AP mode. You must
@@ -49,7 +68,7 @@ connect to it in order to setup your WiFi network. Simply take your iOS device,
 go to Setting -> WiFi, and search a SSID with **HAA-** followed of last MAC
 address, connect to it, and wait a few seconds until connects.
 
-4. One your device is connected to HAA Wifi, open a web browser (Safari) and type:
+5. One your device is connected to HAA Wifi, open a web browser (Safari) and type:
 
 ```shell
 http://192.168.4.1:4567
@@ -58,7 +77,7 @@ http://192.168.4.1:4567
 A setup web page appears showing you all configuration options. Configure them 
 as your needs and click Save. Remember to configure [SPI Flash mode](setup-mode#spi-flash-mode). 
 
-5. To finish initial setup, click Save button and wait about 10 minutes until
+6. To finish initial setup, click Save button and wait about 10 minutes until
 process finish (While installation is working, device doesn't show anything,
 and buttons don't work). After that, if you configured a MEPLHAA Script, you will be able to add your accessory to your
 HomeKit ecosystem using Home App; if there is not script, device will boot in setup mode.
