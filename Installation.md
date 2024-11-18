@@ -35,12 +35,12 @@ python3 -m esptool flash_id
 | `Detecting chip type... ESP8266` | [fullhaaboot.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot.bin)
 | `Detecting chip type... ESP32` and `Features: ... Dual Core ...` | [fullhaaboot_esp32.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32_1.bin)
 | `Detecting chip type... ESP32` and `Features: ... Single Core ...` | [fullhaaboot_esp32_1.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32_1.bin)
-| `Detecting chip type... ESP32-C2` and `Crystal is 40MHz` | [fullhaaboot_esp32.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32c2.bin)
-| `Detecting chip type... ESP32-C2` and `Crystal is 26MHz` | [fullhaaboot_esp32.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32c2_26.bin)
-| `Detecting chip type... ESP32-C3` | [fullhaaboot.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_es32c3.bin)
-| `Detecting chip type... ESP32-C6` | [fullhaaboot.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_es32c6.bin)
-| `Detecting chip type... ESP32-S2` | [fullhaaboot.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_es32s2.bin)
-| `Detecting chip type... ESP32-S3` | [fullhaaboot.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_es32s3.bin)
+| `Detecting chip type... ESP32-C2` and `Crystal is 40MHz` | [fullhaaboot_esp32c2.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32c2.bin)
+| `Detecting chip type... ESP32-C2` and `Crystal is 26MHz` | [fullhaaboot_esp32c2_26.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32c2_26.bin)
+| `Detecting chip type... ESP32-C3` | [fullhaaboot_es32c3.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_es32c3.bin)
+| `Detecting chip type... ESP32-C6` | [fullhaaboot_es32c6.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_es32c6.bin)
+| `Detecting chip type... ESP32-S2` | [fullhaaboot_es32s2.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_es32s2.bin)
+| `Detecting chip type... ESP32-S3` | [fullhaaboot_es32s3.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_es32s3.bin)
 
 3. Use ESPTool to flash it in your device:
 
