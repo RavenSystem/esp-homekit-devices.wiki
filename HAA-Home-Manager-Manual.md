@@ -31,3 +31,52 @@ Shows selected logs:
 - HomeKit Logs.
 - mDNS Logs.
 
+## Managing Scripts
+
+Each entry contains information about the device and its script:
+
+### HAA Device assigned
+
+This is optional and it is showed at top. With `Assign` and `Release` buttons, you can add or remove attached HAA device.
+
+When there is an assigned HAA device, you can `Get Script` or `Upload` MEPLHAA Script to the device. This is done using HomeKit SDK. Setup mode never is used.
+
+### Home Information
+
+When there is an assigned HAA device, information about Accessory Name, Room and Home are present. This information is taken in the moment when HAA device were assigned.
+
+### Device Type
+
+This is an optional field to categorice your devices.
+
+### Description and notes
+
+An optional field where you are free to write all you want about the device, script, etc.
+
+### Buttons
+
+#### MEPLHAA Script
+
+Open the script to view and edit it. Backup scripts cannot be edited. If you want to edit a backup, duplicate it and work over the new.
+
+#### Get Script
+
+Retrieve the current running script from the assigned HAA device.
+
+#### Upload Script
+
+Upload the stored script to the assigned HAA device, allowing to `Reset HomeKit ID`. Before upload the script, App will try to save a backup of the running scripts from the HAA device.
+
+#### Export
+
+Create a text file containing all information of the current entry to send over the selected way.
+
+#### Assing
+
+This option is showed only when you access scripts from HAA Setup Service of an HAA device.
+
+It attaches current HAA device to the script entry, allowing to Get and Upload Scripts.
+
+#### Release
+
+Removes attached HAA device of the script entry.
