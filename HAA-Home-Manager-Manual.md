@@ -8,7 +8,7 @@
 
 - Delete entries go to Trash.
 
-- Scripts in Trash are removed automatically after 30 days. 
+- Scripts in Trash are removed automatically after 30 days.
 
 ### Backup All Device Scripts
 
