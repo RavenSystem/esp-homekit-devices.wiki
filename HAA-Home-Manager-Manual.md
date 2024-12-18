@@ -47,7 +47,7 @@ Shows selected logs:
 
 - This is optional and it is showed at top. With `Assign` and `Release` buttons, you can add or remove attached HAA device.
 
-- When there is an assigned HAA device, you can `Get Script` or `Upload` MEPLHAA Script to the device. This is done using HomeKit SDK. Setup mode never is used.
+- When there is an assigned HAA device, you can `Get Script` or `Upload Script` MEPLHAA Script to the device. This is done using HomeKit SDK. Setup mode never is used.
 
 ### Home Information
 
@@ -82,7 +82,6 @@ Shows selected logs:
 #### Assing
 
 - This option is showed only when you access scripts from HAA Setup Service of an HAA device.
-
 - It attaches current HAA device to the script entry, allowing to Get and Upload Scripts.
 
 #### Release
