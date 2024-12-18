@@ -39,6 +39,8 @@ Shows selected logs:
 
 ## Managing Scripts
 
+- You can access to `Scripts Database` from `Tools`, or from the option `MEPLHAA Scripts Manage` of each Setup Service of HAA Devices.
+- Accessing from HAA Setup Service, only unassigned scripts or assigned to this HAA device will be showed.
 - Each entry contains information about the device and its script:
 
 ### HAA Device assigned
