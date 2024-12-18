@@ -1,4 +1,4 @@
-A battery service with "low battery" threshold. Battery level must be set using [Free Monitor](free-monitor) or [Service Notifications](#service-notifications).
+A battery service with "low battery" threshold. Battery level and charging status must be set using [Free Monitor](free-monitor) or [Service Notifications](#service-notifications).
 
 This service was implemented in firmware version `1.8.0`
 <!-- FIXME: Remove this line after December 2022 -->
@@ -56,7 +56,7 @@ When battery level changes, if new value is equal or under this, low battery sta
 
 # Actions
 
-These actions are onkly related to LOW battery threshold, and will be triggered when its state changes.
+These actions are only related to LOW battery threshold, and will be triggered when its state changes.
 <!-- markdownlint-disable MD013 -->
 | Key | Action | Description |
 |:----:|:-------|:------------|
