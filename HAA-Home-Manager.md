@@ -4,8 +4,6 @@ HAA Home Manager is the best companion App for your HomeKit accessories running 
 
 [Manual and How to Use](HAA-Home-Manager-Manual)
 
-HAA Home Manager is the best companion App for your HomeKit accessories running Home Accessory Architect firmware.
-
 With this App, you can access to extra HAA firmware features:
 - Update your HAA devices and enter setup mode without declaring any extra switch or control.
 - Open HAA Setup Web directly.
