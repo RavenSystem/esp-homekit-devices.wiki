@@ -990,6 +990,7 @@ The array must have all needed system actions.
 | `2` | Search for OTA firmware update
 | `3` | Disconnect and reconnect to Wifi
 | `4` | Reconnect to Wifi resetting network interface
+| `5` | Disconnect from Wifi. An additional way to reconnect to Wifi is needed.
 
 See [Actions Example 4](#actions-example-4) for an example.
 
