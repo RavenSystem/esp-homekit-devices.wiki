@@ -103,4 +103,10 @@ The Initial Lock State about Service and Physical controls.
 | Characteristic | Description |
 |:------:|:-----|
 | `0` | Battery % value
-| `1` | Low battery threshold
+| `1` | Low battery warning
+|     | `0` -> Warning OFF
+|     | `1` -> Warning ON
+| `2` | Charging Status
+|     | `0` -> Not charging
+|     | `1` -> Charging
+|     | `2` -> Not chargeable
