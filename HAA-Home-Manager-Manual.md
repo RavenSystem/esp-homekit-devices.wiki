@@ -4,6 +4,12 @@
 
 - The vault that contains all your MEPLHAA Scripts, including backups.
 
+- With swipe gestures, you can duplicate and delete them.
+
+- Delete entries go to Trash.
+
+- Scripts in Trash are removed automatically after 30 days. 
+
 ### Backup All Device Scripts
 
 - App downloads the current running script of each HAA device. This feature uses HomeKit SDK, meaning that communication is done in a safe and private way through your local network.
