@@ -12,7 +12,7 @@
 
 ### Backup All Device Scripts
 
-- App downloads the current running script of each HAA device. This feature uses HomeKit SDK, meaning that communication is done in a safe and private way through your local network.
+- App downloads the current running script of each HAA device. This feature uses HomeKit SDK, meaning that communication is done in a safe and private way through your local network. HAA devices must be added to Apple Home, and be responsive.
 
 - Backup scripts are labeled with a blue `B` flag in the list. These scripts only allow to change device type and description.
 
@@ -67,11 +67,11 @@ Shows selected logs:
 
 #### Get Script
 
-- Retrieve the current running script from the assigned HAA device.
+- Retrieve the current running script from the assigned HAA device. This is done using HomeKit SDK, not setup mode, meaning that your device keeps its normal operation. HAA device must be added to Apple Home, and be responsive.
 
 #### Upload Script
 
-- Upload the stored script to the assigned HAA device, allowing to `Reset HomeKit ID`. Before upload the script, App will try to save a backup of the running scripts from the HAA device.
+- Upload the stored script to the assigned HAA device, allowing to `Reset HomeKit ID`. Before upload the script, App will try to save a backup of the running scripts from the HAA device. It must be added to Apple Home, and be responsive.
 
 #### Export
 
