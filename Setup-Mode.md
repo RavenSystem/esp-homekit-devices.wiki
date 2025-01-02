@@ -52,7 +52,7 @@ To enter setup mode, there are different ways:
 
 - **System action "1"**: You can declare a [system action](accessory-configuration#system-actions) to enter setup mode in any [HAA service](service-types). You can secure this method by [declaring a time](general-configuration#setup-mode-timer) after device boot to perform it.
 
-- **Emergency Setup Mode**: If a device has its power cut or freezes within 2 seconds of boot, next time it boots, it will go directly to setup mode. This method is always available and is independent from script or Apple Home.
+- **Emergency Setup Mode**: If a device has its power cut or freezes within 2 seconds of boot, next time it boots, it will go directly to setup mode. This method is always available and is independent from script or Apple Home. [See video](https://youtu.be/df49x8G516E)
 
 **If the device's configured WiFi network is unavailable** and [WiFi AP](#wifi-ap) is enabled, when entering setup mode
 it will switch to AP mode if it is enabled and you will need to connect directly to it via the
