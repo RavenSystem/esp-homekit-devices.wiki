@@ -4,7 +4,7 @@ Open a Terminal, and launch following command to install Python3 from Apple:
 xcode-select --install
 ```
 
-If system asks about install Developer Tools for macOS, do it.
+A new window will appear asking about install Developer Tools for macOS. Click on Install.
 
 Next, update pip (Python package manager) and install ESPTool:
 ```shell
