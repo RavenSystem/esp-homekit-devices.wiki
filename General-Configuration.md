@@ -28,7 +28,7 @@ This section is optional, and default values will be used if you don't use it.
 | [Ping Gateway Watchdog](#ping-gateway-watchdog) | `"w"` | disabled | integer | Network watchdog action
 | [Software PWM Frequency](#software-pwm-frequency) | `"q"` | `305` | integer | Set a custom software PWM frequency
 | [Hardware PWM Frequency](#hardware-pwm-frequency) | `"y"` | `[5000,5000,...]` | array | Set custom hardware PWM frequencies
-| [Zero Cross GPIO](#zero-cross-gpio) | `"zc"` | none | array | Configure Zero-Cross GPIO
+| [Zero Cross GPIO for PWM](#zero-cross-gpio-for-pwm) | `"zc"` | none | array | Configure Zero-Cross GPIO to use with PWM
 | [HAA Setup Service](#haa-setup-service) | `"s"` | `1` | integer | Set accessory number where HAA Setup Service will be
 | [UART Configuration](#uart-configuration) | `"r"` | none | array | UART configuration settings
 | [IR Configuration](#infra-red-configuration) | `"t"`<br>`"j"`<br>`"x"`<br>`"p"` | none | integer<br>integer<br>integer<br>string | Infra-red configuration settings
@@ -275,7 +275,7 @@ be set from 1Hz to 29KHz. The default is 5KHz.
 A custom PWM frequency is predominantly used when controlling lighting. Setting `"y"` 
 to lower values may result in lights blinking very fast.
 
-## Zero Cross GPIO
+## Zero Cross GPIO for PWM
 
 Enables Software PWM to be used by Zero-Cross detection. [PWM Frequency](#custom-pwm-frequency) should be double of AC frequency, and even a bit more (Double + 10%). For example, for AC 50Hz, a right value of [PWM Frequency](#custom-pwm-frequency) could be `"q" : 110`.
 
