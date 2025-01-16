@@ -816,7 +816,7 @@ See [Action Example 3](#actions-example-3) for an example.
 
 The binary output array is defined by the `"r"` key within a service object.
 
-Each object must be an array `[ gpio, value, inching ]`
+Each object must be an array `[ gpio, value, inching, trigger gpio, trigger gpio mode ]`
 
 `value` and `inching` are optional, and default will be used if any is missed.
 
