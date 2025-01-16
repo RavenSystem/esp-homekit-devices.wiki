@@ -891,10 +891,17 @@ Trigger GPIO must be declared as Input into `"io":[...]` array. See [GPIOs Confi
 
 | Key | Value | Description
 |:----:|:-----:|:---
-| `gpio mode` | none | Trigger GPIO Mode
+| `gpio mode` | `0` | **Disable Trigger GPIO (_default_)**
+|  | integer | Trigger GPIO Mode
 
 This option specifies the level to be detected in the trigger GPIO input pin. When this change occurs in the 
 trigger GPIO, the output GPIO will be set at the configured level.
+
+| Type | Description |
+|:-----:|:------------|
+| `1` | LOW to HIGH
+| `2` | HIGH to LOW
+| `3` | Both
 
 ## Service Notifications
 
