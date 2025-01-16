@@ -825,6 +825,8 @@ Each object must be an array `[ gpio, value, inching ]`
 | [Output GPIO](#output-gpio) | `gpio` | none | integer | GPIO changed on result of an action
 | [Value](#value ) | `value` | `0` | integer | Binary level to apply to the output GPIO
 | [Inching](#inching) | `inching` | none | float | Time period before returning pin to previous state
+| [Trigger GPIO](#trigger-gpio) | `gpio` | none | integer | GPIO used as trigger to exec current binary action
+| [Trigger GPIO Mode](#trigger-gpio-mode) | `gpio mode` | none | integer | Input mode used by the trigger GPIO
 
 The binary output array contains a list of GPIO level changes to perform when
 an action is invoked e.g. Set GPIO 12 low `[ 12, 0 ]` or set
@@ -873,6 +875,26 @@ seconds e.g. `[ 12, 1, 1.34 ]` will result in a period of 1.34 seconds elapsing
 before the output pin is returned to its previous state.
 The time can be specified in hundredths of seconds.
 **NOTE: Positive values only are allowed**
+
+### Trigger GPIO
+
+| Key | Value | Description
+|:----:|:-----:|:---
+| `gpio` | none | Trigger GPIO
+
+This option specifies the GPIO to be used as trigger to exec the binary action. Very useful when device has a 
+zero-cross detector, to trigger relays when AC voltage is 0V, extending lifetime of relays and stuffs connected to them. 
+
+Trigger GPIO must be declared as Input into `"io":[...]` array. See [GPIOs Configuration](gpios-configuration)
+
+### Trigger GPIO Mode
+
+| Key | Value | Description
+|:----:|:-----:|:---
+| `gpio mode` | none | Trigger GPIO Mode
+
+This option specifies the level to be detected in the trigger GPIO input pin. When this change occurs in the 
+trigger GPIO, the output GPIO will be set at the configured level.
 
 ## Service Notifications
 
