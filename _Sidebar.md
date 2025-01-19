@@ -27,7 +27,7 @@
 [Lightbulb](lightbulb)<br>
 [Lock Mechanism](lock-mechanism)<br>
 [Sensors](sensors)<br>
-[Power Measure](power-measure)<br>
+[Power Monitor](power-monitor)<br>
 [Security System](security-system)<br>
 [Stateless Button & Doorbell](stateless-button)<br>
 [Switch & Outlet](switches)<br>
