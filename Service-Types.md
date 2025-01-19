@@ -33,7 +33,7 @@ one of the predefined types and then refer to the type specific information.
 | | `60` | [TV](tv-service)
 | | `65` | [Fan](fan)
 | | `70` | [Battery](battery)
-| | `75` | [Power Measure](power-measure)
+| | `75` | [Power Monitor](power-monitor)
 | | `80` | [Free Monitor](free-monitor)
 | | `81` | [Free Monitor Accumulative](free-monitor)
 | | `95` | [Data History](data-history)
