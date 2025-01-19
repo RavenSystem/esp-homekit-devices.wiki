@@ -1,5 +1,4 @@
-
-Power measuring characteristics can be added as extra service to any accessory and the power measurements
+Power monitor characteristics can be added as extra service to any accessory and the power measurements
 can be reported to HomeKit.
 
 You will need to use [**HAA Home Manager**](HAA-Home-Manager) or other compatible HomeKit application to access
@@ -8,15 +7,15 @@ the values that these sensors are reporting.
 It is possible to declare this service as primary, but it is not recommended because it
 is incompatible with Apple's Home App and an incompatible icon will appear.
 
-To declare a power measuring service type, 
+To declare a power monitor service type, 
 
 | Type | Service Type |
 |:----:|:------------|
-| `75` | Power measure
+| `75` | Power Monitor
 
-Below are details on how to setup and use the power measurement capabilities.
+Below are details on how to setup and use the power monitor capabilities.
 
-The following configuration options are available for power measure:
+The following configuration options are available for power monitor:
 
 <!-- markdownlint-disable MD013 -->
 | Section | Key | Description |
