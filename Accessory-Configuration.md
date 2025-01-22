@@ -887,6 +887,8 @@ zero-cross detector, to trigger relays when AC voltage is 0V, extending lifetime
 
 Trigger GPIO must be declared as Input into `"io":[...]` array. See [GPIOs Configuration](gpios-configuration)
 
+For a better synchronization, you can declare a [Zero Cross delay time](general-configuration#zero-cross-interrupt-delay).
+
 ### Trigger GPIO Mode
 
 | Key | Value | Description
