@@ -307,7 +307,7 @@ Example: `"zd":3.6`
 
 | Key | Value | Description
 |:----:|:-----:|:---
-| `"zc"` | `0` | Disable (_default_)
+| `"zd"` | `0` | Disable (_default_)
 |  | float | Delay, in milliseconds
 
 ## HAA Setup Service
