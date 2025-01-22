@@ -29,6 +29,7 @@ This section is optional, and default values will be used if you don't use it.
 | [Software PWM Frequency](#software-pwm-frequency) | `"q"` | `305` | integer | Set a custom software PWM frequency
 | [Hardware PWM Frequency](#hardware-pwm-frequency) | `"y"` | `[5000,5000,...]` | array | Set custom hardware PWM frequencies
 | [Zero Cross GPIO for PWM](#zero-cross-gpio-for-pwm) | `"zc"` | none | array | Configure Zero-Cross GPIO to use with PWM
+| [Zero Cross Interrupt Delay](#zero-cross-interrupt-delay) | `"zd"` | `0` | float | Configure Zero-Cross Interrupt delay for [Binary Outputs](accessory-configuration#binary-outputs)
 | [HAA Setup Service](#haa-setup-service) | `"s"` | `1` | integer | Set accessory number where HAA Setup Service will be
 | [UART Configuration](#uart-configuration) | `"r"` | none | array | UART configuration settings
 | [IR Configuration](#infra-red-configuration) | `"t"`<br>`"j"`<br>`"x"`<br>`"p"` | none | integer<br>integer<br>integer<br>string | Infra-red configuration settings
@@ -295,6 +296,19 @@ Depending of how Zero-Cross hardware works, it is necessary to select correct in
 | `1` | LOW to HIGH
 | `2` | HIGH to LOW
 | `3` | Both
+
+## Zero Cross Interrupt Delay
+
+Time, in milliseconds, used as delay for [Binary Output Actions](accessory-configuration#binary-outputs) when a trigger GPIO is used. The declared delay is the same for all Zero Cross Interrupts (ISR).
+
+This is very useful to synchronize GPIOs changes with the 0V of an AC wave.
+
+Example: `"zd":3.6`
+
+| Key | Value | Description
+|:----:|:-----:|:---
+| `"zc"` | `0` | Disable (_default_)
+|  | float | Delay, in milliseconds
 
 ## HAA Setup Service
 
