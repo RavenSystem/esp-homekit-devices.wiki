@@ -7,6 +7,8 @@ numeric value from any characteristic of any service, even from hidden services.
 
 [HAA Home Manager App](HAA-Home-Manager) is needed to read data history. Other third-party HomeKit clients will not work. It will save all data in your device only opening it. There is not needed to enter into each data history service.
 
+If more than one Data History Service is used in the same device, set different names to them.
+
 A NTP server is required in order to this service works.
 
 This service can be declared as a main service of an accessory, however, it is recommended to setup it into extra services array, but it must be declared in MEPLHAA script after target service.
