@@ -901,8 +901,8 @@ The following options are supported:
 | Key | Value | Description |
 |:----:|:-----:|:---|
 | "p" | 0 | **None (_default_)**
-| | 1 | Even
-| | 2 | Odd
+| | 1 | Odd
+| | 2 | Even
 
 ### Stop Bits
 
