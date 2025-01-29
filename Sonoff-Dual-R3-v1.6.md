@@ -2,7 +2,7 @@
 
 Main CHIP: ESP32 Dual Core.
 
-With built-in Rc snubbers for inductive loads: 1A max.
+With built-in RC snubber for inductive loads: 1A max.
 
 Power Energy Meter: CSE7761:
 
