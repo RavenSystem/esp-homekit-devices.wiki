@@ -34,14 +34,15 @@ Only wired flash.
 
 ## MEPLHAA Scripts
 
-### 2 Switches
-- HomeKit switches at different rooms in Apple Home.
 - Relay switching by Zero-Cross Detection at GPIO 4.
-  - Switches at 0V before positive wave.
+  - Switching at 0V before positive wave.
   - Calibrated with oscilloscope by @TriderG75.
-- S1 and S2: physical switches.
 - Built-in Button: Setup Mode holding it for 8 seconds.
 - Power Metering not working yet.
+
+### 2 Switches
+- HomeKit switches at different rooms in Apple Home.
+- S1 and S2: physical switches.
 
 ```json
 {"c":{"zd":3.8,"io":[[[27,14,13],2],[[32,33,0],6],[[4],1]],
@@ -60,15 +61,10 @@ Only wired flash.
 ```
 
 ### Window Covering
-- Relay switching by Zero-Cross Detection at GPIO 4.
-  - Switches at 0V before positive wave.
-  - Calibrated with oscilloscope by @TriderG75.
 - S1 and S2: physical switch.
-- Built-in Button: Setup Mode holding it for 8 seconds.
 - Times:
   - Open: 18.3s
   - Close: 14.8s
-- Power Metering not working yet.
 
 ```json
 {"c":{"zd":3.8,"io":[[[27,14,13],2],[[32,33,0],6],[[4],1]],
