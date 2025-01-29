@@ -28,7 +28,7 @@ Datasheets:
   - S2: GPIO 33
 - Status LED: GPIO 13
 
-# Flash
+## Flash
 
 Only wired flash.
 
