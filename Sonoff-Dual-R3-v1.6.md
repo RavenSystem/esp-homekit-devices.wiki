@@ -1,7 +1,5 @@
 # Sonoff Dual R3 v1.6
 
-## Information
-
 Main CHIP: ESP32 Dual Core.
 
 Power Energy Meter: CSE7761:
@@ -10,7 +8,7 @@ Datasheets:
 - [DS_CSE7761_V2.1.pdf](https://github.com/user-attachments/files/18591797/DS_CSE7761_V2.1.pdf)
 - [DS_CSE7761_V2.1-EN.pdf](https://github.com/user-attachments/files/18591805/DS_CSE7761_V2.1-EN.pdf)
 
-### Connections
+## Connections
 
 - UART:
   - Speed: 38400
