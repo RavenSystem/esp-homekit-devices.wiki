@@ -1,4 +1,6 @@
-# Information
+# Sonoff Dual R3 v1.6
+
+## Information
 
 Main CHIP: ESP32 Dual Core.
 
@@ -8,7 +10,7 @@ Datasheets:
 - [DS_CSE7761_V2.1.pdf](https://github.com/user-attachments/files/18591797/DS_CSE7761_V2.1.pdf)
 - [DS_CSE7761_V2.1-EN.pdf](https://github.com/user-attachments/files/18591805/DS_CSE7761_V2.1-EN.pdf)
 
-## Connections:
+### Connections
 
 - UART:
   - Speed: 38400
@@ -30,9 +32,9 @@ Datasheets:
 
 Only wired flash.
 
-# MEPLHAA Scripts:
+## MEPLHAA Scripts:
 
-## 2 Switches
+### 2 Switches
 - Relay switching by Zero-Cross Detection at GPIO 4.
   - Switches at 0V before positive wave.
   - Calibrated with oscilloscope by @TriderG75.
