@@ -35,7 +35,7 @@ Only wired flash.
 ## MEPLHAA Scripts
 
 ### 2 Switches
-- Switches at different rooms in Apple Home.
+- HomeKit switches at different rooms in Apple Home.
 - Relay switching by Zero-Cross Detection at GPIO 4.
   - Switches at 0V before positive wave.
   - Calibrated with oscilloscope by @TriderG75.
