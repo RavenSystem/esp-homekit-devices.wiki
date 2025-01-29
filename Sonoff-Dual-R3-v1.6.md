@@ -1,5 +1,3 @@
-# Sonoff Dual R3 v1.6
-
 Main Chip: ESP32 Dual Core.
 
 With built-in RC snubber for inductive loads: 1A max.
