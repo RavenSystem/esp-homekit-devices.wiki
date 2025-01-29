@@ -1,10 +1,10 @@
 # Sonoff Dual R3 v1.6
 
-Main CHIP: ESP32 Dual Core.
+Main Chip: ESP32 Dual Core.
 
 With built-in RC snubber for inductive loads: 1A max.
 
-Power Energy Meter: CSE7761:
+Power Energy Meter Chip: CSE7761:
 
 Datasheets:
 - [DS_CSE7761_V2.1.pdf](https://github.com/user-attachments/files/18591797/DS_CSE7761_V2.1.pdf)
