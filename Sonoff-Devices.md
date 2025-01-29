@@ -1,3 +1,5 @@
+- [Sonoff Dual R3 v1.6](Sonoff-Dual-R3-v1.6)
+
 |Model|Chip|Functions|GPIOs and notes| MEPLHAA script |
 |:----|:--:|:--------|:--------------|:---------------|
 |Sonoff Basic R1 R2 R3/SV/Mini/TH/POW|ESP8266|Switch||`{"c":{"io":[[[12,13],2],[[0],6]],"l":13,"b":[[0,5]]},"a":[{"0":{"r":[[12]]},"1":{"r":[[12,1]]},"b":[[0]]}]}`|
