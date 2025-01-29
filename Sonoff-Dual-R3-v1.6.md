@@ -9,14 +9,14 @@ Datasheets:
 - [DS_CSE7761_V2.1-EN.pdf](https://github.com/user-attachments/files/18591805/DS_CSE7761_V2.1-EN.pdf)
 
 ## Connections
-
-- UART:
-  - Speed: 38400
-  - Parity: Even
-  - Stopbits: 1
-- TX Pin: GPIO 25.
-- RX Pin: GPIO 26.
-- Pulse2 Pin: GPIO 4.
+- CSE7761:
+  - UART:
+    - Speed: 38400
+    - Parity: Even
+    - Stopbits: 1
+    - TX Pin: GPIO 25.
+    - RX Pin: GPIO 26.
+  - Pulse2 Pin: GPIO 4.
 - Relays:
   - Lout 1: GPIO 27
   - Lout 2: GPIO 14
