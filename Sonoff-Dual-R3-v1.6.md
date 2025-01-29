@@ -3,6 +3,13 @@
 Main CHIP: ESP32 Dual Core.
 
 Power Energy Meter: CSE7761:
+
+Datasheets:
+- [DS_CSE7761_V2.1.pdf](https://github.com/user-attachments/files/18591797/DS_CSE7761_V2.1.pdf)
+- [DS_CSE7761_V2.1-EN.pdf](https://github.com/user-attachments/files/18591805/DS_CSE7761_V2.1-EN.pdf)
+
+## Connections:
+
 - UART:
   - Speed: 38400
   - Parity: Even
@@ -18,10 +25,6 @@ Power Energy Meter: CSE7761:
   - S1: GPIO 32
   - S2: GPIO 33
 - Status LED: GPIO 13
-
-Datasheets:
-- [DS_CSE7761_V2.1.pdf](https://github.com/user-attachments/files/18591797/DS_CSE7761_V2.1.pdf)
-- [DS_CSE7761_V2.1-EN.pdf](https://github.com/user-attachments/files/18591805/DS_CSE7761_V2.1-EN.pdf)
 
 # Flash
 
