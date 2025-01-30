@@ -76,6 +76,8 @@ Where `N` is the device flash size, in MB (Megabytes).
     python3 -m esptool -b 460800 --before=default_reset --after=hard_reset write_flash -fs 2MB -fm dio 0x0 fullhaaboot_esp32....bin
     ```
 
+**Tip:** in macOS, instead writing the filename `fullhaaboot...bin`, you can drag and drop file from Finder to Terminal window.
+
 5. You must configure WiFi network, and you can configure your MEPLHAA Script.
 **At this step, Some devices need additional power to work, and must be
 connected to mains instead USB adapter.**
