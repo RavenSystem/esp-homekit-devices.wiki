@@ -26,6 +26,12 @@ In order to install it, [ESPTool](https://github.com/espressif/esptool) must be 
 
 1. Connect your device to your FTDI adapter in flash-mode, connecting GPIO-0 (ESP8266, ESP32, ESP32-S) or GPIO-9 (ESP32-C) to GND or holding down device button while connecting if it uses GPIO-0 or GPIO-9.
 
+- TX -> RX
+- RX -> TX
+- VCC -> 3V3
+- GND -> GND
+- GPIO-0/9 -> GND
+
 2. If the chip is unknown, use this ESPTool command to know the chip and the right file to flash:
 
 ```shell
