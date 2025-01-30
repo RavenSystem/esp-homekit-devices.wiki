@@ -36,7 +36,7 @@ Only wired flash.
   - Switching at 0V before positive wave.
   - Calibrated with oscilloscope by @TriderG75.
 - Built-in Button: Setup Mode holding it for 8 seconds.
-- Power Metering and temperature not working yet.
+- Power Metering not working yet.
 
 ### 2 Switches
 - HomeKit switches at different rooms in Apple Home.
