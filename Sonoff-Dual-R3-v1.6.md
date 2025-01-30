@@ -44,7 +44,7 @@ Only wired flash.
 - Protections:
   - Overvoltage: 250V.
   - Per channel overcurrent: 10A.
-  - per channel overpower: 2200W.
+  - Per channel overpower: 2200W.
 
 ```json
 {"c":{"zd":3.8,"io":[[[27,14,13],2],[[32,33,0],6],[[4],1]],"r":[{"n":10,"s":38400,"p":2,"g":[25,26]}],"l":13,"b":[[0]],
