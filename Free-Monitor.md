@@ -453,7 +453,8 @@ service object.
 | Key | Value | Description |
 |:-----:|:----:|:------------|
 | `"j"` | `30` | Value is polled every 30 seconds **(_default_)**
-| | `0.1` to `65535` | Float specifying the number of seconds between polls
+| | `0.01` to `65535` | Float specifying the number of seconds between polls
+| | `0` | Disable. Free Monitor must be called using [Service Notifications](#service-notifications)
 
 Value is polled on a regular basis to read the
 latest values. These values are then posted to HomeKit. If this option is not
