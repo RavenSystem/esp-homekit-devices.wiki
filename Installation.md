@@ -24,7 +24,7 @@ In order to install it, [ESPTool](https://github.com/espressif/esptool) must be 
 
 **[Alternative Third-Party Installation Tools](#third-party-installation-tools)**
 
-1. Connect your device to your FTDI adapter in flash-mode, connecting GPIO-0 or GPIO-9 (Depending of chip) to GND or holding down device button while connecting if it uses GPIO-0 or GPIO-9.
+1. Connect your device to your FTDI adapter in flash-mode, connecting GPIO-0 or GPIO-9 (Depending of chip) to GND or holding down device button while connecting if it uses GPIO-0 (ESP8266, ESP32, ESP32-S) or GPIO-9 (ESP32-C).
 
 2. If the chip is unknown, use this ESPTool command to know the chip and the right file to flash:
 
@@ -44,7 +44,15 @@ python3 -m esptool flash_id
 | `Detecting chip type... ESP32-S2` | [fullhaaboot_esp32s2.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32s2.bin)
 | `Detecting chip type... ESP32-S3` | [fullhaaboot_esp32s3.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32s3.bin)
 
-3. Use ESPTool to flash it in your device:
+3. (Optional) Create a backup of the current device firmware:
+
+```shell
+python3 -m esptool read_flash 0x0 0xN00000 backup.bin
+```
+
+Where `N` is the device flash size, in MB (Megabytes).
+
+4. Use ESPTool to flash it in your device:
 
 - For ESP8266 chips:
     Flash the new firmware with SPI DOUT mode (most compatible):
@@ -62,7 +70,7 @@ python3 -m esptool flash_id
     python3 -m esptool -b 460800 --before=default_reset --after=hard_reset write_flash -fs 2MB -fm dio 0x0 fullhaaboot_esp32....bin
     ```
 
-4. You must configure WiFi network, and you can configure your MEPLHAA Script.
+5. You must configure WiFi network, and you can configure your MEPLHAA Script.
 **At this step, Some devices need additional power to work, and must be
 connected to mains instead USB adapter.**
 To configure WiFi settings, device generates its own WiFi in AP mode. You must
@@ -70,7 +78,7 @@ connect to it in order to setup your WiFi network. Simply take your iOS device,
 go to Setting -> WiFi, and search a SSID with **HAA-** followed of last MAC
 address, connect to it, and wait a few seconds until connects.
 
-5. One your device is connected to HAA Wifi, open a web browser (Safari) and type:
+6. One your device is connected to HAA Wifi, open a web browser (Safari) and type:
 
 ```shell
 http://192.168.4.1:4567
