@@ -38,7 +38,7 @@ Only wired flash.
   - Switching at 0V before positive wave.
   - Calibrated with oscilloscope by @TriderG75.
 - Built-in Button: Setup Mode holding it for 8 seconds.
-- Power Metering not working yet for window covering script.
+- Power Metering.
 
 ### 2 Switches
 - HomeKit switches at different rooms in Apple Home.
@@ -81,7 +81,7 @@ Only wired flash.
 
 #### Modifications:
 
-- Use external push buttons, instead switches:
+- Use external push buttons on S1 and S2, instead switches:
 
 Remove `,[32,0]` and `,[33,0]`.
 
@@ -90,6 +90,10 @@ Remove `,[32,0]` and `,[33,0]`.
 - Times:
   - Open: 18.3s
   - Close: 14.8s
+- Protections:
+  - Overvoltage: 250V.
+  - Per channel overcurrent: 1A.
+  - Per channel overpower: 220W.
 
 ```json
 {"c":{"zd":3.8,"io":[[[27,14,13],2],[[32,33,0],6],[[4],1]],
@@ -113,12 +117,26 @@ Remove `,[32,0]` and `,[33,0]`.
 "4":{"r":[[14,0,0.2,4,3],[27,0,0,4,3]]},
 "8":{"m":[[0,101]]},
 "f0":[[32,0]],"f1":[[33,0]],"f2":[[32],[33]]
-}]}
+,"es":[{"t":75,"n":4},{"t":75,"n":4}]},
+{"t":80,"h":0,"ks":2,"n":23,"dt":[4,0],"l":[0,4000],"ff":0.00002072839583,"tg":[3,2],"y0":[{"v":0,"m":[[-2,-1000000]]},{"v":220,"r":1,"m":[[1,-1]]}]},
+{"t":80,"h":0,"ks":2,"n":23,"dt":[3,0],"l":[0,20],"ff":0.000006227813415,"tg":[3,1],"y0":[{"v":0,"m":[[-2,-1000000]]},{"v":1,"r":1,"m":[[1,-1]]}]},
+{"t":80,"h":0,"ks":2,"n":23,"dt":[4,0],"l":[0,4000],"ff":0.00002072839583,"tg":[2,2],"y0":[{"v":220,"r":1,"m":[[1,-1]]}]},
+{"t":80,"h":0,"ks":2,"n":23,"dt":[3,0],"l":[0,20],"ff":0.000006227813415,"tg":[2,1],"y0":[{"v":1,"r":1,"m":[[1,-1]]}]},
+{"t":80,"h":0,"ks":2,"n":23,"dt":[3,0],"l":[0,400],"ff":0.0001014816318,"tg":[2,0],"y0":[{"v":0,"r":1,"0":{"c":[[0,0,3,0]]}},{"v":250,"r":1,"0":{"m":[[1,-1]]}}]},
+{"t":65,"h":0,"e":6,"s":1,"y0":[
+{"v":1,"0":{"u":[{"v":"a526"}],"m":[[-5,-10000],[-1,-10001]]}},
+{"v":2,"0":{"u":[{"v":"a524"}],"m":[[-1,-10000],[-2,-10001]]}},
+{"v":3,"0":{"u":[{"v":"a52c"}],"m":[[-2,-10000],[-3,-10001]]}},
+{"v":4,"0":{"u":[{"v":"a525"}],"m":[[-3,-10000],[-4,-10001]]}},
+{"v":5,"0":{"u":[{"v":"a52d"}],"m":[[-4,-10000],[-5,-10001]]}},
+{"v":6,"0":{"m":[[0,1]]}}]},
+{"h":0,"s":1,"i":0.5,"0":{"m":[[-1,-1],[0,1]]}}
+]}
 ```
 
 #### Modifications:
 
-- Use external push buttons, instead switches:
+- Use external push buttons on S1 and S2, instead switches:
 
 Replace line:
 
