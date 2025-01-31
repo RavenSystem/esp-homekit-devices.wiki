@@ -79,6 +79,12 @@ Only wired flash.
 ]}
 ```
 
+#### Modifications:
+
+- Use external push buttons, instead switches:
+
+Remove `,[32,0]` and `,[33,0]`.
+
 ### Window Covering
 - S1 and S2: physical switch.
 - Times:
