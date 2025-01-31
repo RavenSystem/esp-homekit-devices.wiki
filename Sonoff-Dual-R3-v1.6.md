@@ -8,6 +8,8 @@ Datasheets:
 - [DS_CSE7761_V2.1.pdf](https://github.com/user-attachments/files/18591797/DS_CSE7761_V2.1.pdf)
 - [DS_CSE7761_V2.1-EN.pdf](https://github.com/user-attachments/files/18591805/DS_CSE7761_V2.1-EN.pdf)
 
+[Official Product Link](https://sonoff.tech/product/diy-smart-switches/dualr3/)
+
 ## Connections
 - CSE7761:
   - UART:
