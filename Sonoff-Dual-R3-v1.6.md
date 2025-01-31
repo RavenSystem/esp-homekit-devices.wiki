@@ -83,7 +83,7 @@ Only wired flash.
 
 - Use external push buttons on S1 and S2, instead switches:
 
-Remove `,[32,0]` and `,[33,0]`.
+Remove `,[32,0]` and `,[33,0]`
 
 ### Window Covering
 - S1 and S2: physical switch.
@@ -145,3 +145,7 @@ Replace line:
 with
 
 `"f3":[[32]],"f4":[[33]]`
+
+- Enable Virtual Stop feature:
+
+Add `,"vs":1` after `{"t":45`
