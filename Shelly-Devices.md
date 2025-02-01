@@ -1,3 +1,5 @@
+- [Shelly Plus 2PM](shelly-plus-2pm)
+
 |Model|Chip|Functions|GPIOs and notes| MEPLHAA script |
 |:----|:--:|:--------|:--------------|:---------------|
 |Shelly 1 Gen3|ESP32C3|Switch with external switch|Auto power off when 75°C are reached|`{"c":{"io":[[[5,19],2],[[1],6,1],[[10],6,0,1],[[3],10,0,3]],"l":19,"b":[[1,5]]},"a":[{"0":{"r":[[5]]},"1":{"r":[[5,1]]},"b":[[10],[10,0]],"es":[{"t":22,"h":2,"n":5,"g":3,"j":10,"y0":[{"v":75,"r":1,"0":{"m":[[1]]}}]}]}]}`|
