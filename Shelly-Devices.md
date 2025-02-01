@@ -1,4 +1,8 @@
+## General Information
+
 Require external RC snubber for inductive loads. [Official Product Link](https://kb.shelly.cloud/knowledge-base/rc-snubber)
+
+## Models
 
 - [Shelly Plus 2PM](shelly-plus-2pm)
 
