@@ -1,3 +1,5 @@
+Require external RC snubber for inductive loads. [Official Product Link](https://kb.shelly.cloud/knowledge-base/rc-snubber)
+
 - [Shelly Plus 2PM](shelly-plus-2pm)
 
 |Model|Chip|Functions|GPIOs and notes| MEPLHAA script |
