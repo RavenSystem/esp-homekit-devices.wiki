@@ -1,7 +1,5 @@
 Main Chip: ESP32 Dual Core.
 
-Requires external RC snubber for inductive loads.
-
 Power Energy Meter Chip: ADE7953 I2C:
 
 Datasheet:
