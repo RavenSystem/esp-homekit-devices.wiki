@@ -148,6 +148,18 @@ with
 
 `"f3":[[32]],"f4":[[33]]`
 
+- Use single push buttons on S1, instead 2 switches:
+  - Single press: Open, stop, and close is cover is totally opened.
+  - Double press: Close.
+
+Replace line:
+
+`"f0":[[32,0]],"f1":[[33,0]],"f2":[[32],[33]]`
+
+with
+
+`"f1":[[32,2]],"f7":[[32]]`
+
 - Enable Virtual Stop feature:
 
 Add `,"vs":1` after `{"t":45`
