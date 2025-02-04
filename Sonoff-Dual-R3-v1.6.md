@@ -20,8 +20,8 @@ Datasheets:
     - RX Pin: GPIO 26.
   - Pulse2 Pin: GPIO 4.
 - Relays:
-  - Lout 1: GPIO 27
-  - Lout 2: GPIO 14
+  - L Out 1: GPIO 27
+  - L Out 2: GPIO 14
 - Inputs:
   - Built-in Button: GPIO 0
   - S1: GPIO 32
@@ -87,6 +87,8 @@ Remove `,[32,0]` and `,[33,0]`
 
 ### Window Covering
 - S1 and S2: physical switch.
+  - S1 and L Out 1: Close.
+  - S2 and L Out 2: Open.
 - Times:
   - Open: 18.3s
   - Close: 14.8s
