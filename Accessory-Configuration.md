@@ -816,7 +816,7 @@ See [Action Example 3](#actions-example-3) for an example.
 
 The binary output array is defined by the `"r"` key within a service object.
 
-Each object must be an array `[ gpio, value, inching, trigger gpio, trigger gpio mode ]`
+Each object must be an array `[ gpio, value, inching, trigger gpio, trigger gpio mode, delay us ]`
 
 `value` and `inching` are optional, and default will be used if any is missed.
 
@@ -827,6 +827,7 @@ Each object must be an array `[ gpio, value, inching, trigger gpio, trigger gpio
 | [Inching](#inching) | `inching` | none | float | Time period before returning pin to previous state
 | [Trigger GPIO](#trigger-gpio) | `gpio` | none | integer | GPIO used as trigger to exec current binary action
 | [Trigger GPIO Mode](#trigger-gpio-mode) | `gpio mode` | none | integer | Input mode used by the trigger GPIO
+| [Delay us](#delay-us) | `delay us` | `0` | integer | Delay time in us (microseconds) used by the trigger GPIO
 
 The binary output array contains a list of GPIO level changes to perform when
 an action is invoked e.g. Set GPIO 12 low `[ 12, 0 ]` or set
@@ -904,6 +905,15 @@ trigger GPIO, the output GPIO will be set at the configured level.
 | `1` | LOW to HIGH
 | `2` | HIGH to LOW
 | `3` | Both
+
+### Delay us
+
+| Key | Value | Description
+|:----:|:-----:|:---
+| `delay us` | `0` | **No delay (_default_)**
+|  | integer | Delay time in microseconds used by trigger GPIO Mode
+
+Add a delay time in microseconds before set the target GPIO to the new state when the trigger GPIO is triggered. To set a delay time for all GPIOs, better use [`"zd":N`](general-configuration#trigger-gpio-interrupt-delay)
 
 ## Service Notifications
 
