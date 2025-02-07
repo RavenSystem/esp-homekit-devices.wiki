@@ -40,7 +40,7 @@ Only wired flash.
 - HomeKit switches at different rooms in Apple Home.
 - S1 and S2: physical switches.
 - Protections:
-  - Overvoltage: 240V.
+  - Overvoltage: 250V.
   - Per channel overcurrent: 10A.
   - Per channel overpower: 2200W.
   - Total overcurrent: 16A.
@@ -57,7 +57,7 @@ Only wired flash.
 "y2":[{"v":0,"m":[[8,-1000000]]},{"v":2200,"r":1,"0":{"m":[[1,3]]}}]}]},
 {"0":{"r":[[12,0,0,27,2]],"m":[[6,-1000000]]},"1":{"r":[[12,1,0,27,2]],"m":[[6,-1000000]]},"b":[[18],[18,0]],
 "es":[{"t":75,"n":3,"dt":[0,56],"vf":0.0000382602,"vo":-0.068,"cf":0.00000949523,"co":-0.017,"pf":-0.006097560976,
-"y0":[{"v":240,"r":1,"0":{"m":[[1,3]]}}],
+"y0":[{"v":250,"r":1,"0":{"m":[[1,3]]}}],
 "y1":[{"v":0,"m":[[7,-1000000]]},{"v":10,"r":1,"0":{"m":[[1,3]]}}],
 "y2":[{"v":0,"m":[[8,-1000000]]},{"v":2200,"r":1,"0":{"m":[[1,3]]}}]},
 {"t":22,"h":2,"cd":0.5,"n":5,"g":35,"j":10,"y0":[{"v":75,"r":1,"0":{"m":[[1],[2]]}}]}]},
@@ -79,7 +79,7 @@ Remove `,[5,0]` and `,[18,0]`
   - Open: 18.3s
   - Close: 14.8s
 - Protections:
-  - Overvoltage: 240V.
+  - Overvoltage: 250V.
   - Per channel overcurrent: 3A.
   - Per channel overpower: 600W.
 
