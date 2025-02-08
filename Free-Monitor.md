@@ -469,6 +469,7 @@ The list of Service Notifications `"m"` values supported are:
 | `"v"` | `0` | Set current value to `0` **(_default_)**
 |     | `N` | Set current value to `N`
 |     | `-2182017` | Set current value of Free Monitor Accumulative to `0`
+|     | `-1000000` | Run target Free Monitor Service without altering its value
 
 When Free Monitor Accumulative is used, new value will be added to current value.
 
