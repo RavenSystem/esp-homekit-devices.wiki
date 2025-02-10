@@ -155,6 +155,8 @@ Structure for N operations:
 |      `10`      | Inverted Power: `Read value ^ Current value`
 |      `11`      | Inverse: `1 / Current value`
 |      `12`      | Absolute of Current value
+|      `13`      | EMA Low Pass filter: `(Read value * Current value) + ((1 - Read value) * Last FM value)`
+|      `14`      | EMA High Pass filter: `Current value - ((Read value * Current value) + ((1 - Read value) * Last FM value))`
 
 `Service number` is the index of the service where is the source characteristic to read value. It must be an absolute index, meaning that negative values or 7000 + index relative values can not be used.
 
