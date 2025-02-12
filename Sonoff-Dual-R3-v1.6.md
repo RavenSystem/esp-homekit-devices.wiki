@@ -151,8 +151,8 @@ with
 `"f3":[[32]],"f4":[[33]]`
 
 - Use single push buttons on S1, instead 2 switches:
-  - Single press: Open, stop, and close is cover is totally opened.
-  - Double press: Close.
+  - Single press: Close, stop, or open if cover is totally closed.
+  - Double press: Open.
 
 Replace line:
 
@@ -161,6 +161,10 @@ Replace line:
 with
 
 `"f1":[[32,2]],"f7":[[32]]`
+
+- Swap S1 and S2 inputs:
+
+Swap `"f0"` and `"f1"` labels, or `"f3"` and `"f4"`, depending on use of switches or push buttons.
 
 - Enable Virtual Stop feature:
 
