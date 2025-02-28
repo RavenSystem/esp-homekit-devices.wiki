@@ -77,8 +77,8 @@ Take a read when HAA clock is ready with NTP server.
 
 | Key | Value | Description |
 |:-----:|:----:|:------------|
-| `"x"` | `0` | **Disabled (_default_)**
-| | `1` | Enable
+| `"x"` | `0` | Disabled
+| | `1` | **Enable (_default_)**
 
 # Service Notifications
 
