@@ -5,6 +5,7 @@ Require external RC snubber for inductive loads. [Official Product Link](https:/
 ## Main Models
 
 - [Shelly Plus 2PM](shelly-plus-2pm)
+- [Shelly EM Gen3](shelly-em-gen3)
 
 ## Others
 
