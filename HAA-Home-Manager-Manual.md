@@ -6,7 +6,7 @@
 
 - With swipe gestures, you can duplicate and delete them.
 
-- Delete entries go to Trash.
+- Deleted entries go to Trash.
 
 - Scripts in Trash are removed automatically after 30 days.
 
