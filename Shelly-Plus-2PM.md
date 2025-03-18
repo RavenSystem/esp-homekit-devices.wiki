@@ -23,10 +23,6 @@ Datasheet:
   - S2: GPIO 18
 - Status LED: GPIO 0
 
-## Flash
-
-Only wired flash.
-
 ## MEPLHAA Scripts
 
 - Relay switching by Zero-Cross Detection at GPIO 27.
