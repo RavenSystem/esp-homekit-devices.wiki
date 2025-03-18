@@ -18,7 +18,7 @@ Datasheet:
   - IRQ Pin: Unknown
 - Relay:
   - I-O: GPIO 0
-- Inputs:
+- Input:
   - Built-in Button: GPIO 1
 - Status LED: GPIO 9
 - Temperature: GPIO 3 (ADC)
