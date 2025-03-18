@@ -22,6 +22,11 @@ Datasheet:
   - S1: GPIO 5
   - S2: GPIO 18
 - Status LED: GPIO 0
+- Temperature: GPIO 35 (ADC)
+
+## Flash
+
+OTA and wired flash.
 
 ## MEPLHAA Scripts
 
