@@ -29,6 +29,10 @@ OTA and wired flash.
 
 ## MEPLHAA Scripts
 
+- Built-in Button: Setup Mode holding it for 8 seconds.
+- Power Metering.
+- Internal temperature.
+
 ```json
 {"c":{"io":[[[0,9],2],[[1],6,1],[[3],10,0,3]],
 "l":9,"b":[[1,5]],"ic":[[6,7,400]]},
