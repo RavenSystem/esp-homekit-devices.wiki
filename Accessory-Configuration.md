@@ -1387,7 +1387,7 @@ Read value from a source service characteristic and write it in a target service
 | Option | Key | Type | Description
 |--------|:----:|------| -----------
 | `"c":[ Ss, Sc, Ts, Tc ]` | | array | Each action is an array of 4 elements.
-| [Source Service](#target-service-number) | `Ss` |  integer | Source Service index or fixed value
+| [Source Service](#target-service-number) | `Ss` |  float | Source Service index or fixed value
 | Source Characteristic | `Sc`  | integer | Source Characteristic index or `15` is a fixed value is used
 | [Target Service](#target-service-number) | `Ts` |  integer | Target Service index
 | Target Characteristic | `Tc`  | integer | Target Characteristic index
