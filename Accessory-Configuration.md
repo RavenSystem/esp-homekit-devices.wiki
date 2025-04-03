@@ -1381,14 +1381,14 @@ _"4e6f77"_ 100ms later.
 
 Set Characteristic Actions were introduced in firmware version `11.1.0 Peregrine`
 
-Read value from a source service characteristic and write it in a target service characteristic, even if types are different.
+Read value from a source service characteristic and write it in a target service characteristic, even if types are different. Optionally, a fixed value can be set instead a copy.
 
 <!-- markdownlint-disable MD013 -->
 | Option | Key | Type | Description
 |--------|:----:|------| -----------
 | `"c":[ Ss, Sc, Ts, Tc ]` | | array | Each action is an array of 4 elements.
-| [Source Service](#target-service-number) | `Ss` |  integer | Source Service index
-| Source Characteristic | `Sc`  | integer | Source Characteristic index
+| [Source Service](#target-service-number) | `Ss` |  integer | Source Service index or fixed value
+| Source Characteristic | `Sc`  | integer | Source Characteristic index or `15` is a fixed value is used
 | [Target Service](#target-service-number) | `Ts` |  integer | Target Service index
 | Target Characteristic | `Tc`  | integer | Target Characteristic index
 <!-- markdownlint-enable MD013 -->
