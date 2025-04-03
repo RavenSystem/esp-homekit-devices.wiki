@@ -11,7 +11,7 @@ If more than one Data History Service is used in the same device, set different 
 
 A NTP server is required in order to this service works.
 
-This service can be declared as a main service of an accessory, however, it is recommended to setup it into extra services array, but it must be declared in MEPLHAA script after target service.
+This service can be declared as a main service of an accessory, however, it is recommended to setup it into extra services array.
 
 The following configuration is available:
 
