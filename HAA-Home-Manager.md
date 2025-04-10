@@ -37,7 +37,7 @@ And even access to some extra features of other HomeKit accessories manufacturer
 Using this App, you are able to manage all accessory types that can be build with HAA firmware, and even others from different manufacturers.
 
 Requirements:
-- HAA Manager app only works with HomeKit compatible devices. (TV service is not supported).
+- HAA Manager app only works with HomeKit compatible devices.
 - Last HAA firmware version is needed to access to all App features.
 - HAA v5.0.11 or later is required to use Update and Setup options.
 - HAA v12.14.0 or later is required to use some advanced features.
