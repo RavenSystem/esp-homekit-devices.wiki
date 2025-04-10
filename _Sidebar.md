@@ -4,7 +4,7 @@
 [Home Accessory](home-accessory-architect)<br>
 [Installation](installation)<br>
 [Setup Mode](setup-mode)<br>
-[HAA Home Manager App](haa-home-manager)<br>
+[HAA Home App](haa-home-manager)<br>
 
 **Configuration**<br>
 [About](configuration)<br>
