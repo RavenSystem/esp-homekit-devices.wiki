@@ -14,7 +14,8 @@ Stock firmware: Tasmota 13.1.0
 
 ## Flash
 
-OTA from Tasmota using [haaboot_esp32.bin](https://github.com/RavenSystem/haa/releases/latest/download/haaboot_esp32.bin) file, and wired flash.
+- OTA from Tasmota using [haaboot_esp32.bin](https://github.com/RavenSystem/haa/releases/latest/download/haaboot_esp32.bin) file. It is necessary to upload file twice.
+- Wired flash.
 
 ## MEPLHAA Scripts
 
