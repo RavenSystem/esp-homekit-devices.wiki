@@ -12,7 +12,7 @@ Main Chip: ESP32 Dual Core.
 
 ## Flash
 
-OTA from Tasmota and wired flash.
+OTA from Tasmota using [haaboot_esp32.bin](https://github.com/RavenSystem/haa/releases/latest/download/haaboot_esp32.bin) file, and wired flash.
 
 ## MEPLHAA Scripts
 
