@@ -3,12 +3,12 @@ Main Chip: ESP32 Dual Core.
 [Official Product Link](https://nous.technology/product/b1t.html)
 
 ## Connections
-- Relays:
-  - O: GPIO 27
+- Relay:
+  - O: GPIO 12
 - Inputs:
-  - Built-in Button: GPIO 0
-  - S: GPIO 
-- Status LED: GPIO 13
+  - Built-in Button: GPIO 4
+  - S: GPIO 5
+- Status LED: GPIO 0
 
 ## Flash
 
