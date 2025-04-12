@@ -30,7 +30,17 @@ OTA from Tasmota and wired flash.
 
 - flash_id
 ```
-
+Detecting chip type... ESP32
+Chip is ESP32-U4WDH (revision v3.1)
+Features: WiFi, BT, Dual Core, 240MHz, Embedded Flash, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: c4:d8:d5:47:a7:84
+Uploading stub...
+Running stub...
+Stub running...
+Manufacturer: 20
+Device: 4016
+Detected flash size: 4MB
 ```
 
 # Images
