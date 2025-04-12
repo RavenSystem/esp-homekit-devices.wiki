@@ -1,5 +1,7 @@
 Main Chip: ESP32 Dual Core.
 
+Stock firmware: Tasmota 13.1.0
+
 [Official Product Link](https://nous.technology/product/b1t.html)
 
 ## Connections
