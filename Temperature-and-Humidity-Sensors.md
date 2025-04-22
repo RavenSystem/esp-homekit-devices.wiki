@@ -288,7 +288,7 @@ e.g.
   "a": [{
     "t": 22,
     "n": 8,
-    "k": -3,
+    "k": 0.1,
     "j": 10
   }]
 }
@@ -296,7 +296,7 @@ e.g.
 
 In this example the raw ADC value returned from the PTC thermistor is multiplied
 by 0.1 before being returned to HomeKit. This can be used to overcome the maximum
-value a HomeKit temperature sensor can report i.e. 200°C.
+value a HomeKit temperature sensor can report i.e. 102.3°C (Maximum ADC raw value is 1023).
 
 # Wildcard Actions
 
