@@ -33,7 +33,7 @@ This section is optional, and default values will be used if you don't use it.
 | [HAA Setup Service](#haa-setup-service) | `"s"` | `1` | integer | Set accessory number where HAA Setup Service will be
 | [UART Configuration](#uart-configuration) | `"r"` | none | array | UART configuration settings
 | [IR Configuration](#infra-red-configuration) | `"t"`<br>`"j"`<br>`"x"`<br>`"p"` | none | integer<br>integer<br>integer<br>string | Infra-red configuration settings
-| [Serial Number Prefix](#cerial-number-prefix) | `"sn"` | `XXXXXX-<Acc#>` | string | Customise serial number provided to HomeKit on pairing
+| [Serial Number Prefix](#serial-number-prefix) | `"sn"` | `XXXXXX-<Acc#>` | string | Customise serial number provided to HomeKit on pairing
 | [WiFi Sleep Mode](#wifi-sleep-mode) | `"d"` | `1` | integer | Select WiFi Sleep mode for power save (Only ESP32 models)
 | [WiFi Bandwidth 40MHz](#wifi-bandwidth-40mhz) | `"dt"` | `0` | integer | Enable Wifi bandwidth 40MHz (Only ESP32 models)
 | [mDNS TTL](#homekit-mdns-ttl) | `"ttl"` | `[4500,2250]` | array | mDNS configuration
