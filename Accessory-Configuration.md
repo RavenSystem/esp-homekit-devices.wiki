@@ -963,7 +963,7 @@ Since HAA v7.5.0, relative index can be used:
 
 The target service value is the value to send as part of the notification.
 
-In the case of a service notification the value of the `"v"` option is
+In the case of a service notification the target value is
 determined by the service type and is defined
 in the details of each accessory, in the "**Service Notifications**" section.
 Check this section in each service to determine the valid values that can
