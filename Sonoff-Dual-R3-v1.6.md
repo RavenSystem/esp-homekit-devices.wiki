@@ -92,8 +92,8 @@ Remove `,[32,0]` and `,[33,0]`
   - S1 and L Out 1: Close.
   - S2 and L Out 2: Open.
 - Times:
-  - Open: 18.3s
-  - Close: 14.8s
+  - Open: 28.7s
+  - Close: 28.5s
 - Protections:
   - Overvoltage: 250V.
   - Per channel overcurrent: 1A.
@@ -112,8 +112,8 @@ Remove `,[32,0]` and `,[33,0]`
 {"v":"a5eadc94"}]}},
 "a":[
 {"t":45
-,"o":18.3
-,"c":14.8
+,"o":28.7
+,"c":28.5
 ,"f":40
 ,"0":{"r":[[14],[27,1,0,4,3]]},
 "1":{"r":[[14,1,0,4,3],[27,0,0,4,3]]},
