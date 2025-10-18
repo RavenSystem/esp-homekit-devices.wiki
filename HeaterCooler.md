@@ -90,6 +90,10 @@ The initial state has been set to "last state before restart" (`"s":5`).
 | `"12"` | Close gate | Close gate when it is managed by a [HAA iAirZoning](HAA-iAirZoning) service
 | `"13"` | Open gate | Open gate when it is managed by a [HAA iAirZoning](HAA-iAirZoning) service
 | `"14"` | HeaterCooler ON | Execs only when prior state was total OFF
+| `"40"` | Lock Physical Controls disable | 
+| `"41"` | Lock Physical Controls enable | 
+| `"42"` | Fan Swing mode disable | 
+| `"43"` | Fan Swing mode enable | 
 
 Multiple actions are supported by a HeaterCooler. The [Binary Outputs](Accessory-Configuration#Binary-Outputs)
 `"r": [ ]` for each should be configured to attain the desired state.
