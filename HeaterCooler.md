@@ -34,6 +34,9 @@ The following configuration is available:
 | [Deadband Offset](#Deadband-Offset) | `"o"` | Deadband/Hysteresis offset of HeaterCooler
 | [Delay time to process](#Delay-time-to-process) | `"dl"` | Time in seconds to wait for process HeaterCooler logic
 | [HAA iAirZoning Index](#HAA-iAirZoning-Index) | `"ia"` | Number of HAA iAirZoning Service that manages this HeaterCooler
+| [Lock Physical Controls] (#Lock-Physical-Controls) | `"lc"` | Enable Lock Physical Controls HomeKit feature
+| [Fan Rotation Speed] (#Fan-Rotation-Speed) | `"fs"` | Enable Fan Rotation Speed HomeKit feature
+| [Fan Swing Mode] (#Fan-Swing-Mode) | `"sw"` | Enable Fan Swing Mode HomeKit feature
 | [Service Characteristics](#Service-Characteristics) ||
 <!-- markdownlint-enable MD013 -->
 
@@ -303,6 +306,31 @@ This service can be part of a [HAA iAirZoning](HAA-iAirZoning) service, working 
 |:----:|:------------|
 | `"ai"` |  Index of HAA iAirZoning service that manages this HeaterCooler
 
+# Lock Physical Controls
+
+| Key | Value | Description |
+|:-----:|:----:|:------------|
+| `"lc"` | `-1` | **Disabled (_default_)**
+| | `0` | Enable. Initial state OFF
+| | `1` | Enable. Initial state ON
+| | `5` | Enable. Initial state is saved last state
+
+# Fan Rotation Speed
+
+| Key | Value | Description |
+|:-----:|:----:|:------------|
+| `"fs"` | `-1` | **Disabled (_default_)**
+| | `1` | Enable
+
+# Fan Swing Mode
+
+| Key | Value | Description |
+|:-----:|:----:|:------------|
+| `"sw"` | `-1` | **Disabled (_default_)**
+| | `0` | Enable. Initial state OFF
+| | `1` | Enable. Initial state ON
+| | `5` | Enable. Initial state is saved last state
+
 # Service Notifications
 
 The list of notifications `"m"` supported by this service are as follows:
@@ -369,6 +397,7 @@ The supported list is:
 | `"y1"` | Trigger action when service reaches a specific humidity
 | `"y2"` | Trigger action when heater target temperature reaches a specific value
 | `"y3"` | Trigger action when cooler target temperature reaches a specific value
+| `"y4"` | Trigger action when fan speed reaches a specific value
 
 Refer to [Wildcard Actions](Accessory-Configuration#Wildcard-Actions) for
 more detail.
