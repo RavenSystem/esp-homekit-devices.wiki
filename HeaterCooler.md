@@ -445,3 +445,6 @@ Initial mode is defined by the `"e"` key contained within the service object.
 | `4` | Target Heater/Cooler State
 | `5` | Heater target temperature
 | `6` | Cooler target temperature
+| `7` | Lock physical controls
+| `8` | Fan speed
+| `9` | Fan swing mode
