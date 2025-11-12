@@ -150,17 +150,19 @@ Different NRZ Lightbulbs can be declared using same GPIO but different LED range
 
 # NRZ Protocol
 
-There are some hardware limitations of number of GPIOs that can be used as NRZ output, depending of used SoC. For ESP32, ESP32C AND ESP32S, check official datasheets to know more details about RMT peripheral, used by HAA NRZ:
+There are some hardware limitations of number of GPIOs that can be used as NRZ output, depending of used SoC. For ESP32, ESP32C and ESP32S, check official datasheets to know more details about RMT peripheral, used by HAA NRZ:
 
-|  Chip   | Max Different GPIOs
-|:-------:|:---------
-| ESP8266 | No limit (RavenSystem's Software driver)
-|  ESP32  | 8
-| ESP32S2 | 4
-| ESP32S3 | 4
-| ESP32C2 | 0 (NRZ is **not** supported)
-| ESP32C3 | 2
-| ESP32C6 | 2
+|   Chip   | Max Different GPIOs
+|:--------:|:---------
+| ESP8266  | No limit (RavenSystem's Software driver)
+|  ESP32   | 8
+| ESP32S2  | 4
+| ESP32S3  | 4
+| ESP32C2  | 0 (NRZ is **not** supported)
+| ESP32C3  | 2
+| ESP32C5  | ???
+| ESP32C6  | 2
+| ESP32C61 | 0 (NRZ is **not** supported)
 
 When NRZ Lightbulb type is selected, a NRZ Protocol must be defined. This protocol uses different times of pulses to 
 manage an array of LEDs. By default, NRZ Protocol uses WS2812b at 800MHz times, but any other protocol times can be used.
