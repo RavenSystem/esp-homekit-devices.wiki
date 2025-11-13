@@ -10,10 +10,9 @@ To use HAA firmware, it is necessary a [compatible chip](https://www.espressif.c
 | [ESP32 C2](https://www.espressif.com/en/products/socs/esp32-c2)    | 40MHz | 2MB | [fullhaaboot_esp32c2.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32c2.bin)
 | [ESP32 C2](https://www.espressif.com/en/products/socs/esp32-c2)    | 26MHz | 2MB | [fullhaaboot_esp32c2_26.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32c2_26.bin)
 | [ESP32 C3](https://www.espressif.com/en/products/socs/esp32-c3)    | 40MHz | 2MB | [fullhaaboot_ep32c3.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32c3.bin)
-| [ESP32 C5](https://www.espressif.com/en/products/socs/esp32-c5)    | 40MHz | 2MB | Not supported yet
+| [ESP32 C5](https://www.espressif.com/en/products/socs/esp32-c5)    | 40MHz | 2MB | [fullhaaboot_ep32c5.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32c5.bin)
 | [ESP32 C6](https://www.espressif.com/en/products/socs/esp32-c6)    | 40MHz | 2MB | [fullhaaboot_esp32c6.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32c6.bin)
-| [ESP32 C61](https://www.espressif.com/en/products/socs/esp32-c61)  | 40MHz | 2MB | Not supported yet
-| [ESP32 S2](https://www.espressif.com/en/products/socs/esp32-s2)    | 40MHz | 2MB | [fullhaaboot_esp32s2.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32s2.bin)
+| [ESP32 C61](https://www.espressif.com/en/products/socs/esp32-c61)  | 40MHz | 2MB | [fullhaaboot_ep32c61.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32c61.bin)| [ESP32 S2](https://www.espressif.com/en/products/socs/esp32-s2)    | 40MHz | 2MB | [fullhaaboot_esp32s2.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32s2.bin)
 | [ESP32 S3](https://www.espressif.com/en/products/socs/esp32-s3)    | 40MHz | 2MB | [fullhaaboot_esp32s3.bin](https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32s3.bin)
 
 [ESP Chips Comparative Table](esp-chips)
