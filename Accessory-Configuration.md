@@ -23,7 +23,8 @@ keys available for that specific service type.
 | [ICMP Ping Status](#icmp-ping-inputs) | `"q[n]"` | Change the status on ping result
 | [Wildcard Actions](#wildcard-actions) | `"y[n]"` | Perform an action when a service reaches a target value
 | [HomeKit Visibility](#homekit-visibility) | `"h"` | Determines whether service is visible to HomeKit
-| [Serial Number Prefix](general-configuration#aerial-number-prefix) | `"sn"` | Customise serial number provided to HomeKit accessory
+| [Serial Number Prefix](general-configuration#aerial-number-prefix) | `"sn"` | Customize serial number provided to HomeKit accessory
+| [HomeKit Name](#homekit-name) | `"nm"` | Add a custom name string to the accessory/service
 
 <!-- Input Actions used to be called State Inputs -->
 <!-- Input Statuses were originally called Fixed Inputs -->
