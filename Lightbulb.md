@@ -233,6 +233,8 @@ A SK6812 RGBW LED strip configured in 3 segments (5, 10 and 5 LEDs) attached to 
 
 NRZ Lightbulb type can have a set of predefined FX Effects, base on the [WS2812FX Library](https://github.com/kitesurfer1404/WS2812FX). 
 
+See the FX Effects video of [A Christmas Tree](https://www.youtube.com/watch?v=AVVwx6Z9ZKM).
+
 [HAA Home App](https://apps.apple.com/app/id1556105121) is needed to manage them in an easy way.
 
 <!-- markdownlint-disable MD013 -->
