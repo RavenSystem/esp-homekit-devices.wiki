@@ -30,6 +30,7 @@ The following configuration is available for lightbulbs:
 | [Initial State](#Initial-State) | `"s"` | State a lightbulb service enters on boot
 | [GPIOs](#RGBW-GPIO-Channels) | `"g"` | GPIO pins for colour controls
 | [NRZ Protocol](#NRZ-Protocol) | `"nrz"` | NRZ Protocol to use
+| [FX Effects](#FX-Effects) | `"fx"` | FX Lightning Effects
 | [Color Map](#Color-Map) | `"cm"` | Set order of colors for some lightbulb types
 | [Channels](#Channels) | `"n"` | Number of channels
 | [LED coordinates](#LED-coordinates) | `"ca"` | XY chromaticity coordinates for each LED
@@ -125,7 +126,7 @@ Remember to declare used GPIOs as PWM Output into `"io":[...]` array. See [GPIOs
 The rules for setting these channels with a PWM Lightbulb type are as follows:
 
 <!-- markdownlint-disable MD013 -->
-| Colours | Rule |
+| Colors | Rule |
 |---------|------|
 | Single | `"g": [ W ]` 
 | Two Colour | `"g": [ CW, WW ]`
@@ -227,6 +228,96 @@ A SK6812 RGBW LED strip configured in 3 segments (5, 10 and 5 LEDs) attached to 
   }]
 }
 ``` 
+
+# FX Effects
+
+NRZ Lightbulb type can have a set of predefined FX Effects, base on the [WS2812FX Library](https://github.com/kitesurfer1404/WS2812FX). 
+
+[HAA Home App](https://apps.apple.com/app/id1556105121) is needed to manage them in an easy way.
+
+<!-- markdownlint-disable MD013 -->
+| Key | Value | Description |
+|:---:|:-----:|:------------|
+| `"fx"` |   `0`   | Disable FX Effects (_default_)
+|        |   `1`   | Enable FX Effects
+<!-- markdownlint-enable MD013 -->
+
+FX Effects have some special characteristics:
+- Speed: From `0` to `100`.
+- Direction: `0` or `1`.
+- Size: From `0` to `3`.
+- Extra Color 1.
+- Extra Color 2.
+
+Extra colors value is an integer with this format of RGB values:
+`R * 65536 + G * 256 + B`
+
+Where R, G and B is a value from `0` to `255`.
+
+The main color used by FX Effects is the selected color of the Lightbulb service.
+
+Not all effects have all special characteristics.
+
+| Nr | Effect | Description
+|:--:|:-------|:-------------
+| 0 | **None** | No Effect. Just plain old static light.
+| 1 | **Blink** | Normal blinking. 50% on/off time.
+| 2 | **Breath** | Does the "standby-breathing" of well known i-Devices. Fixed Speed.
+| 3 | **Color Wipe** | Lights all LEDs after each other up. Then turns them in that order off. Repeat.
+| 4 | **Color Wipe Inverse** | Same as Color Wipe, except swaps on/off colors.
+| 5 | **Color Wipe Reverse** | Lights all LEDs after each other up. Then turns them in reverse order off. Repeat.
+| 6 | **Color Wipe Reverse Inverse** | Same as Color Wipe Reverse, except swaps on/off colors.
+| 7 | **Color Wipe Random** | Turns all LEDs after each other to a random color. Then starts over with another color.
+| 8 | **Random Color** | Lights all LEDs in one random color up. Then switches them to the next random color.
+| 9 | **Single Dynamic** | Lights every LED in a random color. Changes one random LED after the other to a random color.
+| 10 | **Multi Dynamic** | Lights every LED in a random color. Changes all LED at the same time to new random colors.
+| 11 | **Rainbow** | Cycles all LEDs at once through a rainbow.
+| 12 | **Rainbow Cycle** | Cycles a rainbow over the entire string of LEDs.
+| 13 | **Scan** | Runs a single pixel back and forth.
+| 14 | **Dual Scan** | Runs two pixel back and forth in opposite directions.
+| 15 | **Fade** | Fades the LEDs on and (almost) off again.
+| 16 | **Theater Chase** | Theatre-style crawling lights. Inspired by the Adafruit examples.
+| 17 | **Theater Chase Rainbow** | Theatre-style crawling lights with rainbow effect. Inspired by the Adafruit examples.
+| 18 | **Running Lights** | Running lights effect with smooth sine transition.
+| 19 | **Twinkle** | Blink several LEDs on, reset, repeat.
+| 20 | **Twinkle Random** | Blink several LEDs in random colors on, reset, repeat.
+| 21 | **Twinkle Fade** | Blink several LEDs on, fading out.
+| 22 | **Twinkle Fade Random** | Blink several LEDs in random colors on, fading out.
+| 23 | **Sparkle** | Blinks one LED at a time.
+| 24 | **Flash Sparkle** | Lights all LEDs in the selected color. Flashes single white pixels randomly.
+| 25 | **Hyper Sparkle** | Like flash sparkle. With more flash.
+| 26 | **Strobe** | Classic Strobe effect.
+| 27 | **Strobe Rainbow** | Classic Strobe effect. Cycling through the rainbow.
+| 28 | **Multi Strobe** | Strobe effect with different strobe count and pause, controlled by speed setting.
+| 29 | **Blink Rainbow** | Classic Blink effect. Cycling through the rainbow.
+| 30 | **Chase White** | Color running on white.
+| 31 | **Chase Color** | White running on color.
+| 32 | **Chase Random** | White running followed by random color.
+| 33 | **Chase Rainbow** | White running on rainbow.
+| 34 | **Chase Flash** | White flashes running on color.
+| 35 | **Chase Flash Random** | White flashes running, followed by random color.
+| 36 | **Chase Rainbow White** | Rainbow running on white.
+| 37 | **Chase Blackout** | Black running on color.
+| 38 | **Chase Blackout Rainbow** | Black running on rainbow.
+| 39 | **Color Sweep Random** | Random color introduced alternating from start and end of strip.
+| 40 | **Running Color** | Alternating color/white pixels running.
+| 41 | **Running Red Blue** | Alternating red/blue pixels running.
+| 42 | **Running Random** | Random colored pixels running.
+| 43 | **Larson Scanner** | K.I.T.T.
+| 44 | **Comet** | Firing comets from one end.
+| 45 | **Fireworks** | Firework sparks.
+| 46 | **Fireworks Random** | Random colored firework sparks.
+| 47 | **Merry Christmas** | Alternating green/red pixels running.
+| 48 | **Fire Flicker** | Fire flickering effect. Like in harsh wind.
+| 49 | **Fire Flicker Soft** | Fire flickering effect. Runs slower/softer.
+| 50 | **Fire Flicker Intense** | Fire flickering effect. More range of color.
+| 51 | **Circus Combustus** | Alternating white/red/black pixels running.
+| 52 | **Halloween** | Alternating orange/purple pixels running.
+| 53 | **Bicolor Chase** | Two LEDs running on a background color.
+| 54 | **Tricolor Chase** | Alternating three color pixels running.
+| 55 | **TwinkleFOX** | Lights fading in and out randomly.
+| 56 | **Rain** | Rain effect.
+
 
 # Color Map
 
@@ -383,6 +474,13 @@ The list of notifications `"m"` supported by a lightbulb are as follows:
 | `1000` to `1360` | Change hue from 0 to 360. Final value will be `value - 1000`.
 | `2000` to `2100` | Change saturation from 0 to 100. Final value will be `value - 2000`.
 | `3050` to `3400` | Change color temperature from 50 to 400. Final value will be `value - 3000`.
+| `5000` to `5056` | Change FX Effect from 0 to 56. Final value will be `value - 5000`.
+| `5000` to `5056` | Change FX Effect from 0 to 56. Final value will be `value - 5000`.
+| `6000` to `6100` | Change FX Effect Speed from 0 to 100. Final value will be `value - 6000`.
+| `7000` to `7001` | Change FX Effect Direction from 0 to 1. Final value will be `value - 7000 `.
+| `8000` to `8003` | Change FX Effect Size from 0 to 3. Final value will be `value - 8000 `.
+| `100000000` to `116777215` | Change FX Effect Extra Color 1 from 0 to 16777215. Final value will be `value - 100000000 `.
+| `200000000` to `216777215` | Change FX Effect Extra Color 2 from 0 to 16777215. Final value will be `value - 200000000 `.
 | `-1` | Start autodimmer
 | `-2` | Stop autodimmer
 
@@ -462,3 +560,9 @@ of the available values.
 | `1` | Brightness
 | `2` | Hue or Color temperature
 | `3` | Saturation
+| `4` | FX Effect
+| `5` | FX Speed
+| `6` | FX Direction
+| `7` | FX Size
+| `8` | FX Color 1
+| `9` | FX Color 2
