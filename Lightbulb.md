@@ -319,6 +319,7 @@ Not all effects have all special characteristics.
 | 54 | **Tricolor Chase** | Alternating three color pixels running.
 | 55 | **TwinkleFOX** | Lights fading in and out randomly.
 | 56 | **Rain** | Rain effect.
+| 100 | **Pause** | Pause current effect, keeping colors.
 
 
 # Color Map
