@@ -477,7 +477,7 @@ The list of notifications `"m"` supported by a lightbulb are as follows:
 | `1000` to `1360` | Change hue from 0 to 360. Final value will be `value - 1000`.
 | `2000` to `2100` | Change saturation from 0 to 100. Final value will be `value - 2000`.
 | `3050` to `3400` | Change color temperature from 50 to 400. Final value will be `value - 3000`.
-| `5000` to `5056` | Change FX Effect from 0 to 56. Final value will be `value - 5000`.
+| `5000` to `5100` | Change FX Effect from 0 to 100 (See table of FX Effects). Final value will be `value - 5000`.
 | `6000` to `6100` | Change FX Effect Speed from 0 to 100. Final value will be `value - 6000`.
 | `7000` to `7001` | Change FX Effect Direction from 0 to 1. Final value will be `value - 7000 `.
 | `8000` to `8003` | Change FX Effect Size from 0 to 3. Final value will be `value - 8000 `.
