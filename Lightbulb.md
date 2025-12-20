@@ -231,7 +231,9 @@ A SK6812 RGBW LED strip configured in 3 segments (5, 10 and 5 LEDs) attached to 
 
 # FX Effects
 
-NRZ Lightbulb type can have a set of predefined FX Effects, base on the [WS2812FX Library](https://github.com/kitesurfer1404/WS2812FX). 
+Color Lightbulbs can have a set of predefined FX Effects, base on the [WS2812FX Library](https://github.com/kitesurfer1404/WS2812FX).
+
+FX Effects are focused on NZR type. However, it is possible to use them in any color lightbulb type, but result will be very different, because same color is used for all LEDs.
 
 See the FX Effects video of [A Christmas Tree](https://www.youtube.com/watch?v=AVVwx6Z9ZKM).
 
