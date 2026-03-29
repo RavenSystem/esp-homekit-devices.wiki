@@ -646,7 +646,7 @@ Set the physical wifi protocol mode.
 | | 1 | 802.11b
 | | 3 | 802.11bg
 | | 7 | 802.11bgn
-| | 8 | Low Rate
+| | 8 | LR Low Rate (aka Long Range)
 | | 71 | 802.11bgnax
 
 ### ESP32 (2.4GHz + 5GHz)
