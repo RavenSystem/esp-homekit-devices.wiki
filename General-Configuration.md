@@ -34,8 +34,9 @@ This section is optional, and default values will be used if you don't use it.
 | [UART Configuration](#uart-configuration) | `"r"` | none | array | UART configuration settings
 | [IR Configuration](#infra-red-configuration) | `"t"`<br>`"j"`<br>`"x"`<br>`"p"` | none | integer<br>integer<br>integer<br>string | Infra-red configuration settings
 | [Serial Number Prefix](#serial-number-prefix) | `"sn"` | `XXXXXX-<Acc#>` | string | Customise serial number provided to HomeKit on pairing
-| [WiFi Sleep Mode](#wifi-sleep-mode) | `"d"` | `1` | integer | Select WiFi Sleep mode for power save (Only ESP32 models)
-| [WiFi Bandwidth 40MHz](#wifi-bandwidth-40mhz) | `"dt"` | `0` | integer | Enable Wifi bandwidth 40MHz (Only ESP32 models)
+| [Wifi PHY Mode](#wifi-phy-mode) | `"phy"` | `0` | integer | Set Wifi PHY mode
+| [Wifi Sleep Mode](#wifi-sleep-mode) | `"d"` | `1` | integer | Select WiFi Sleep mode for power save (Only ESP32 models)
+| [Wifi Bandwidth 40MHz](#wifi-bandwidth-40mhz) | `"dt"` | `0` | integer | Enable Wifi bandwidth 40MHz (Only ESP32 models)
 | [mDNS TTL](#homekit-mdns-ttl) | `"ttl"` | `[4500,2250]` | array | mDNS configuration
 | [Unsecure HomeKit Rest API](#enable-unsecure-homekit-rest-api) | `"u"` | `0` | integer | Enable / Disable HomeKit unencrypted Rest API
 | [Setup Mode Toggle Count](#setup-mode-toggle-count) | `"z"` | `8` | integer | Count of times I/O must be toggled to enter setup mode
@@ -623,7 +624,36 @@ here: <https://developer.apple.com/homekit/specification/>
 
 <!-- TODO:: Add a new section on controlling your device via the REST API -->
 
-## WiFi Sleep Mode
+## Wifi PHY Mode
+
+Set the physical wifi protocol mode.
+
+### ESP8266
+
+| Key | Value | Description 
+|:----:|:-----:|:---|
+| `"phy"` | `0` | Use the default mode of the driver (max available) **(_default_)**
+| | 1 | 802.11b
+| | 2 | 802.11bg
+| | 3 | 802.11bgn
+| | 4 | 802.11bgn with fallback to 802.11bg
+
+### ESP32 (2.4GHz only)
+
+| Key | Value | Description 
+|:----:|:-----:|:---|
+| `"phy"` | `0` | Use the default mode of the driver (max available) **(_default_)**
+| | 1 | 802.11b
+| | 3 | 802.11bg
+| | 7 | 802.11bgn
+| | 8 | Low Rate
+| | 71 | 802.11bgnax
+
+### ESP32 (2.4GHz + 5GHz)
+
+These models are under active HAA development.
+
+## Wifi Sleep Mode
 
 Only ESP32 models. ESP8266 has not wifi sleep DTIM mode.
 
@@ -635,7 +665,7 @@ Option to enable or disable WiFi Modem sleep. By default, WiFi driver will use r
 | | 0 | Disable WiFi Sleep
 
 
-## WiFi Bandwidth 40MHz
+## Wifi Bandwidth 40MHz
 
 Only ESP32 models. ESP8266 has not wifi bandwidth 40MHz.
 
