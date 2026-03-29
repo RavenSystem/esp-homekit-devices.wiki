@@ -651,7 +651,11 @@ Set the physical wifi protocol mode.
 
 ### ESP32 (2.4GHz + 5GHz)
 
-These models are under active HAA development.
+These models are under active HAA development. For now, only default is available.
+
+| Key | Value | Description 
+|:----:|:-----:|:---|
+| `"phy"` | `0` | Use the default mode of the driver (max available) **(_default_)**
 
 ## Wifi Sleep Mode
 
