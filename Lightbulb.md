@@ -20,30 +20,30 @@ The following configuration is available for lightbulbs:
 <!-- markdownlint-disable MD013 -->
 | Section | Key | Description |
 |---------|:-----:|-------------|
-| [Type](#Type) | `"ty"` | Type of lightbulb
-| [Actions](#Actions) | `"0"`, `"1"`, etc. | The actions performed by the service
-| [Binary Inputs](#Binary-Inputs) | `"b"` | GPIOs that invoke specific actions
-| [State & Status Inputs](#State-and-Status-Inputs) | `"f[n]"` & `"g[n]"` | Inputs that manage service state
-| [Service Notifications](#Service-Notifications) | `"m"` | Notifications sent by other services
-| [Wildcard Actions](#Wildcard-Actions) | `"y[n]"` | Perform an action when a service reaches a target value
-| [Initial Lock State](#Initial-Lock-State) | `"ks"` | Lock state at boot
-| [Initial State](#Initial-State) | `"s"` | State a lightbulb service enters on boot
-| [GPIOs](#RGBW-GPIO-Channels) | `"g"` | GPIO pins for colour controls
-| [NRZ Protocol](#NRZ-Protocol) | `"nrz"` | NRZ Protocol to use
-| [FX Effects](#FX-Effects) | `"fx"` | FX Lightning Effects
-| [Color Map](#Color-Map) | `"cm"` | Set order of colors for some lightbulb types
-| [Channels](#Channels) | `"n"` | Number of channels
-| [LED coordinates](#LED-coordinates) | `"ca"` | XY chromaticity coordinates for each LED
-| [Flux array](#Flux-array) | `"fa"` | Each channel will be rescaled by the entry in the flux array
-| [Color matching](#Color-matching) | `"rgb"` & `"cmy"` | To calibrate colors
-| [White point](#White-point) | `"wp"` | Make colors warmer or cooler
-| [Max power](#Max-power) | `"mp"` | Limit the maximum LED usage
-| [Curve factor](#Curve-factor) | `"cf"` | 
-| [Initial values](#Initial-values) | `"it"` | Brightness, hue and saturation values used at boot
-| [Colour Transition Step](#Colour-Transition-Step) | `"st"` | Colour step value
-| [Automatic Dimmer Step Delay](#Automatic-Dimmer-Step-Delay) | `"d"` | Dimmer step delay
-| [Automatic Dimmer Step](#Automatic-Dimmer-Step) | `"e"` | Dimmer step value
-| [Service Characteristics](#Service-Characteristics) ||
+| [Type](#type) | `"ty"` | Type of lightbulb
+| [Actions](#actions) | `"0"`, `"1"`, etc. | The actions performed by the service
+| [Binary Inputs](#binary-inputs) | `"b"` | GPIOs that invoke specific actions
+| [State & Status Inputs](#state-and-status-inputs) | `"f[n]"` & `"g[n]"` | Inputs that manage service state
+| [Service Notifications](#service-notifications) | `"m"` | Notifications sent by other services
+| [Wildcard Actions](#wildcard-actions) | `"y[n]"` | Perform an action when a service reaches a target value
+| [Initial Lock State](#initial-lock-state) | `"ks"` | Lock state at boot
+| [Initial State](#initial-state) | `"s"` | State a lightbulb service enters on boot
+| [GPIOs](#rgbw-gpio-channels) | `"g"` | GPIO pins for colour controls
+| [NRZ Protocol](#nrz-protocol) | `"nrz"` | NRZ Protocol to use
+| [FX Effects](#fx-effects) | `"fx"` | FX Lightning Effects
+| [Color Map](#color-map) | `"cm"` | Set order of colors for some lightbulb types
+| [Channels](#channels) | `"n"` | Number of channels
+| [LED coordinates](#led-coordinates) | `"ca"` | XY chromaticity coordinates for each LED
+| [Flux array](#flux-array) | `"fa"` | Each channel will be rescaled by the entry in the flux array
+| [Color matching](#color-matching) | `"rgb"` & `"cmy"` | To calibrate colors
+| [White point](#white-point) | `"wp"` | Make colors warmer or cooler
+| [Max power](#max-power) | `"mp"` | Limit the maximum LED usage
+| [Curve factor](#curve-factor) | `"cf"` | 
+| [Initial values](#initial-values) | `"it"` | Brightness, hue and saturation values used at boot
+| [Colour Transition Step](#colour-transition-step) | `"st"` | Colour step value
+| [Automatic Dimmer Step Delay](#automatic-dimmer-step-delay) | `"d"` | Dimmer step delay
+| [Automatic Dimmer Step](#automatic-dimmer-step) | `"e"` | Dimmer step value
+| [Service Characteristics](#service-characteristics) ||
 <!-- markdownlint-enable MD013 -->
 
 ## Example 1
