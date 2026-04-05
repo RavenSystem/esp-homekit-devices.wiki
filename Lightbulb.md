@@ -28,7 +28,7 @@ The following configuration is available for lightbulbs:
 | [Wildcard Actions](#wildcard-actions) | `"y[n]"` | Perform an action when a service reaches a target value
 | [Initial Lock State](#initial-lock-state) | `"ks"` | Lock state at boot
 | [Initial State](#initial-state) | `"s"` | State a lightbulb service enters on boot
-| [GPIOs](#rgbw-gpio-channels) | `"g"` | GPIO pins for colour controls
+| [GPIOs](#rgbw-gpio-channels) | `"g"` | GPIO pins for color controls
 | [NRZ Protocol](#nrz-protocol) | `"nrz"` | NRZ Protocol to use
 | [FX Effects](#fx-effects) | `"fx"` | FX Lightning Effects
 | [Color Map](#color-map) | `"cm"` | Set order of colors for some lightbulb types
@@ -40,7 +40,7 @@ The following configuration is available for lightbulbs:
 | [Max power](#max-power) | `"mp"` | Limit the maximum LED usage
 | [Curve factor](#curve-factor) | `"cf"` | 
 | [Initial values](#initial-values) | `"it"` | Brightness, hue and saturation values used at boot
-| [Colour Transition Step](#colour-transition-step) | `"st"` | Colour step value
+| [Color Transition Step](#color-transition-step) | `"st"` | Color step value
 | [Automatic Dimmer Step Delay](#automatic-dimmer-step-delay) | `"d"` | Dimmer step delay
 | [Automatic Dimmer Step](#automatic-dimmer-step) | `"e"` | Dimmer step value
 | [Service Characteristics](#service-characteristics) ||
@@ -129,13 +129,13 @@ The rules for setting these channels with a PWM Lightbulb type are as follows:
 | Colors | Rule |
 |---------|------|
 | Single | `"g": [ W ]` 
-| Two Colour | `"g": [ CW, WW ]`
+| Two Colors | `"g": [ CW, WW ]`
 | RGB | `"g": [ R, G, B ]`
 | RGBW | `"g": [ R, G, B, W ]`
 | RGB-CW-WW | `"g": [ R, G, B, CW, WW ]`
 <!-- markdownlint-enable MD013 -->
 
-**NOTE: A two colour light is a light with 2 channels to enable a colour temperature**
+**NOTE: A two color light is a light with 2 channels to enable a color temperature**
 
 Mixing up this order will result in anomalous colors, so first verify these are correct. 
 
@@ -348,7 +348,7 @@ It is possible to set number of channels manually.
 | Key | Value | Description |
 |:---:|:-----:|:------------|
 | `"n"` |   `1`   | Single channel. Only brightness is managed. (_default_)
-|       |   `2`   | Dual channel. To manage colour temperature
+|       |   `2`   | Dual channel. To manage color temperature
 |       |   `3`   | Full color RGB
 |       |   `4`   | Full color RGBW
 |       |   `5`   | Full color RGB-CW-WW
@@ -421,18 +421,18 @@ used values. To set initial BRI, HUE and SAT at boot, `"it:"` key is used.
 - 2 channels: `"it": [ BRI, TEMP ]`
 - 3+ channels: `"it": [ BRI, HUE, SAT ]`
 
-# Colour Transition Step
+# Color Transition Step
 
-Colour transition step is defined by the `"st"` key contained within the
+Color transition step is defined by the `"st"` key contained within the
 service object.
 
 | Key | Value | Description |
 |:-----:|:----:|:------------|
-| `"st"` | `2048` | Step the colour transition value by `2048` **(_default_)**
-| | `1` to `65535` | Step value to apply to colour transitions
+| `"st"` | `2048` | Step the color transition value by `2048` **(_default_)**
+| | `1` to `65535` | Step value to apply to color transitions
 
-The `"st"` option defines the colour step value. This is the increment that will
-be applied to a colour value each time a step is requested, each 20ms.
+The `"st"` option defines the color step value. This is the increment that will
+be applied to a color value each time a step is requested, each 20ms.
 
 # Automatic Dimmer Step Delay
 
