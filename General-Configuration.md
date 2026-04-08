@@ -633,29 +633,27 @@ Set the physical wifi protocol mode.
 | Key | Value | Description 
 |:----:|:-----:|:---|
 | `"phy"` | `0` | Use the default mode of the driver (max available) **(_default_)**
-| | 1 | 802.11b
-| | 2 | 802.11bg
-| | 3 | 802.11bgn
-| | 4 | 802.11bgn with fallback to 802.11bg
+| | `1` | 802.11b
+| | `2` | 802.11bg
+| | `3` | 802.11bgn
+| | `4` | 802.11bgn with fallback to 802.11bg
 
-### ESP32 (2.4GHz only)
-
-| Key | Value | Description 
-|:----:|:-----:|:---|
-| `"phy"` | `0` | Use the default mode of the driver (max available) **(_default_)**
-| | 1 | 802.11b
-| | 3 | 802.11bg
-| | 7 | 802.11bgn
-| | 8 | LR Low Rate (aka Long Range) Espressif-patented Wi-Fi mode
-| | 71 | 802.11bgnax
-
-### ESP32 (2.4GHz + 5GHz)
-
-These models are under active HAA development. For now, only default is available.
+### ESP32
 
 | Key | Value | Description 
 |:----:|:-----:|:---|
 | `"phy"` | `0` | Use the default mode of the driver (max available) **(_default_)**
+| | `1` | 802.11b
+| | `2` | 802.11g
+| | `4` | 802.11n
+| | `8` | LR Low Rate (aka Long Range) Espressif-patented Wi-Fi mode
+| | `16` | 802.11a
+| | `32` | 802.11ac
+| | `64` | 802.11ax
+
+Check hardware manual to know the available modes of your device.
+
+To use multiples phy modes, add up the desired modes. Ex: 802.11bgn = 1 + 2 + 4 = 7. `"phy":7`
 
 ## Wifi Sleep Mode
 
