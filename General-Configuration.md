@@ -626,7 +626,7 @@ here: <https://developer.apple.com/homekit/specification/>
 
 ## Wifi PHY Mode
 
-Set the physical wifi protocol mode.
+Set the physical wifi protocol mode. Only for HAA Main firmware running in normal mode.
 
 ### ESP8266
 
