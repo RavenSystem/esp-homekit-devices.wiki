@@ -228,7 +228,7 @@ For ESP32 chips, remember to declare GPIO as ADC into `"io":[...]` array. See [G
 
 This service can send a network request and read the network response. To request, action `0` must be used with an array of [Network Request Actions](accessory-configuration#send-network-request-actions).
 
-Response of types `15` and `16` will be processed as text, allowing signed and decimals values. Read raw value will begin at first numeric character found into the received payload.
+Response of types `15` and `16` will be processed as text, allowing signed and decimals values. Read raw value will begin at first numeric character found into the received payload. There are `true`, `false` and `null` words recognition, with values `1`, `0` and `-1`, in addition to numeric recognition.
 
 Response of type `17` will be processed as bytes, and [Data Format](#data-format) is mandatory.
 
