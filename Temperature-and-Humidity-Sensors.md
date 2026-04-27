@@ -172,6 +172,8 @@ The DS18B20 sensor is capable of measuring temperatures from -55ºC to +125ºC
 (-67ºF to +257ºF) and has an accuracy of ±0.5ºC. It is available for [Sonoff](https://sonoff.tech/product/accessories/ds18b20)
 TH10/TH16 devices.
 
+An internal pull-up resistor is used, avoiding to adding the common 4K7 external resistor suggested in the datasheet.
+
 Firmware version 3.0.0 introduced the ability to read multiple DS18B20 sensors
 when connected to the same GPIO. The `"u"` option is used to specify the sensor
 index.
