@@ -760,7 +760,7 @@ _This option was implemented in firmware version `2.5.0`_
 
 | Key | Default | Type | Description |
 |:---:|:-------:|:----:| ----------- |
-| "w" | disabled | integer | Number of consecutive ping failures before reconnection
+| "w" | disabled | 0 to 254 | Number of consecutive ping failures before reconnection
 
 When this option is added to the general configuration the device will monitor
 the network by performing an ICMP ping to the gateway every second.
