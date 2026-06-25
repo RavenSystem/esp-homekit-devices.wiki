@@ -483,8 +483,9 @@ The list of notifications `"m"` supported by a lightbulb are as follows:
 | `6000` to `6100` | Change FX Effect Speed from 0 to 100. Final value will be `value - 6000`.
 | `7000` to `7001` | Change FX Effect Direction from 0 to 1. Final value will be `value - 7000 `.
 | `8000` to `8003` | Change FX Effect Size from 0 to 3. Final value will be `value - 8000 `.
-| `100000000` to `116777215` | Change FX Effect Extra Color 1 from 0 to 16777215. Final value will be `value - 100000000 `.
-| `200000000` to `216777215` | Change FX Effect Extra Color 2 from 0 to 16777215. Final value will be `value - 200000000 `.
+| `100000000` to `116777215` | Change FX Effect Extra Color 1 from 0 to 16777215. Final value will be `value - 100000000`.
+| `200000000` to `216777215` | Change FX Effect Extra Color 2 from 0 to 16777215. Final value will be `value - 200000000`.
+| `500000000` to `599999999` | Set a FX pause after N effect changes (frames). Final value will be `value - 500000000`.
 | `-1` | Start autodimmer
 | `-2` | Stop autodimmer
 
