@@ -1051,7 +1051,7 @@ service object.
 | Host | `"h"` | none | string | Target host
 | Port | `"p"` | `80` | integer | Port
 | Method | `"m"` | `0` | integer | Network method (HTTP, TCP, UDP...)
-| SSL/TLS | `"s"` | `0` | integer | Enable TLS, for HTTPS connections
+| SSL/TLS | `"s"` | `0` | integer | Enable TLS, for HTTPS connections (Only ESP32...)
 | Headers | `"e"` | `"Content-type: text/html\r\n"` | string | Headers of HTTP request
 | URL | `"u"` | `"/"` | string | URL of HTTP request
 | Content | `"c"` | none | string | Content to send
@@ -1089,7 +1089,7 @@ specified options to create a request and then sending it via the specified
 `Method` to the specified `URL` e.g. `http://<host>:<port>/<url>`
 
 If the host requires a secure connection `https://`, adding the key `"s":1` is needed, and port should be `"p":443`, or other used by 
-the host secure connection.
+the host secure connection. Only available for ESP32, ESP32-C and ESP32-S.
 
 When using `TCP RAW` or `UDP RAW` the `Content` is sent as-is, without any header or
 other information.
