@@ -1,5 +1,9 @@
 HAA V12 Merlin has some breaking changes from v11 Peregrine. These changes are mainly about GPIO definitions, meaning that scripts must be adapted to be compatible with new version.
 
+# Migration Tool
+
+To help to migrate old scripts to new HAA v12 format, you can use the [MEPLHAA Configurator](https://haaconfig.github.io/meplhaa-configurator/). Go to the bottom and use **Old MEPLHAA (v11) → v12 converter**.
+
 # GPIO Configuration
 
 Before, GPIOs configurations were taken directly from different parts of the script. Configurations about INPUT, OUTPUT, OPENDRAIN, PULL-UP, PWM, initial state, etc. Now, there is an unique section to do this, avoiding duplicity and confusions.
