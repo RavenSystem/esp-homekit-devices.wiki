@@ -38,9 +38,9 @@ and remove your device from HomeKit; and then you must pair it again._**
 
 **[See here some examples and templates](haa-templates)**
 
-Also, you can use the deprecated tool [Maximilian Beck](https://github.com/glumb) developed:
+Also, you can use the MEPLHAA Configurator tool developed by [@sercitecotf](https://github.com/sercitecotf):
 
-**[MEPLHAA Configurator Tool (Deprecated)](https://github.com/glumb/haa-configurator)**
+**[MEPLHAA Configurator](https://haaconfig.github.io/meplhaa-configurator/)**
 
 Not all keys are mandatory, and default values will be applied when optional
 keys are not present. You can use a [JSON validator](https://codebeautify.org/jsonvalidator)
