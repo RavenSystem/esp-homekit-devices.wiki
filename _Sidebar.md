@@ -5,6 +5,7 @@
 [Installation](installation)<br>
 [Setup Mode](setup-mode)<br>
 [HAA Home App](haa-home-manager)<br>
+[MEPLHAA Configurator](https://haaconfig.github.io/meplhaa-configurator/)<br>
 
 **Configuration**<br>
 [About](configuration)<br>
