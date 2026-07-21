@@ -52,14 +52,17 @@ Documentation was originally written by [@WizBangCrash](https://github.com/WizBa
 
 There are many MEPLHAA scripts in [Wiki Database](devices-database), but users can submit their own MEPLHAA Scripts here: [MEPLHAA Scripts Collection](https://github.com/RavenSystem/esp-homekit-devices/discussions/categories/json-collection)
 
+## MEPLHAA Configurator
+
+https://haaconfig.github.io/meplhaa-configurator/
+
 ## Helping and Supporting
 
 This firmware will always be open source and free to use. I'm not in this for the money, but donations are humbly accepted.
 
 [![Donate](https://img.shields.io/badge/donate-PayPal-blue.svg)](https://paypal.me/ravensystem)
 
-All kind of help is welcome. Feedbacks of new devices, testing, documentation
-about hardware...
+All kind of help is welcome. Feedbacks of new devices, testing, documentation about hardware...
 
 ## Official Twitter and Chat
 
@@ -77,7 +80,7 @@ about hardware...
 
 ## Issues
 
-Issues must be used ONLY to report BUGS and collect data to solve them. Please, for questions, MEPLHAA scripts, suggestion... use [Discussions](https://github.com/RavenSystem/esp-homekit-devices/discussions) or [Discord chat](https://discord.com/invite/v8hyxj2).
+Issues must be used ONLY to report BUGs and collect data to solve them. Please, for questions, MEPLHAA scripts, suggestion... use [Discussions](https://github.com/RavenSystem/esp-homekit-devices/discussions) or [Discord chat](https://discord.com/invite/v8hyxj2).
 
 Before opening a new issue, check if there is another of same topic.
 
