@@ -16,7 +16,7 @@ control devices around the home refer to the following sites for more
 information:
 
 - [Consumer IR](https://en.wikipedia.org/wiki/Consumer_IR)
-- [IR Protocol Waveforms](https://www.techdesign.be/projects/011/011_waves.htm)
+- [IR Protocol Waveforms](https://github.com/user-attachments/files/34543047/011.-.IR.Remote.-.Waveforms.pdf)
 - [Remote Central](http://www.remotecentral.com)
 
 # How HAA supports infra-red control
